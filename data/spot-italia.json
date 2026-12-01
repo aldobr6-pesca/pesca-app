@@ -1,0 +1,3204 @@
+[
+  {
+    "name": "Sestri Levante (GE)",
+    "reg": "Liguria",
+    "coords": [
+      44.27,
+      9.392
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Serra, Barracuda",
+    "tips": "Vicino foce torrente. Ottimo con mare mosso ed esca viva o jig. Alba e tramonto ideali."
+  },
+  {
+    "name": "Celle Ligure (SV)",
+    "reg": "Liguria",
+    "coords": [
+      44.341,
+      8.547
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Saraghi",
+    "tips": "Spiaggia sabbiosa profonda. Ottima in inverno dopo mareggiate con arenicola e americano."
+  },
+  {
+    "name": "Sanremo - Diga Foranea (IM)",
+    "reg": "Liguria",
+    "coords": [
+      43.815,
+      7.785
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Occhiate, Spigole",
+    "tips": "Scogliere profonde e riparate dal vento. Galleggiante fisso con bigattino o gambero."
+  },
+  {
+    "name": "Camogli - Scogliera (GE)",
+    "reg": "Liguria",
+    "coords": [
+      44.347,
+      9.153
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Barracuda",
+    "tips": "Scogliera ripida con acque profonde. Jig medi e minnow per predatori. Ottimo in estate."
+  },
+  {
+    "name": "La Spezia - Porto Venere (SP)",
+    "reg": "Liguria",
+    "coords": [
+      44.052,
+      9.838
+    ],
+    "type": "Spinning",
+    "target": "Saraghi, Spigole, Barracuda",
+    "tips": "Scogliere del Golfo dei Poeti. Zona rinomata per spinning da riva. Acque pulite e profonde."
+  },
+  {
+    "name": "Castiglioncello (LI)",
+    "reg": "Toscana",
+    "coords": [
+      43.403,
+      10.412
+    ],
+    "type": "Spinning",
+    "target": "Barracuda, Serra, Spigole",
+    "tips": "Scogliera alta con acqua limpida. Minnow e jig leggeri. Ottimo in estate al tramonto."
+  },
+  {
+    "name": "Foce dell'Ombrone (GR)",
+    "reg": "Toscana",
+    "coords": [
+      42.662,
+      11.002
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Spigole, Corvine",
+    "tips": "Ambiente naturale protetto. Predatori in caccia nei canali di foce. Mattina presto ideale."
+  },
+  {
+    "name": "Marina di Pisa (PI)",
+    "reg": "Toscana",
+    "coords": [
+      43.673,
+      10.272
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Cefali",
+    "tips": "Scogliere e moli. Variare grammatura in base a corrente. Bigattino e gambero."
+  },
+  {
+    "name": "Follonica - Puntone (GR)",
+    "reg": "Toscana",
+    "coords": [
+      42.921,
+      10.753
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Serra, Orate",
+    "tips": "Il Puntone è punto strategico per spigole con minnow bianchi. Scogliere proteggono il lancio."
+  },
+  {
+    "name": "Livorno - Calafuria (LI)",
+    "reg": "Toscana",
+    "coords": [
+      43.472,
+      10.36
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Murene",
+    "tips": "Scogli selvaggi a sud di Livorno. Accesso impegnativo ma ottimi risultati."
+  },
+  {
+    "name": "Isola d'Elba - Capo Enfola",
+    "reg": "Toscana",
+    "coords": [
+      42.82,
+      10.268
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Barracuda",
+    "tips": "Punta estrema dell'isola con correnti forti. Jig pesanti. Estate per ricciole e dentici."
+  },
+  {
+    "name": "Sabaudia (LT)",
+    "reg": "Lazio",
+    "coords": [
+      41.298,
+      13.003
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Spigole",
+    "tips": "Spiaggia nel Parco Nazionale del Circeo. Fondali sabbiosi ideali. Notte per orate."
+  },
+  {
+    "name": "Santa Marinella (RM)",
+    "reg": "Lazio",
+    "coords": [
+      42.034,
+      11.855
+    ],
+    "type": "Surfcasting",
+    "target": "Saraghi, Spigole, Mormore",
+    "tips": "Spot misto tra foce e rocce. Piazzare le canne verso vento. Ottima per mormore in primavera."
+  },
+  {
+    "name": "Gaeta - Serapo (LT)",
+    "reg": "Lazio",
+    "coords": [
+      41.202,
+      13.571
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Saraghi, Dentici",
+    "tips": "Scogliera calcarea con acque cristalline. Ottimo per spinning e bolognese. Autunno ideale."
+  },
+  {
+    "name": "Civitavecchia - Diga (RM)",
+    "reg": "Lazio",
+    "coords": [
+      42.091,
+      11.791
+    ],
+    "type": "Bolognese",
+    "target": "Cefali, Orate, Spigole",
+    "tips": "Diga foranea lunga, accesso gratuito. Bolognese con bigattino. Sera e notte per spigole."
+  },
+  {
+    "name": "Isola di Ponza (LT)",
+    "reg": "Lazio",
+    "coords": [
+      40.892,
+      12.961
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Barracuda",
+    "tips": "Isola pontina con scogliere profonde. Acque cristalline. Estate per pelagici di passo."
+  },
+  {
+    "name": "Molo Beverello (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.838,
+      14.258
+    ],
+    "type": "Spinning",
+    "target": "Serra, Spigole, Barracuda",
+    "tips": "Fondo sabbioso 1.5-5m. Spinning urbano efficace all'alba. Minnow e jig leggeri."
+  },
+  {
+    "name": "Porto di Acquamorta (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.806,
+      14.043
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Barracuda, Ricciole",
+    "tips": "Zona di transito predatori all'imboccatura del porto. Esca viva molto efficace."
+  },
+  {
+    "name": "Mergellina (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.828,
+      14.221
+    ],
+    "type": "Bolognese",
+    "target": "Occhiate, Saraghi, Spigole",
+    "tips": "Scogliera esterna profonda. Bolognese con bigattino. Ottimo in autunno e inverno."
+  },
+  {
+    "name": "Palinuro - Capo (SA)",
+    "reg": "Campania",
+    "coords": [
+      40.027,
+      15.286
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Barracuda",
+    "tips": "Capo roccioso nel Cilento. Jig pesanti e minnow. Estate per ricciole. Acque trasparenti."
+  },
+  {
+    "name": "Agropoli - Molo (SA)",
+    "reg": "Campania",
+    "coords": [
+      40.349,
+      14.993
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Orate, Spigole",
+    "tips": "Porto e molo foraneo. Bolognese con gambero. Ottimo tutto l'anno nel Cilento."
+  },
+  {
+    "name": "Ischia - Punta Imperatore",
+    "reg": "Campania",
+    "coords": [
+      40.708,
+      13.853
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Lecce",
+    "tips": "Punta meridionale di Ischia. Correnti forti. Jig e esca viva per grossi predatori."
+  },
+  {
+    "name": "Capri - Faraglioni (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.547,
+      14.257
+    ],
+    "type": "Spinning",
+    "target": "Dentici, Cernie, Barracuda",
+    "tips": "Intorno ai Faraglioni. Spinning e traina. Estate per pelagici di superficie."
+  },
+  {
+    "name": "Spiaggia Sabbia d'Oro (CS)",
+    "reg": "Calabria",
+    "coords": [
+      39.671,
+      15.823
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Saraghi",
+    "tips": "Fondo ricco di crostacei. Primo gradino sabbioso a 80m. Autunno e inverno ideali."
+  },
+  {
+    "name": "Scilla - Chianalea (RC)",
+    "reg": "Calabria",
+    "coords": [
+      38.256,
+      15.717
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Barracuda, Pesce Spada",
+    "tips": "Punta rocciosa con correnti dello Stretto. Jig pesanti. Estate per pesce spada."
+  },
+  {
+    "name": "Cirella - Scogliera (CS)",
+    "reg": "Calabria",
+    "coords": [
+      39.718,
+      15.811
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Corvine",
+    "tips": "Punto d'ingresso lato mare prima della scogliera. Fondale misto profondo."
+  },
+  {
+    "name": "Capo Vaticano (VV)",
+    "reg": "Calabria",
+    "coords": [
+      38.62,
+      15.829
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Serra",
+    "tips": "Promontorio granitico sul Tirreno. Jig e popper per ricciole. Estate ottima."
+  },
+  {
+    "name": "Crotone - Capo Rizzuto (KR)",
+    "reg": "Calabria",
+    "coords": [
+      38.929,
+      17.1
+    ],
+    "type": "Spinning",
+    "target": "Dentici, Barracuda, Saraghi",
+    "tips": "Area Marina Protetta: rispettare i confini. Fuori zona protetta fondali eccezionali."
+  },
+  {
+    "name": "Tropea - Scogliera (VV)",
+    "reg": "Calabria",
+    "coords": [
+      38.676,
+      15.897
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Orate",
+    "tips": "Scogliera sotto il borgo medievale. Acque cristalline tutto l'anno."
+  },
+  {
+    "name": "Siderno - Spiaggia (RC)",
+    "reg": "Calabria",
+    "coords": [
+      38.27,
+      16.3
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Pagelli",
+    "tips": "Spiaggia ionica lunga. Lanci lunghi con piombi da 100-150g. Primavera e autunno."
+  },
+  {
+    "name": "Baia Verde (LE)",
+    "reg": "Puglia",
+    "coords": [
+      40.038,
+      18.008
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Saraghi, Mormore",
+    "tips": "Fondale misto con posidonia. Ottimo in autunno. Piombi da 80-120g con arenicola."
+  },
+  {
+    "name": "Punta Pizzo (LE)",
+    "reg": "Puglia",
+    "coords": [
+      39.952,
+      18.354
+    ],
+    "type": "Spinning",
+    "target": "Barracuda, Serra, Lecce",
+    "tips": "Punta estrema del Salento. Correnti del Canale d'Otranto. Jig e minnow. Estate."
+  },
+  {
+    "name": "Gallipoli - Molo (LE)",
+    "reg": "Puglia",
+    "coords": [
+      40.056,
+      17.993
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Occhiate, Spigole",
+    "tips": "Molo del porto vecchio. Bolognese con bigattino. Acque profonde già a pochi metri."
+  },
+  {
+    "name": "Otranto - Scogliera (LE)",
+    "reg": "Puglia",
+    "coords": [
+      40.145,
+      18.491
+    ],
+    "type": "Spinning",
+    "target": "Dentici, Cernie, Barracuda",
+    "tips": "Scogliere del Capo d'Otranto. Acque trasparenti. Jig pesanti per fondali profondi."
+  },
+  {
+    "name": "Polignano a Mare (BA)",
+    "reg": "Puglia",
+    "coords": [
+      40.993,
+      17.221
+    ],
+    "type": "Spinning",
+    "target": "Saraghi, Spigole, Barracuda",
+    "tips": "Scogliere calcaree caratteristiche. Spinning da riva con jig leggeri. Autunno ideale."
+  },
+  {
+    "name": "Gargano - Vieste (FG)",
+    "reg": "Puglia",
+    "coords": [
+      41.881,
+      16.174
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Barracuda",
+    "tips": "Promontorio del Gargano. Fondali rocciosi. Jig e esca viva. Estate per pelagici."
+  },
+  {
+    "name": "Manfredonia - Diga (FG)",
+    "reg": "Puglia",
+    "coords": [
+      41.63,
+      15.917
+    ],
+    "type": "Bolognese",
+    "target": "Cefali, Saraghi, Spigole",
+    "tips": "Diga foranea del Golfo. Bolognese con bigattino e pane. Cefali abbondanti in estate."
+  },
+  {
+    "name": "Taranto - Mar Piccolo (TA)",
+    "reg": "Puglia",
+    "coords": [
+      40.476,
+      17.231
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Cefali",
+    "tips": "Mar Piccolo unico al mondo. Acque calme e ricche. Bolognese leggera. Tutto l'anno."
+  },
+  {
+    "name": "Porto di Maratea (PZ)",
+    "reg": "Basilicata",
+    "coords": [
+      39.991,
+      15.708
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Saraghi",
+    "tips": "Porto turistico con scogliere esterne profonde. Bolognese e galleggiante."
+  },
+  {
+    "name": "Metaponto - Lido (MT)",
+    "reg": "Basilicata",
+    "coords": [
+      40.355,
+      16.832
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Corvine",
+    "tips": "Lunga spiaggia ionica. Fondali bassi e sabbiosi. Surfcasting con piombi medi."
+  },
+  {
+    "name": "Marina di Policoro (MT)",
+    "reg": "Basilicata",
+    "coords": [
+      40.196,
+      16.7
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Pagelli",
+    "tips": "Foce del Sinni. Predatori in caccia nelle acque miste. Alba e tramonto ideali."
+  },
+  {
+    "name": "Termoli - Molo Sud (CB)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.003,
+      14.997
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Spot iconico Adriatico centrale. Molo lungo, accesso gratuito. Bolognese e fondo."
+  },
+  {
+    "name": "Trabocchi - Pescara (CH)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.471,
+      14.214
+    ],
+    "type": "Spinning",
+    "target": "Serra, Spigole, Palamite",
+    "tips": "Pesca tra le strutture storiche dei trabocchi. Predatori in caccia all'alba."
+  },
+  {
+    "name": "Francavilla al Mare (CH)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.419,
+      14.289
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Spigole",
+    "tips": "Spiaggia adriatica profonda. Surfcasting classico con arenicola. Autunno ottimo."
+  },
+  {
+    "name": "Alba Adriatica (TE)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.831,
+      13.935
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Sogliole",
+    "tips": "Spiaggia sabbiosa nordadriatica. Fondali degradanti. Notte per orate e mormore."
+  },
+  {
+    "name": "Vasto - Marina (CH)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.104,
+      14.706
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Occhiate",
+    "tips": "Porto e scogliera artificiale. Bolognese con bigattino. Buona concentrazione di pesce."
+  },
+  {
+    "name": "Sassonia di Fano (PU)",
+    "reg": "Marche",
+    "coords": [
+      43.844,
+      13.023
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Saraghi",
+    "tips": "Spiaggia ciottoli e sabbia. Ottima per apertura stagione. Piombo aerodynamico."
+  },
+  {
+    "name": "Ancona - Molo Nord (AN)",
+    "reg": "Marche",
+    "coords": [
+      43.618,
+      13.508
+    ],
+    "type": "Bolognese",
+    "target": "Cefali, Spigole, Orate",
+    "tips": "Molo lungo con fondali profondi. Bolognese e galleggiante. Sera per spigole."
+  },
+  {
+    "name": "San Benedetto del Tronto (AP)",
+    "reg": "Marche",
+    "coords": [
+      42.944,
+      13.879
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Corvine",
+    "tips": "Spiaggia adriatica lunga. Surfcasting con piombi da 100-150g. Autunno ideale."
+  },
+  {
+    "name": "Senigallia - Rotonda (AN)",
+    "reg": "Marche",
+    "coords": [
+      43.718,
+      13.218
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Serra, Sugarelli",
+    "tips": "Pontile della Rotonda. Spinning e bolognese. Alba e tramonto ideali per spigole."
+  },
+  {
+    "name": "Porto Corsini (RA)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.492,
+      12.285
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Cefali",
+    "tips": "Diga Nord molto lunga. Richiede camminata. Bolognese con bigattino. Tutto l'anno."
+  },
+  {
+    "name": "Rimini - Molo di Levante (RN)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.064,
+      12.575
+    ],
+    "type": "Spinning",
+    "target": "Serra, Spigole, Sugarelli",
+    "tips": "Molo storico. Spinning con jig leggeri. Alba per spigole. Estate per serra."
+  },
+  {
+    "name": "Lido di Spina (FE)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.727,
+      12.271
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Sogliole",
+    "tips": "Delta del Po zona Comacchio. Fondali bassi e sabbiosi. Surfcasting leggero."
+  },
+  {
+    "name": "Cesenatico - Diga (FC)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.201,
+      12.396
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Cefali",
+    "tips": "Diga del porto. Bolognese con bigattino e gambero. Ottima tutto l'anno."
+  },
+  {
+    "name": "Diga Sottomarina (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.218,
+      12.302
+    ],
+    "type": "Spinning",
+    "target": "Serra, Branzini, Palamite",
+    "tips": "Correnti forti all'imboccatura della laguna. Precisione nei lanci fondamentale."
+  },
+  {
+    "name": "Jesolo - Piave Vecchia (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.53,
+      12.701
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Sogliole",
+    "tips": "Foce del Piave. Fondali misti. Surfcasting con arenicola. Autunno ottimo."
+  },
+  {
+    "name": "Chioggia - Murazzi (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.221,
+      12.278
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Cefali",
+    "tips": "Lunga barriera di massi. Bolognese e fondo. Ottimo per pesce bianco e predatori."
+  },
+  {
+    "name": "Porto Levante - Delta Po (RO)",
+    "reg": "Veneto",
+    "coords": [
+      45.0,
+      12.353
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Anguille",
+    "tips": "Foci del Po. Zona selvaggia. Surfcasting in canali e scanni. Kayak utile."
+  },
+  {
+    "name": "Trieste - Molo Audace (TS)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.651,
+      13.765
+    ],
+    "type": "Eging",
+    "target": "Calamari, Seppie, Spigole",
+    "tips": "Spot tecnico urbano. Ottimo eging in inverno. Alba e tramonto per spigole."
+  },
+  {
+    "name": "Trieste - Barcola (TS)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.672,
+      13.743
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Cefali, Saraghi",
+    "tips": "Zona frequentata dai locali. Pesca notturna per spigole. Spinning leggero."
+  },
+  {
+    "name": "Lignano - Foce Tagliamento (UD)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.692,
+      13.135
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Spigole, Mormore",
+    "tips": "Foce del Tagliamento. Ottimo per orate e spigole in caccia. Attenzione alle correnti."
+  },
+  {
+    "name": "Castelsardo (SS)",
+    "reg": "Sardegna",
+    "coords": [
+      40.915,
+      8.712
+    ],
+    "type": "Spinning",
+    "target": "Dentici, Lecce, Spigole",
+    "tips": "Fondale misto con grotte e posidonia. Jig e minnow. Estate per dentici."
+  },
+  {
+    "name": "Golfo Aranci - Spiaggia Bianca",
+    "reg": "Sardegna",
+    "coords": [
+      40.992,
+      9.615
+    ],
+    "type": "Surfcasting",
+    "target": "Spigole, Orate, Mormore",
+    "tips": "Spiaggia bianchissima. Fondale misto sabbia/roccia/posidonia."
+  },
+  {
+    "name": "Alghero - Lazzaretto (SS)",
+    "reg": "Sardegna",
+    "coords": [
+      40.592,
+      8.243
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Orate",
+    "tips": "Pesca a fondo su spiaggia e rocce. Bolognese con bigattino e gambero."
+  },
+  {
+    "name": "Cagliari - Poetto (CA)",
+    "reg": "Sardegna",
+    "coords": [
+      39.211,
+      9.17
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Spigole",
+    "tips": "Spiaggia lunga 8km. Fondali sabbiosi. Surfcasting in primavera e autunno."
+  },
+  {
+    "name": "Villasimius - Capo Carbonara",
+    "reg": "Sardegna",
+    "coords": [
+      39.122,
+      9.511
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Barracuda",
+    "tips": "Punta sudest della Sardegna. AMP: rispettare i confini. Fondali profondi fuori zona."
+  },
+  {
+    "name": "Oristano - Sinis (OR)",
+    "reg": "Sardegna",
+    "coords": [
+      39.904,
+      8.444
+    ],
+    "type": "Surfcasting",
+    "target": "Spigole, Orate, Mormore",
+    "tips": "Penisola del Sinis. Spiagge spettacolari e selvagge. Accesso regolamentato in AMP."
+  },
+  {
+    "name": "Olbia - Golfo (OT)",
+    "reg": "Sardegna",
+    "coords": [
+      40.917,
+      9.502
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Barracuda, Serra",
+    "tips": "Golfo di Olbia. Lagune e foci per spigole allo spinning. Alba ideale."
+  },
+  {
+    "name": "Piscinas - Spiaggia (SU)",
+    "reg": "Sardegna",
+    "coords": [
+      39.432,
+      8.429
+    ],
+    "type": "Surfcasting",
+    "target": "Spigole, Orate, Mormore",
+    "tips": "Spiaggia remota nel Sulcis. Dune di sabbia alte. Surfcasting su fondali profondi."
+  },
+  {
+    "name": "Roccalumera (ME)",
+    "reg": "Sicilia",
+    "coords": [
+      37.981,
+      15.397
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Saraghi, Spigole, Pagelli",
+    "tips": "Fondale sabbioso grana grossa. Primo gradino a 10-15m. Campione mondiale surfcasting."
+  },
+  {
+    "name": "Stretto di Messina (ME)",
+    "reg": "Sicilia",
+    "coords": [
+      38.18,
+      15.553
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Ricciole, Lecce, Dentici",
+    "tips": "Correnti fortissime e costanti. Usare jig affondanti. Alba e tramonto ideali."
+  },
+  {
+    "name": "Milazzo - Spiaggia Tono (ME)",
+    "reg": "Sicilia",
+    "coords": [
+      38.222,
+      15.245
+    ],
+    "type": "Surfcasting",
+    "target": "Mormore, Orate, Saraghi",
+    "tips": "Fiumara con grossi ciottoli. Profondità 3m a 100m dalla riva. Corallino efficace."
+  },
+  {
+    "name": "Mondello (PA)",
+    "reg": "Sicilia",
+    "coords": [
+      38.208,
+      13.328
+    ],
+    "type": "Spinning",
+    "target": "Spigole, Barracuda, Saraghi",
+    "tips": "Scogliere e vecchi moli. Ottimo in notturna per spigole. Minnow e jerkbait."
+  },
+  {
+    "name": "Cefalù - Scogliera (PA)",
+    "reg": "Sicilia",
+    "coords": [
+      38.039,
+      14.022
+    ],
+    "type": "Spinning",
+    "target": "Saraghi, Dentici, Barracuda",
+    "tips": "Scogliera calcarea con fondali profondi. Rockfishing con jig leggeri."
+  },
+  {
+    "name": "Lago Rosamarina (PA)",
+    "reg": "Sicilia",
+    "coords": [
+      37.936,
+      13.624
+    ],
+    "type": "Bassfishing",
+    "target": "Black Bass, Carassio",
+    "tips": "Lago artificiale. Principale spot bass Sicilia occidentale. Soft bait e jig."
+  },
+  {
+    "name": "Scogliera di Ognina (CT)",
+    "reg": "Sicilia",
+    "coords": [
+      37.524,
+      15.115
+    ],
+    "type": "Spinning",
+    "target": "Saraghi, Barracuda, Spigole",
+    "tips": "Rock fishing su scogliera lavica. Fondali mossi e ricchi. Porticciolo pittoresco."
+  },
+  {
+    "name": "La Playa (CT)",
+    "reg": "Sicilia",
+    "coords": [
+      37.472,
+      15.088
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Spigole",
+    "tips": "Spiaggia sabbiosa lunga. Ottima in primavera e autunno. Vicino foce Simeto."
+  },
+  {
+    "name": "Laghi di Lentini (SR/CT)",
+    "reg": "Sicilia",
+    "coords": [
+      37.279,
+      14.978
+    ],
+    "type": "Bassfishing",
+    "target": "Black Bass, Carpe, Lucci",
+    "tips": "Sistema di laghi artificiali. Ottimo in primavera. Accesso da riva in più punti."
+  },
+  {
+    "name": "Marzamemi (SR)",
+    "reg": "Sicilia",
+    "coords": [
+      36.745,
+      15.133
+    ],
+    "type": "Spinning",
+    "target": "Tonno, Ricciole, Dentici, Barracuda",
+    "tips": "Hot spot storico. Isola delle Correnti a 300m. Luglio-Settembre per tonno."
+  },
+  {
+    "name": "Portopalo di Capo Passero (SR)",
+    "reg": "Sicilia",
+    "coords": [
+      36.681,
+      15.148
+    ],
+    "type": "Spinning",
+    "target": "Tonno, Ricciole, Serra",
+    "tips": "Punta più meridionale della Sicilia. Correnti dello Stretto di Sicilia. Jig pesanti."
+  },
+  {
+    "name": "Area Plemmirio (SR)",
+    "reg": "Sicilia",
+    "coords": [
+      37.002,
+      15.319
+    ],
+    "type": "Spinning",
+    "target": "Cernie, Dentici, Spigole",
+    "tips": "AMP: rispettare zone A e B. Fondali eccezionali fuori zona protetta."
+  },
+  {
+    "name": "San Vito Lo Capo (TP)",
+    "reg": "Sicilia",
+    "coords": [
+      38.175,
+      12.732
+    ],
+    "type": "Spinning",
+    "target": "Ricciole, Dentici, Saraghi, Caponi",
+    "tips": "Scogliere su canale di Sicilia. Ottobre famoso per Capone. Traina d'altura da porto."
+  },
+  {
+    "name": "Mazara del Vallo (TP)",
+    "reg": "Sicilia",
+    "coords": [
+      37.651,
+      12.592
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Cefali, Spigole",
+    "tips": "Light Shore Fishing da molo e diga foranea. Tecnica leggera galleggiante."
+  },
+  {
+    "name": "Marsala - Stagnone (TP)",
+    "reg": "Sicilia",
+    "coords": [
+      37.803,
+      12.44
+    ],
+    "type": "Bolognese",
+    "target": "Cefali, Spigole, Orate",
+    "tips": "Laguna bassa con fondale misto. Galleggiante leggero. Zona riserva: rispettare confini."
+  },
+  {
+    "name": "Sciacca - Porto (AG)",
+    "reg": "Sicilia",
+    "coords": [
+      37.507,
+      13.082
+    ],
+    "type": "Surfcasting",
+    "target": "Orate XXL, Mormore, Saraghi",
+    "tips": "Costa 33km ideale surfcasting. Porto con scogliera esterna. Ottimo tutto l'anno."
+  },
+  {
+    "name": "Porto Palo di Menfi (AG)",
+    "reg": "Sicilia",
+    "coords": [
+      37.558,
+      12.955
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Spigole",
+    "tips": "Grandi spiagge sabbiose. PAF e surfcasting. Fondali degradanti con posidonia."
+  },
+  {
+    "name": "Marina di Ragusa (RG)",
+    "reg": "Sicilia",
+    "coords": [
+      36.782,
+      14.55
+    ],
+    "type": "Surfcasting",
+    "target": "Orate, Mormore, Spigole",
+    "tips": "Spiaggia sabbiosa lunga. Ottima fuori stagione balneare."
+  },
+  {
+    "name": "Pozzallo - Molo (RG)",
+    "reg": "Sicilia",
+    "coords": [
+      36.726,
+      14.847
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Occhiate, Spigole",
+    "tips": "Molo foraneo lungo. Accesso facile. Galleggiante e bolognese in ogni stagione."
+  },
+  {
+    "name": "Gela - Litorale (CL)",
+    "reg": "Sicilia",
+    "coords": [
+      37.066,
+      14.25
+    ],
+    "type": "Surfcasting",
+    "target": "Orate XXL, Mormore, Saraghi",
+    "tips": "Litorale sabbioso profondo costa meridionale. Orate di grossa taglia in autunno."
+  },
+  {
+    "name": "Lago Pozzillo (EN)",
+    "reg": "Sicilia",
+    "coords": [
+      37.643,
+      14.629
+    ],
+    "type": "Bassfishing",
+    "target": "Black Bass, Carpe, Persico",
+    "tips": "Principale lago artificiale siciliano per il bass. Primavera e autunno ideali."
+  },
+  {
+    "name": "Porto Corsini (Ravenna)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.4947,
+      12.2853
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Molo di Rimini (Il Rockisland)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.0772,
+      12.5739
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Cesenatico e Cervia",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.2045,
+      12.4042
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Diga di Chioggia e Sottomarina",
+    "reg": "Veneto",
+    "coords": [
+      45.2341,
+      12.3025
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Moli di Caorle e Jesolo",
+    "reg": "Veneto",
+    "coords": [
+      45.5947,
+      12.8883
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Albarella e Delta del Po",
+    "reg": "Veneto",
+    "coords": [
+      45.0747,
+      12.3486
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Diga di Barcola e i Topolini",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6794,
+      13.7533
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Grado e Lignano Sabbiadoro",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6756,
+      13.5228
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Molo di Sanremo",
+    "reg": "Liguria",
+    "coords": [
+      43.8142,
+      7.7811
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Imperia (Molo Lungo)",
+    "reg": "Liguria",
+    "coords": [
+      43.8761,
+      8.0264
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Savona (Molo delle Fornaci e Porto)",
+    "reg": "Liguria",
+    "coords": [
+      44.3014,
+      8.4797
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Genova (Aree esterne e moli accessibili)",
+    "reg": "Liguria",
+    "coords": [
+      44.4022,
+      8.9225
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Arenzano e Cogoleto",
+    "reg": "Liguria",
+    "coords": [
+      44.4003,
+      8.6869
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Sestri Levante (Molo e Baia del Silenzio)",
+    "reg": "Liguria",
+    "coords": [
+      44.2725,
+      9.3942
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Chiavari e Rapallo",
+    "reg": "Liguria",
+    "coords": [
+      44.3125,
+      9.3172
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "La Spezia (Diga Foranea e Porto Venere)",
+    "reg": "Liguria",
+    "coords": [
+      44.0506,
+      9.8519
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliera del Romito (Livorno)",
+    "reg": "Toscana",
+    "coords": [
+      43.4839,
+      10.3392
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Piombino",
+    "reg": "Toscana",
+    "coords": [
+      42.9238,
+      10.5484
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Diga foranea di Talamone",
+    "reg": "Toscana",
+    "coords": [
+      42.5539,
+      11.1347
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Civitavecchia (Antemurale)",
+    "reg": "Lazio",
+    "coords": [
+      42.0986,
+      11.7852
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Molo di Fiumicino",
+    "reg": "Lazio",
+    "coords": [
+      41.7686,
+      12.2214
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliere di Anzio/Nettuno",
+    "reg": "Lazio",
+    "coords": [
+      41.4447,
+      12.6319
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Pozzuoli (Molo calcareo)",
+    "reg": "Campania",
+    "coords": [
+      40.8222,
+      14.1164
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Salerno",
+    "reg": "Campania",
+    "coords": [
+      40.6756,
+      14.7461
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliera di Castellammare di Stabia",
+    "reg": "Campania",
+    "coords": [
+      40.6978,
+      14.4719
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliera di Reggio Calabria",
+    "reg": "Calabria",
+    "coords": [
+      38.1219,
+      15.6489
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Vibo Valentia",
+    "reg": "Calabria",
+    "coords": [
+      38.7189,
+      16.1264
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Roccella Jonica",
+    "reg": "Calabria",
+    "coords": [
+      38.3242,
+      16.4253
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Maratea",
+    "reg": "Basilicata",
+    "coords": [
+      40.0039,
+      15.7139
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Foce del Bradano (Metaponto)",
+    "reg": "Basilicata",
+    "coords": [
+      40.3956,
+      16.8344
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Molo di Taranto",
+    "reg": "Puglia",
+    "coords": [
+      40.4772,
+      17.2189
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Brindisi (Diga di Punta Riso)",
+    "reg": "Puglia",
+    "coords": [
+      40.6586,
+      17.9739
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliere di Otranto",
+    "reg": "Puglia",
+    "coords": [
+      40.1472,
+      18.4947
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Pescara",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.4697,
+      14.2319
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Molo di Giulianova",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.7539,
+      13.9722
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliera di Ortona",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.3564,
+      14.4128
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Termoli",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.0039,
+      15.0047
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Scogliere artificiali di Campomarino",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      41.9619,
+      15.0347
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Ancona (Passetto/Moli)",
+    "reg": "Marche",
+    "coords": [
+      43.6169,
+      13.5292
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Civitanova Marche",
+    "reg": "Marche",
+    "coords": [
+      43.3086,
+      13.7347
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "San Benedetto del Tronto",
+    "reg": "Marche",
+    "coords": [
+      42.9556,
+      13.8894
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Capo Caccia (Alghero)",
+    "reg": "Sardegna",
+    "coords": [
+      40.5639,
+      8.1639
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Cagliari (Molo di levante)",
+    "reg": "Sardegna",
+    "coords": [
+      39.2047,
+      9.1128
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Golfo Aranci",
+    "reg": "Sardegna",
+    "coords": [
+      41.0039,
+      9.6194
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Portopalo di Capo Passero",
+    "reg": "Sicilia",
+    "coords": [
+      36.6719,
+      15.1347
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Molo di Milazzo",
+    "reg": "Sicilia",
+    "coords": [
+      38.2239,
+      15.2447
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Porto di Catania",
+    "reg": "Sicilia",
+    "coords": [
+      37.4956,
+      15.0947
+    ],
+    "type": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "tips": "Spot eging in Italia."
+  },
+  {
+    "name": "Spiaggia di Voltri (Genova)",
+    "reg": "Liguria",
+    "coords": [
+      44.4264,
+      8.7533
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia d'Oro (Imperia)",
+    "reg": "Liguria",
+    "coords": [
+      43.8756,
+      8.0194
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Arenile di Pietra Ligure",
+    "reg": "Liguria",
+    "coords": [
+      44.1483,
+      8.2847
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Rimigliano (Livorno)",
+    "reg": "Toscana",
+    "coords": [
+      43.0139,
+      10.5361
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Vecchiano (Pisa)",
+    "reg": "Toscana",
+    "coords": [
+      43.7844,
+      10.2644
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Feniglia (Grosseto)",
+    "reg": "Toscana",
+    "coords": [
+      42.4186,
+      11.2139
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Sabaudia (Bufalara)",
+    "reg": "Lazio",
+    "coords": [
+      41.3117,
+      12.9819
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Montalto di Castro",
+    "reg": "Lazio",
+    "coords": [
+      42.3164,
+      11.5219
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Torre Astura (Nettuno)",
+    "reg": "Lazio",
+    "coords": [
+      41.4114,
+      12.7725
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Playa di Eboli (Salerno)",
+    "reg": "Campania",
+    "coords": [
+      40.5439,
+      14.9083
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Licola (Pozzuoli)",
+    "reg": "Campania",
+    "coords": [
+      40.8656,
+      14.0486
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Ascea (Cilento)",
+    "reg": "Campania",
+    "coords": [
+      40.1344,
+      15.1539
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Mortelle (Reggio Calabria)",
+    "reg": "Calabria",
+    "coords": [
+      38.2567,
+      15.6514
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Amantea (Cosenza)",
+    "reg": "Calabria",
+    "coords": [
+      39.1242,
+      16.0664
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Sellia Marina (Catanzaro)",
+    "reg": "Calabria",
+    "coords": [
+      38.8894,
+      16.7461
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Pisticci",
+    "reg": "Basilicata",
+    "coords": [
+      40.3086,
+      16.8114
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Torre dell'Orso (Lecce)",
+    "reg": "Puglia",
+    "coords": [
+      40.2739,
+      18.4264
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Lido di Classi (Barletta-Andria-Trani)",
+    "reg": "Puglia",
+    "coords": [
+      41.3417,
+      16.1139
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Ginosa Marina (Taranto)",
+    "reg": "Puglia",
+    "coords": [
+      40.4242,
+      16.8814
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Pineto (Teramo)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.6083,
+      14.0739
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Lido di Casalbordino (Chieti)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.1944,
+      14.6186
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Rio Vivo (Termoli)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      41.9947,
+      15.0069
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Montenero di Bisaccia",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.0639,
+      14.7894
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Palombina (Ancona)",
+    "reg": "Marche",
+    "coords": [
+      43.6264,
+      13.4486
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Palmense (Fermo)",
+    "reg": "Marche",
+    "coords": [
+      43.1814,
+      13.7844
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Marotta (Pesaro-Urbino)",
+    "reg": "Marche",
+    "coords": [
+      43.7686,
+      13.1439
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Lido di Dante (Ravenna)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.3856,
+      12.3083
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Porto Garibaldi (Ferrara)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.6756,
+      12.2464
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Misano Adriatico",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      43.9856,
+      12.7042
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Boccasette (Rovigo)",
+    "reg": "Veneto",
+    "coords": [
+      44.9814,
+      12.4439
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Lido di Venezia (Alberoni)",
+    "reg": "Veneto",
+    "coords": [
+      45.3444,
+      12.3214
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Eraclea Mare",
+    "reg": "Veneto",
+    "coords": [
+      45.5447,
+      12.7486
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Grado Pineta",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6794,
+      13.4347
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Arenile di Piscinas (Arbus)",
+    "reg": "Sardegna",
+    "coords": [
+      39.5394,
+      8.4486
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di Platamona (Sassari)",
+    "reg": "Sardegna",
+    "coords": [
+      40.8242,
+      8.4894
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Poetto di Cagliari (Quartu Sant'Elena)",
+    "reg": "Sardegna",
+    "coords": [
+      39.2139,
+      9.1844
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Playa di Catania",
+    "reg": "Sicilia",
+    "coords": [
+      37.4586,
+      15.1014
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Spiaggia di San Vito Lo Capo (Trapani)",
+    "reg": "Sicilia",
+    "coords": [
+      38.1794,
+      12.7347
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Marina di Modica (Ragusa)",
+    "reg": "Sicilia",
+    "coords": [
+      36.7083,
+      14.7814
+    ],
+    "type": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "tips": "Spot surfcasting in Italia."
+  },
+  {
+    "name": "Foce del Centa (Albenga)",
+    "reg": "Liguria",
+    "coords": [
+      44.0417,
+      8.2253
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Scogliera di Punta Chiappa (Camogli)",
+    "reg": "Liguria",
+    "coords": [
+      44.3214,
+      9.1417
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Molo del Porto di Oneglia (Imperia)",
+    "reg": "Liguria",
+    "coords": [
+      43.8864,
+      8.0431
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Arno (Marina di Pisa)",
+    "reg": "Toscana",
+    "coords": [
+      43.6811,
+      10.2742
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Canale di Canale d'Ansedonia (Orbetello)",
+    "reg": "Toscana",
+    "coords": [
+      42.4117,
+      11.2847
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Tevere (Fiumara Grande, Ostia)",
+    "reg": "Lazio",
+    "coords": [
+      41.7761,
+      12.2139
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Porto di Gaeta (Punta Stendardo)",
+    "reg": "Lazio",
+    "coords": [
+      41.2139,
+      13.5939
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Canale di Rio Martino (Latina)",
+    "reg": "Lazio",
+    "coords": [
+      41.3856,
+      12.9169
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Sele (Paestum)",
+    "reg": "Campania",
+    "coords": [
+      40.4806,
+      14.9317
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Molo Sigfrido di Pozzuoli",
+    "reg": "Campania",
+    "coords": [
+      40.8219,
+      14.1147
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Neto (Crotone)",
+    "reg": "Calabria",
+    "coords": [
+      39.1983,
+      17.1439
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Molo San Cataldo di Gioia Tauro",
+    "reg": "Calabria",
+    "coords": [
+      38.4417,
+      15.8986
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Punta Pellaro (Reggio Calabria)",
+    "reg": "Calabria",
+    "coords": [
+      38.0264,
+      15.6319
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Agri (Policoro)",
+    "reg": "Basilicata",
+    "coords": [
+      40.2114,
+      16.7369
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Pontile di Nova Siri Marina",
+    "reg": "Basilicata",
+    "coords": [
+      40.1417,
+      16.6864
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Ofanto (Barletta)",
+    "reg": "Puglia",
+    "coords": [
+      41.3486,
+      16.1114
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Scogliera di Torre Sant'Andrea (Melendugno)",
+    "reg": "Puglia",
+    "coords": [
+      40.2539,
+      18.4447
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Diga del Porto di Manfredonia",
+    "reg": "Puglia",
+    "coords": [
+      41.6214,
+      15.9347
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Vomano (Roseto degli Abruzzi)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.6686,
+      14.0242
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Molo Sud del Porto di San Salvo",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.0639,
+      14.7894
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Scogliera di Punta Aderci (Vasto)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.1806,
+      14.6869
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Biferno (Campomarino)",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      41.9794,
+      15.0319
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Molo Nord del Porto di Termoli",
+    "reg": "Abruzzo-Molise",
+    "coords": [
+      42.0056,
+      15.0064
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Metauro (Fano)",
+    "reg": "Marche",
+    "coords": [
+      43.8417,
+      13.0486
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Tronto (Porto d'Ascoli)",
+    "reg": "Marche",
+    "coords": [
+      42.9003,
+      13.9164
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Scogliera del Passetto (Ancona)",
+    "reg": "Marche",
+    "coords": [
+      43.6194,
+      13.5386
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Reno (Casal Borsetti)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.5364,
+      12.2847
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Invaso del Ponte di Tiberio (Rimini - Zona Canale)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.0639,
+      12.5647
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Rubicone (Gatteo a Mare)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.1761,
+      12.4347
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Adige (Rosolina Mare)",
+    "reg": "Veneto",
+    "coords": [
+      45.1614,
+      12.3319
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Piave (Cortellazzo / Jesolo)",
+    "reg": "Veneto",
+    "coords": [
+      45.5264,
+      12.7214
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Bocca di Porto di Malamocco (Lido di Venezia)",
+    "reg": "Veneto",
+    "coords": [
+      45.3339,
+      12.3164
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Isonzo (Isola della Cona)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.7114,
+      13.5417
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Canale di Canovella de' Zoppoli (Duino-Aurisina)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.7539,
+      13.6847
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Coghinas (Valledoria)",
+    "reg": "Sardegna",
+    "coords": [
+      40.9347,
+      8.8164
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Scogliera di Capo Carbonara (Villasimius)",
+    "reg": "Sardegna",
+    "coords": [
+      39.1025,
+      9.5214
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Porto Foraneo di Olbia (Isola Bianca)",
+    "reg": "Sardegna",
+    "coords": [
+      40.9239,
+      9.5194
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Foce del Fiume Simeto (Catania)",
+    "reg": "Sicilia",
+    "coords": [
+      37.4014,
+      15.1064
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Scogliera di Capo d'Orlando (Messina)",
+    "reg": "Sicilia",
+    "coords": [
+      38.1639,
+      14.7431
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Molo Foraneo del Porto di Sciacca (Agrigento)",
+    "reg": "Sicilia",
+    "coords": [
+      37.5003,
+      13.0764
+    ],
+    "type": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "tips": "Spot spinning in Italia."
+  },
+  {
+    "name": "Porto di Sestri Levante (GE)",
+    "reg": "Liguria",
+    "coords": [
+      44.2721,
+      9.3942
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Cefali",
+    "tips": "Pescare all'interno del porto con mareggiata o dal molo esterno a mare calmo. Pasturare a bigattini."
+  },
+  {
+    "name": "Porto di Savona (SV)",
+    "reg": "Liguria",
+    "coords": [
+      44.3168,
+      8.4912
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Occhiate",
+    "tips": "Ottima illuminazione notturna. Pesca fine con fili sottili e galleggianti leggeri sotto i lampioni."
+  },
+  {
+    "name": "Porto di Oneglia (IM)",
+    "reg": "Liguria",
+    "coords": [
+      43.8864,
+      8.0431
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Orate",
+    "tips": "Molo foraneo esterno ottimo con mare in scaduta. Scogliera profonda artificiale, esca radente il fondo."
+  },
+  {
+    "name": "Canale di Fiumicino (RM)",
+    "reg": "Lazio",
+    "coords": [
+      41.7714,
+      12.2239
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Spigole giganti",
+    "tips": "Spot storico italiano. Corrente forte, usare galleggianti a uovo o passate trattenute con gambero vivo."
+  },
+  {
+    "name": "Porto di Civitavecchia (RM)",
+    "reg": "Lazio",
+    "coords": [
+      42.0964,
+      11.7894
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Orate",
+    "tips": "Fondale profondo oltre i 7 metri. Richiede canne da 7 o 8 metri e lenze pesanti ben raggruppate."
+  },
+  {
+    "name": "Porto Ercole (GR)",
+    "reg": "Toscana",
+    "coords": [
+      42.3914,
+      11.2114
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Occhiate, Saraghi",
+    "tips": "Acqua molto limpida. Pescare rigorosamente di notte o all'alba con terminali dello 0.10 e fluorocarbon."
+  },
+  {
+    "name": "Porto di Livorno (LI)",
+    "reg": "Toscana",
+    "coords": [
+      43.5514,
+      10.2986
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Diga della Meloria e moli interni ottimi con pasture a base di formaggio o sarda per i cefali."
+  },
+  {
+    "name": "Porto di Napoli - Molo Beverello (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.8364,
+      14.2583
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Occhiate",
+    "tips": "Zona di forte transito di traghetti che muovono il fondo. Ottimo lo street fishing notturno estivo."
+  },
+  {
+    "name": "Foce del Sele (SA)",
+    "reg": "Campania",
+    "coords": [
+      40.4794,
+      14.9314
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali",
+    "tips": "Acque salmastre. Perfetto dopo una piovuta quando l'acqua schiarisce. Esca regina: bigattino o gamberetto."
+  },
+  {
+    "name": "Porto di Pozzuoli (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.8264,
+      14.1169
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Orate",
+    "tips": "Molo calmo interno ideale per l'inverno. Fondale sabbioso e roccioso misto, pescare staccati dal fondo."
+  },
+  {
+    "name": "Porto di Manfredonia (FG)",
+    "reg": "Puglia",
+    "coords": [
+      41.6264,
+      15.9294
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Saraghi",
+    "tips": "Molo di ponente ottimo durante le mareggiate di levante. Pasturare con bigattino sfuso e incollato."
+  },
+  {
+    "name": "Molo San Cataldo - Porto di Taranto (TA)",
+    "reg": "Puglia",
+    "coords": [
+      40.4794,
+      17.2186
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Occhiate",
+    "tips": "Fondale profondo e correnti costanti. Usare canne da 7 metri con montature a spallinata molto aperta."
+  },
+  {
+    "name": "Porto di Otranto (LE)",
+    "reg": "Puglia",
+    "coords": [
+      40.1494,
+      18.4947
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Salpe",
+    "tips": "Acqua cristallina. Pescare di notte o all'alba con terminali lunghi in fluorocarbon dello 0.10."
+  },
+  {
+    "name": "Molo Nord - Porto di Catania (CT)",
+    "reg": "Sicilia",
+    "coords": [
+      37.5028,
+      15.1014
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Occhiate, Saraghi",
+    "tips": "Presenza di forte corrente marina. Ottimo l'innesco del gamberetto vivo o del coreano radente il fondo."
+  },
+  {
+    "name": "Molo Trapezoidale - Porto di Palermo (PA)",
+    "reg": "Sicilia",
+    "coords": [
+      38.1264,
+      13.3694
+    ],
+    "type": "Bolognese",
+    "target": "Cefali, Spigole, Salpe",
+    "tips": "Spot cittadino con illuminazione artificiale. Usare galleggianti leggeri e pasture a base di formaggio."
+  },
+  {
+    "name": "Porto Novo - Siracusa (SR)",
+    "reg": "Sicilia",
+    "coords": [
+      37.0639,
+      15.2864
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Saraghi, Spigole",
+    "tips": "Fondale misto roccia e sabbia. Esca consigliata: bigattino steso sul fondo per intercettare i grufolatori."
+  },
+  {
+    "name": "Porto di Crotone (KR)",
+    "reg": "Calabria",
+    "coords": [
+      39.0883,
+      17.1364
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Occhiate",
+    "tips": "Ottima resa all'imboccatura del porto durante i cambi di marea. Usare pasture chiare a base di sarda."
+  },
+  {
+    "name": "Porto di Reggio Calabria (RC)",
+    "reg": "Calabria",
+    "coords": [
+      38.1214,
+      15.6514
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Occhiate, Saraghi",
+    "tips": "Correnti dello Stretto molto intense. Utilizzare galleggianti piombati o a uovo per mantenere la passata."
+  },
+  {
+    "name": "Porto di Ancona - Molo Sud (AN)",
+    "reg": "Marche",
+    "coords": [
+      43.6214,
+      13.5114
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Boghe",
+    "tips": "Scogliera artificiale esposta ai venti. Pescare all'interno del molo foraneo con mare molto mosso fuori."
+  },
+  {
+    "name": "Porto di San Benedetto del Tronto (AP)",
+    "reg": "Marche",
+    "coords": [
+      42.9539,
+      13.8883
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Saraghi",
+    "tips": "Fondale medio-basso. Richiede una spallinata molto fluida ed esca leggera per assecondare la risacca."
+  },
+  {
+    "name": "Porto di Chioggia - Diga Sottomarina (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.2264,
+      12.3014
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Cefali",
+    "tips": "Forte escursione di marea della laguna. Pescare nelle due ore centrali del picco di alta marea."
+  },
+  {
+    "name": "Foce del Tagliamento - Bibione (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.6417,
+      13.1014
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali",
+    "tips": "Ambiente salmastro. Molto redditizio dopo le mareggiate autunnali usando come esca la corona di bigattini."
+  },
+  {
+    "name": "Porto Canale di Cervia (RA)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.2669,
+      12.3583
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali",
+    "tips": "Street fishing classico lungo le banchine. Ideale la pesca notturna rasente le barche ormeggiate."
+  },
+  {
+    "name": "Porto di Pescara (PE)",
+    "reg":  "Abruzzo-Molise",
+    "coords": [
+      42.4694,
+      14.2294
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Molo foraneo esposto ai quadranti settentrionali. Pescare all'alba trattenendo il galleggiante in corrente."
+  },
+  {
+    "name": "Porto di Termoli (CB)",
+    "reg": "Molise",
+    "coords": [
+      42.0039,
+      15.0014
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Occhiate",
+    "tips": "Scogliera esterna profonda. Usare canne bolognesi da 7 o 8 metri per superare il gradino roccioso artificiale."
+  },
+  {
+    "name": "Porto di Arbatax (NU)",
+    "reg": "Sardegna",
+    "coords": [
+      39.9364,
+      9.7042
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi Maggiori, Spigole, Orate",
+    "tips": "Fondale profondo oltre i 9 metri. Obbligatorio incollare i bigattini con ghiaia per far scendere la pastura."
+  },
+  {
+    "name": "Molo di Ponente - Porto di Cagliari (CA)",
+    "reg": "Sardegna",
+    "coords": [
+      39.2114,
+      9.1083
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Presenza di navi commerciali. Sfruttare la scia dei motori che alzano nutrimento dal fondo sabbioso."
+  },
+  {
+    "name": "Porto di Sestri Levante (GE)",
+    "reg": "Liguria",
+    "coords": [
+      44.2721,
+      9.3942
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Triglie",
+    "tips": "Fondale misto a ridosso dei moli esterni. Ottimo l'uso del piombo scorrevole con esca tipo bibi o granchio."
+  },
+  {
+    "name": "Porto di Savona (SV)",
+    "reg": "Liguria",
+    "coords": [
+      44.3168,
+      8.4912
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Ombrine",
+    "tips": "Pescare sul fondo sabbioso del canale di ingresso. Usare terminali lunghi in fluorocarbon con arenicola."
+  },
+  {
+    "name": "Porto di Oneglia (IM)",
+    "reg": "Liguria",
+    "coords": [
+      43.8864,
+      8.0431
+    ],
+    "type": "Pesca a fondo",
+    "target": "Grosse Orate, Saraghi",
+    "tips": "Lanciare nei pressi della sabbia vicino alla barriera artificiale esterna. Esca consigliata: verme di Rimini."
+  },
+  {
+    "name": "Canale di Fiumicino (RM)",
+    "reg": "Lazio",
+    "coords": [
+      41.7714,
+      12.2239
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Anguille, Gronghi",
+    "tips": "Uscita del canale con corrente sul fondo. Usare piombi a piramide pesanti e trancio di sarda o pasturatore feeder."
+  },
+  {
+    "name": "Porto di Civitavecchia (RM)",
+    "reg": "Lazio",
+    "coords": [
+      42.0964,
+      11.7894
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Orate, Pagelli",
+    "tips": "Fondale molto profondo e pulito. Ottima resa nelle ore notturne montando un pater noster a due braccioli."
+  },
+  {
+    "name": "Porto Ercole (GR)",
+    "reg": "Toscana",
+    "coords": [
+      42.3914,
+      11.2114
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Mormore",
+    "tips": "Acque chiare e fondale sabbioso fuori dal molo. Pescare di notte a lunga distanza con filo sottile in bobina."
+  },
+  {
+    "name": "Porto di Livorno (LI)",
+    "reg": "Toscana",
+    "coords": [
+      43.5514,
+      10.2986
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Razze",
+    "tips": "Banchine interne e zone industriali. Funziona molto bene l'innesco del bibi o della cozza intera aperta."
+  },
+  {
+    "name": "Porto di Napoli - Molo Beverello (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.8364,
+      14.2583
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Spigole, Gronghi",
+    "tips": "Fondale fangoso ricco di nutrimento. Ottimi risultati pescando a fondo di notte tra le cime degli ormeggi."
+  },
+  {
+    "name": "Foce del Sele (SA)",
+    "reg": "Campania",
+    "coords": [
+      40.4794,
+      14.9314
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Ombrine, Cefali",
+    "tips": "Ambiente di foce con fango e detriti. Usare esche vistose e odorose come l'americano o il trancio di cefalo."
+  },
+  {
+    "name": "Porto di Pozzuoli (NA)",
+    "reg": "Campania",
+    "coords": [
+      40.8264,
+      14.1169
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Triglie",
+    "tips": "Fondale misto all'esterno della diga foranea. Ideale l'alba e il tramonto pescando a ledgering leggero."
+  },
+  {
+    "name": "Porto di Manfredonia (FG)",
+    "reg": "Puglia",
+    "coords": [
+      41.6264,
+      15.9294
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Mormore, Saraghi",
+    "tips": "Ampio golfo sabbioso. Lanciare fuori dal molo con montature a piombo scorrevole leggero e arenicola come esca."
+  },
+  {
+    "name": "Molo San Cataldo - Porto di Taranto (TA)",
+    "reg": "Puglia",
+    "coords": [
+      40.4794,
+      17.2186
+    ],
+    "type": "Pesca a fondo",
+    "target": "Grosse Orate, Saraghi Pizzuti",
+    "tips": "Fondale profondo con detriti e cozze. Innescare il granchio vivo o la cozza con guscio per evitare i piccoli pesci."
+  },
+  {
+    "name": "Porto di Otranto (LE)",
+    "reg": "Puglia",
+    "coords": [
+      40.1494,
+      18.4947
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Maggiori, Orate, Prati",
+    "tips": "Acqua limpidissima. Richiede calamenti lunghi (oltre i 2 metri) in puro fluorocarbon e ami piccoli molto robusti."
+  },
+  {
+    "name": "Molo Nord - Porto di Catania (CT)",
+    "reg": "Sicilia",
+    "coords": [
+      37.5028,
+      15.1014
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Spigole",
+    "tips": "Zona rocciosa e sabbiosa alla base del molo. Molto efficace il coreano o il cordolo di verme di Rimini sul fondo."
+  },
+  {
+    "name": "Molo Trapezoidale - Porto di Palermo (PA)",
+    "reg": "Sicilia",
+    "coords": [
+      38.1264,
+      13.3694
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Mormore, Gronghi",
+    "tips": "Pesca a fondo classica da banchina. Ottima l'azione notturna utilizzando come segnalatore di abboccata il vettino."
+  },
+  {
+    "name": "Porto Novo - Siracusa (SR)",
+    "reg": "Sicilia",
+    "coords": [
+      37.0639,
+      15.2864
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Saraghi",
+    "tips": "Fondale misto posidonia e sabbia. Lanciare nelle radure chiare tenendo la lenza ben tesa per avvertire le toccate."
+  },
+  {
+    "name": "Porto di Crotone (KR)",
+    "reg": "Calabria",
+    "coords": [
+      39.0883,
+      17.1364
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Mormore, Ombrine",
+    "tips": "Sabbia profonda all'esterno dello sbarramento artificiale. Consigliati terminali a due ami corti per evitare grovigli."
+  },
+  {
+    "name": "Porto di Reggio Calabria (RC)",
+    "reg": "Calabria",
+    "coords": [
+      38.1214,
+      15.6514
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Pagelli, Occhiate di fondo",
+    "tips": "Forti correnti dello Stretto. Usare piombi aerodinamici pesanti e fili trecciati in bobina per non perdere sensibilità."
+  },
+  {
+    "name": "Porto di Ancona - Molo Sud (AN)",
+    "reg": "Marche",
+    "coords": [
+      43.6214,
+      13.5114
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Saraghi, Passere",
+    "tips": "Fondale sabbioso-fangoso tipico dell'Adriatico. Ottima la pesca a fondo a ridosso delle massicciate esterne."
+  },
+  {
+    "name": "Porto di San Benedetto del Tronto (AP)",
+    "reg": "Marche",
+    "coords": [
+      42.9539,
+      13.8883
+    ],
+    "type": "Pesca a fondo",
+    "target": "Mormore, Orate, Spigole",
+    "tips": "Fondale digradante molto basso. Lanciare a ridosso del canale di navigazione usando come esca l'arenicola."
+  },
+  {
+    "name": "Porto di Chioggia - Diga Sottomarina (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.2264,
+      12.3014
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Spigole, Passere",
+    "tips": "Correnti di marea molto intense. Richiede l'utilizzo di piombi a tenuta sul fondo (spike o piramidi) durante il flusso."
+  },
+  {
+    "name": "Foce del Tagliamento - Bibione (VE)",
+    "reg": "Veneto",
+    "coords": [
+      45.6417,
+      13.1014
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Orate, Anguille",
+    "tips": "Fondale fangoso di foce. Ottimo l'innesco del bibi o del verme americano per resistere ai piccoli pesci di disturbo."
+  },
+  {
+    "name": "Porto Canale di Cervia (RA)",
+    "reg": "Emilia-Romagna",
+    "coords": [
+      44.2669,
+      12.3583
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Passere di mare",
+    "tips": "Pesca da terra corta all'interno delle banchine o all'imboccatura del molo. Perfetto l'innesco del verme coreano."
+  },
+  {
+    "name": "Porto di Pescara (PE)",
+    "reg":  "Abruzzo-Molise",
+    "coords": [
+      42.4694,
+      14.2294
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Mormore, Cefali",
+    "tips": "Sabbia pulita esterna al porto. Usare terminali lunghi e sottili per ingannare le mormore diffidenti diurne."
+  },
+  {
+    "name": "Porto di Termoli (CB)",
+    "reg": "Molise",
+    "coords": [
+      42.0039,
+      15.0014
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Orate, Gronghi",
+    "tips": "Fondale profondo vicino ai blocchi. Sganciare la montatura sul fondo sabbioso antistante la scogliera."
+  },
+  {
+    "name": "Porto di Arbatax (NU)",
+    "reg": "Sardegna",
+    "coords": [
+      39.9364,
+      9.7042
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Maggiori, Orate, Occhiate",
+    "tips": "Fondale roccioso e limpido con elevata profondità. Usare un mini pasturatore da fondo per raggruppare i pesci."
+  },
+  {
+    "name": "Molo di Ponente - Porto di Cagliari (CA)",
+    "reg": "Sardegna",
+    "coords": [
+      39.2114,
+      9.1083
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Giganti, Saraghi, Triglie",
+    "tips": "Fondale commerciale fangoso. Innescare esche selettive e dure come il bibi o il cannolicchio intero con guscio."
+  },
+   {
+    "name": "Porto di Maratea (Punta del Porto)",
+    "reg": "Basilicata",
+    "coords": [
+      40.0031,
+      15.7139
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Maggiori, Orate, Corvine",
+    "tips": "Fondale roccioso e profondo sulla costa tirrenica. Usare montature a un amo alto per staccare l'esca dagli scogli."
+  },
+  {
+    "name": "Foce del Bradano - Metaponto Lido",
+    "reg": "Basilicata",
+    "coords": [
+      40.3814,
+      16.8417
+    ],
+    "type": "Pesca a fondo",
+    "target": "Ombrine, Orate, Spigole",
+    "tips": "Fondale sabbioso-fangoso ionico molto ricco. Massima resa dopo le piene del fiume usando l'americano o il granchio."
+  },
+  {
+    "name": "Foce del Basento - Marina di Pisticci",
+    "reg": "Basilicata",
+    "coords": [
+      40.3294,
+      16.8214
+    ],
+    "type": "Pesca a fondo",
+    "target": "Mormore Giganti, Orate, Pesci Serra",
+    "tips": "Sabbia fine digradante. Lanciare nel canalone centrale a fondo con l'arenicola per i grufolatori diffidenti."
+  },
+  {
+    "name": "Porto di Giulianova (Molo Nord)",
+    "reg":  "Abruzzo-Molise",
+    "coords": [
+      42.7539,
+      13.9783
+    ],
+    "type": "Pesca a fondo",
+    "target": "Mormore, Orate, Passere",
+    "tips": "Sabbia profonda esterna alla diga. Terminali lunghi e sottili per intercettare i branchi di mormore di passaggio."
+  },
+  {
+    "name": "Porto di Ortona (Molo Nord)",
+    "reg":  "Abruzzo-Molise",
+    "coords": [
+      42.3583,
+      14.4114
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Spigole",
+    "tips": "Fondale profondo misto a scogliera artificiale. Ottimo l'innesco del bibi o del cannolicchio intero di notte."
+  },
+  {
+    "name": "Porto di Vasto (Punta Penna)",
+    "reg":  "Abruzzo-Molise",
+    "coords": [
+      42.1714,
+      14.7139
+    ],
+    "type": "Pesca a fondo",
+    "target": "Grosse Orate, Saraghi, Gronghi",
+    "tips": "Fondale profondo oltre i 7 metri. Calare la lenza sul gradino di fondo a ridosso delle massicciate esterne."
+  },
+  {
+    "name": "Porto di Termoli (Molo Sud)",
+    "reg": "Molise",
+    "coords": [
+      42.0039,
+      15.0014
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Pizzuti, Orate, Sformi",
+    "tips": "Lanciare sui piazzali di sabbia antistanti i blocchi rocciosi. Utilizzare piombi scorrevoli e terminali in fluorocarbon."
+  },
+  {
+    "name": "Foce del Biferno - Campomarino Lido",
+    "reg": "Molise",
+    "coords": [
+      41.9694,
+      15.0417
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Ombrine, Cefali",
+    "tips": "Ambiente salmastro fangoso. Ottimo l'innesco del verme coreano o della sarda in tranci durante i cambi di marea."
+  },
+  {
+    "name": "Porto di Trieste (Molo VII)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6447,
+      13.7539
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Passere, Spigole",
+    "tips": "Fondale portuale profondo e fangoso. Molto redditizia la pesca d'attesa notturna con il bibi o il muriddu."
+  },
+  {
+    "name": "Porto di Monfalcone (Canale d'Accesso)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.7814,
+      13.5369
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Spigole, Cefali",
+    "tips": "Zona industriale riparata. Sfruttare le ore centrali del picco di alta marea pescando corti dalla banchina."
+  },
+  {
+    "name": "Porto di Grado (Molo Torpediniere)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6764,
+      13.3839
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Passere di mare, Anguille",
+    "tips": "Forte escursione di marea della laguna. Utilizzare piombi a tenuta o pasturatori feeder caricati a sarda."
+  },
+  {
+    "name": "Porto Lignano - Marina Punta Faro",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6964,
+      13.1447
+    ],
+    "type": "Pesca a fondo",
+    "target": "Mormore, Orate, Spigole",
+    "tips": "Fondale sabbioso-fangoso all'imboccatura del canale lagunare. Lanciare lungo le correnti di riflusso con arenicola."
+  },
+  {
+    "name": "Molo Audace - Trieste",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6514,
+      13.7669
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Occhiate",
+    "tips": "Spot cittadino centrale con fondale profondo. Molto catturante l'azione notturna a ridosso delle banchine fiondando bigattini sfusi e pescando staccati dal fondo."
+  },
+  {
+    "name": "Diga Vecchia di Trieste (Porto Vecchio)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6583,
+      13.7583
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Orate",
+    "tips": "Struttura frangiflutti esposta a correnti costanti. Richiede l'uso di bolognesi da 7 metri per gestire la calata della lenza tra le buche del fondale roccioso."
+  },
+  {
+    "name": "Porto di Barcola (Moli esterni)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6794,
+      13.7539
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Occhiate",
+    "tips": "Ottimo spot durante i cambi di luce (alba e crepuscolo). Usare galleggianti leggeri da 1.5 - 2 grammi e terminali lunghi in fluorocarbon dello 0.10."
+  },
+  {
+    "name": "Porto di Sistina (Duino-Aurisina)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.7725,
+      13.6339
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi Maggiori",
+    "tips": "Acqua molto limpida all'interno della baia rocciosa. Indispensabile la pesca notturna rasente le barche ormeggiate o le scogliere esterne con mareggiata leggera."
+  },
+  {
+    "name": "Porto di Muggia (Molo Esterno)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6114,
+      13.7639
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Zona riparata dai venti meridionali. Sfruttare la pasturazione continua con sfarinati a base di formaggio per attirare i grossi cefali stesi sul fondo."
+  },
+  {
+    "name": "Foce dell'Isonzo - Punta Barene (Staranzano)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.7239,
+      13.5114
+    ],
+    "type": "Bolognese",
+    "target": "Spigole giganti, Cefali",
+    "tips": "Ambiente salmastro selvaggio soggetto a forti maree. Utilizzare galleggianti piombati a uovo per trattenere la passata in corrente nei pressi della foce."
+  },
+  {
+    "name": "Porto di Monfalcone (Canale dei pescatori)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.7947,
+      13.5386
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate",
+    "tips": "Canale industriale con acque più calde. Eccellente in inverno e inizio primavera; pescare a centro canale impostando una spallinata molto aperta."
+  },
+  {
+    "name": "Porto di Grado (Molo Torpediniere)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6764,
+      13.3839
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Cefali",
+    "tips": "Punto strategico di scambio marea della laguna. Pescare nelle due ore a cavallo del picco di alta marea stendendo il terminale sul fondo sabbioso."
+  },
+  {
+    "name": "Foce del Tagliamento - Lignano Riviera (Marina Uno)",
+    "reg": "Friuli-VG",
+    "coords": [
+      45.6447,
+      13.1039
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Cefali",
+    "tips": "Confine salmastro. Molto redditizio l'innesco del gamberetto vivo locale o la corona di bigattini pescando a ridosso dei pali e delle strutture portuali."
+  }
+]
+

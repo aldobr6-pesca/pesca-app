@@ -1,0 +1,2139 @@
+[
+  {
+    "nome": "Le Guglie di Tabarka (Les Aiguilles)",
+    "lat": 36.9625,
+    "lon": 8.7472,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Molo dei pescatori di Melloula (Tabarka)",
+    "lat": 36.9639,
+    "lon": 8.7114,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Porto di Tabarka (Port de Pêche)",
+    "lat": 36.9586,
+    "lon": 8.7583,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Diga di Menzel Bourguiba (Interno lago di Biserta)",
+    "lat": 37.1539,
+    "lon": 9.7947,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Diga Vecchia di Cap Zebib (Metline)",
+    "lat": 37.2714,
+    "lon": 10.0639,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Molo del Porto di Ghar El Melh",
+    "lat": 37.1686,
+    "lon": 10.1947,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Molo di Sidi Mechreg (Spiaggia e rocce)",
+    "lat": 37.1614,
+    "lon": 9.1844,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Scogliera del Faro di Cap Blanc",
+    "lat": 37.3364,
+    "lon": 9.8386,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Scogliere di Cap Negro (Sidi Mechreg)",
+    "lat": 37.0319,
+    "lon": 8.9344,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Canale di La Goulette (Sotto i lampioni)",
+    "lat": 36.8114,
+    "lon": 10.3014,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Molo di Gammarth Marina",
+    "lat": 36.9364,
+    "lon": 10.2914,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Pontile di Radès (Foce del canale)",
+    "lat": 36.8042,
+    "lon": 10.2786,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Port de la Goulette",
+    "lat": 36.8139,
+    "lon": 10.3114,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Porto di Sidi Bou Said",
+    "lat": 36.8669,
+    "lon": 10.3486,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Scogliera di La Marsa (Zona Corniche)",
+    "lat": 36.8839,
+    "lon": 10.3347,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Molo di Korba",
+    "lat": 36.5739,
+    "lon": 11.1614,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Porto di Hammamet (Vecchio forte)",
+    "lat": 36.3947,
+    "lon": 10.6125,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Porto di Kélibia (Lato esterno molo foraneo)",
+    "lat": 36.8364,
+    "lon": 11.1169,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliera di Beni Khiar",
+    "lat": 36.4614,
+    "lon": 10.7933,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliere di El Haouaria (Punta del Cap Bon)",
+    "lat": 37.0514,
+    "lon": 11.0189,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Diga del Porto di Chott Meriem",
+    "lat": 35.9286,
+    "lon": 10.5639,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Molo canale di Hergla",
+    "lat": 36.0314,
+    "lon": 10.5125,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Molo del Porto di Sousse",
+    "lat": 35.8283,
+    "lon": 10.6447,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Porticciolo di Ksibet El Mediouni",
+    "lat": 35.6847,
+    "lon": 10.8586,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Porto di Monastir",
+    "lat": 35.7789,
+    "lon": 10.8341,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Scogliera di Monastir (Zona Falaise)",
+    "lat": 35.7769,
+    "lon": 10.8114,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Molo di Chebba",
+    "lat": 35.2339,
+    "lon": 11.1514,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Porto di Mahdia (Zona faro)",
+    "lat": 35.5056,
+    "lon": 11.0764,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Scogliera di Salakta",
+    "lat": 35.3944,
+    "lon": 11.0514,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Isole Kerkennah (Molo di Sidi Youssef)",
+    "lat": 34.6556,
+    "lon": 10.9814,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Molo del Porto di Mahres",
+    "lat": 34.5264,
+    "lon": 10.5056,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Porto di Sfax (Moli interni)",
+    "lat": 34.7294,
+    "lon": 10.7694,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Diga del Porto di Zarat",
+    "lat": 33.6814,
+    "lon": 10.3447,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Diga Foranea di Gabès",
+    "lat": 33.9014,
+    "lon": 10.1114,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Molo di Aghir (Isola di Djerba)",
+    "lat": 33.7539,
+    "lon": 11.0114,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Pontile di El Kantara (Sotto il ponte romano)",
+    "lat": 33.6794,
+    "lon": 10.9533,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Porto di Houmt Souk (Isola di Djerba)",
+    "lat": 33.8864,
+    "lon": 10.8583,
+    "desc": "Spot eging in Tunisia.",
+    "technique": "Eging",
+    "target": "Seppie • Calamari • Polpi",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Spiaggia di Cap Negro (Sidi Mechreg)",
+    "lat": 37.0264,
+    "lon": 8.9539,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Sidi el Barrak",
+    "lat": 37.0417,
+    "lon": 8.9864,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Zouaraa (Babouch, vicino Tabarka)",
+    "lat": 36.9856,
+    "lon": 8.8722,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Ain Damous",
+    "lat": 37.3114,
+    "lon": 9.7461,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Cap Serrat",
+    "lat": 37.2341,
+    "lon": 9.2125,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Metline",
+    "lat": 37.2447,
+    "lon": 10.0539,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Plage des Grottes",
+    "lat": 37.3339,
+    "lon": 9.8514,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Rimel (Rimel Plage)",
+    "lat": 37.2614,
+    "lon": 9.9194,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Sidi Ali El Mekki (Ghar El Melh)",
+    "lat": 37.1694,
+    "lon": 10.2447,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia di Chattrana (La Marsa / Gammarth)",
+    "lat": 36.9169,
+    "lon": 10.3125,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Spiaggia di Ezzahra / Radès",
+    "lat": 36.7447,
+    "lon": 10.3083,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Spiaggia di Gammarth (Zona Dar Naouar)",
+    "lat": 36.9214,
+    "lon": 10.2986,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Spiaggia di Kalâat el-Andalous",
+    "lat": 37.0639,
+    "lon": 10.1614,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Spiaggia di Raoued (Raoued Plage)",
+    "lat": 36.9447,
+    "lon": 10.2114,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Diga di Yasmine Hammamet",
+    "lat": 36.3725,
+    "lon": 10.5369,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Azmour",
+    "lat": 36.8947,
+    "lon": 11.0083,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Beni Khiar",
+    "lat": 36.4583,
+    "lon": 10.7914,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Daroufa",
+    "lat": 36.7214,
+    "lon": 11.0883,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di El Haouaria (Ras el Drak)",
+    "lat": 37.0214,
+    "lon": 11.0539,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Hammamet Sud (Zona Hotel / Bouficha)",
+    "lat": 36.3814,
+    "lon": 10.5539,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Korba (Grande Plage)",
+    "lat": 36.5639,
+    "lon": 11.1686,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Maamoura (Vicino Nabeul)",
+    "lat": 36.4647,
+    "lon": 10.8042,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Menzel Temime",
+    "lat": 36.7814,
+    "lon": 11.0264,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Soliman Plage",
+    "lat": 36.7014,
+    "lon": 10.4539,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Sidi Mansour (Cap Bon Nord)",
+    "lat": 37.0319,
+    "lon": 11.0314,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Tazarka",
+    "lat": 36.5417,
+    "lon": 11.1447,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Chott Meriem",
+    "lat": 35.9386,
+    "lon": 10.5694,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Hergla (Spiaggia aperta)",
+    "lat": 36.0286,
+    "lon": 10.5194,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Salloum (Enfidha)",
+    "lat": 36.1417,
+    "lon": 10.4347,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Tantana",
+    "lat": 35.9003,
+    "lon": 10.5947,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Bekalta",
+    "lat": 35.6319,
+    "lon": 11.0417,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Khniss",
+    "lat": 35.7194,
+    "lon": 10.8417,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Skanes",
+    "lat": 35.7761,
+    "lon": 10.7447,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Spiaggia di Chebba (Grande Plage)",
+    "lat": 35.2314,
+    "lon": 11.1614,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Spiaggia di Rejiche",
+    "lat": 35.4669,
+    "lon": 11.0431,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Spiaggia di Salakta",
+    "lat": 35.3914,
+    "lon": 11.0486,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Spiaggia di Chafchar (Sfax sud)",
+    "lat": 34.6114,
+    "lon": 10.7042,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Spiaggia di Nakta",
+    "lat": 34.5639,
+    "lon": 10.5347,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Spiaggia di Sidi Mansour (Sfax)",
+    "lat": 34.7814,
+    "lon": 10.8669,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Spiaggia di Gabès Plage",
+    "lat": 33.8883,
+    "lon": 10.1169,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Spiaggia di Lemaya",
+    "lat": 33.9364,
+    "lon": 10.1264,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Sfax"
+  },
+  {
+    "nome": "Spiaggia di Aghir (Djerba)",
+    "lat": 33.7583,
+    "lon": 11.0214,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Spiaggia di El Hachen (Zarzis)",
+    "lat": 33.5614,
+    "lon": 11.1139,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Spiaggia di Hessi Jerbi (Zarzis nord)",
+    "lat": 33.6447,
+    "lon": 11.0669,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Spiaggia di Lella Hadhria (Djerba)",
+    "lat": 33.8214,
+    "lon": 11.0486,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Spiaggia di Seguia (Djerba est)",
+    "lat": 33.8042,
+    "lon": 11.0447,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Spiaggia di Sidi Mahrez (Djerba - Zona Hotel)",
+    "lat": 33.8794,
+    "lon": 10.9883,
+    "desc": "Spot surfcasting in Tunisia.",
+    "technique": "Surfcasting",
+    "target": "Orata • Mormora • Spigola • Serra",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Foce dell'Oued El Kébir (Tabarka)",
+    "lat": 36.9539,
+    "lon": 8.7725,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Scogliere del Faro di Tabarka",
+    "lat": 36.9639,
+    "lon": 8.7533,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Scogliere di Cap Negro (Sidi Mechreg)",
+    "lat": 37.0264,
+    "lon": 8.9539,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Spiaggia Rocciosa di Berkoukech",
+    "lat": 36.9694,
+    "lon": 8.8214,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Canale di Biserta (Street spinning)",
+    "lat": 37.2714,
+    "lon": 9.8739,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Diga Foranea di Ghar El Melh",
+    "lat": 37.1686,
+    "lon": 10.1947,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Foce dell'Oued Tinja (Canale interno)",
+    "lat": 37.1614,
+    "lon": 9.7583,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Molo Nord del Porto di Biserta",
+    "lat": 37.2794,
+    "lon": 9.8894,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Scogliere di Cap Blanc",
+    "lat": 37.3364,
+    "lon": 9.8386,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Scogliere di Cap Zebib (Metline)",
+    "lat": 37.2714,
+    "lon": 10.0639,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Biserta"
+  },
+  {
+    "nome": "Canale di La Goulette",
+    "lat": 36.8114,
+    "lon": 10.3014,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Diga Nord di Gammarth Marina",
+    "lat": 36.9364,
+    "lon": 10.2914,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Foce del Canale di Radès",
+    "lat": 36.8042,
+    "lon": 10.2786,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Sidi Bou Said (Esterno porto turistico)",
+    "lat": 36.8669,
+    "lon": 10.3486,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Tunisi"
+  },
+  {
+    "nome": "Molo Foraneo di Kélibia (Lato esterno)",
+    "lat": 36.8364,
+    "lon": 11.1169,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Porto di Sidi Daoud",
+    "lat": 37.0164,
+    "lon": 10.9139,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliere di El Haouaria (Grotte romane)",
+    "lat": 37.0514,
+    "lon": 11.0189,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliere di Karkouane",
+    "lat": 36.9694,
+    "lon": 11.1114,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliere di Korbous (Sorgenti calde)",
+    "lat": 36.8214,
+    "lon": 10.5739,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Canale di Oued El Hammam",
+    "lat": 35.8556,
+    "lon": 10.6083,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Diga del Porto di Hergla",
+    "lat": 36.0314,
+    "lon": 10.5125,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Molo del Porto di Port El Kantaoui",
+    "lat": 35.8947,
+    "lon": 10.6039,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Scogliera \"La Falaise\" di Monastir",
+    "lat": 35.7769,
+    "lon": 10.8114,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Sousse / Sahel"
+  },
+  {
+    "nome": "Diga Foranea del Porto di Mahdia",
+    "lat": 35.5056,
+    "lon": 11.0764,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Scogliere di Salakta",
+    "lat": 35.3944,
+    "lon": 11.0514,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Mahdia"
+  },
+  {
+    "nome": "Diga del Porto di Zarzis",
+    "lat": 33.4914,
+    "lon": 11.1214,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Molo del Porto di Houmt Souk (Djerba)",
+    "lat": 33.8864,
+    "lon": 10.8583,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Ponte Romano di El Kantara (Djerba)",
+    "lat": 33.6794,
+    "lon": 10.9533,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Punta di Ras R'mal (Isola dei Fenicotteri)",
+    "lat": 33.9114,
+    "lon": 10.9169,
+    "desc": "Spot spinning in Tunisia.",
+    "technique": "Spinning",
+    "target": "Spigola • Serra • Predatori costieri",
+    "region": "Djerba"
+  },
+  {
+    "nome": "Porto di Tabarka (Port de Pêche)",
+    "lat": 36.9586,
+    "lon": 8.7583,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Saraghi, Cefali",
+    "region": "Biserta",
+    "tips": "Pescare dai moli esterni riparati. Ottimo con mareggiata leggera in entrata usando il bigattino o il coreano."
+  },
+  {
+    "nome": "Molo dei pescatori di Melloula (Tabarka)",
+    "lat": 36.9639,
+    "lon": 8.7114,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Saraghi, Spigole, Occhiate",
+    "region": "Biserta",
+    "tips": "Zona rocciosa e profonda. Usare canne da 7 metri per superare gli scogli e pasturare costantemente a risacca."
+  },
+  {
+    "nome": "Canale di Biserta",
+    "lat": 37.2714,
+    "lon": 9.8739,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "region": "Biserta",
+    "tips": "Spot mitico per lo street fishing notturno sotto i lampioni. Corrente sostenuta, usare galleggianti a uovo."
+  },
+  {
+    "nome": "Molo del Porto di Ghar El Melh",
+    "lat": 37.1686,
+    "lon": 10.1947,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Saraghi, Sformi",
+    "region": "Biserta",
+    "tips": "Imboccatura del porto ottima durante i cambi di marea. Innescare il gamberetto vivo o il coreano locale."
+  },
+  {
+    "nome": "Canale di La Goulette",
+    "lat": 36.8114,
+    "lon": 10.3014,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole giganti, Cefali, Serra",
+    "region": "Tunisi",
+    "tips": "Il punto caldo storico della capitale. Pescare sotto i lampioni rasente le banchine con fili robusti."
+  },
+  {
+    "nome": "Porto di Sidi Bou Said",
+    "lat": 36.8669,
+    "lon": 10.3486,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Occhiate, Spigole, Saraghi",
+    "region": "Tunisi",
+    "tips": "Acqua molto limpida all'esterno del porto turistico. Richiede pesca fine notturna con terminali lunghi."
+  },
+  {
+    "nome": "Molo di Gammarth Marina",
+    "lat": 36.9364,
+    "lon": 10.2914,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Saraghi, Triglie",
+    "region": "Tunisi",
+    "tips": "Scogliera artificiale esposta. Ottima l'alba pescando staccati dal fondo con pane o bigattini."
+  },
+  {
+    "nome": "Porto di Kélibia",
+    "lat": 36.8364,
+    "lon": 11.1169,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Saraghi Maggiori, Spigole, Salpe",
+    "region": "Cap Bon",
+    "tips": "Il molo foraneo esterno offre profondità e schiuma. Ideale con vento di scirocco moderato."
+  },
+  {
+    "nome": "Porto di Hammamet (Vecchio forte)",
+    "lat": 36.3947,
+    "lon": 10.6125,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Occhiate, Cefali",
+    "region": "Cap Bon",
+    "tips": "Pescare sotto le mura della fortezza di notte. Fondale misto, usare pasture saporite al formaggio."
+  },
+  {
+    "nome": "Molo canale di Hergla",
+    "lat": 36.0314,
+    "lon": 10.5125,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Cefali",
+    "region": "Sousse / Sahel",
+    "tips": "Canale di uscita della laguna ricco di foraggio. Pescare in trattenuta nella scia della corrente."
+  },
+  {
+    "nome": "Molo del Porto di Sousse",
+    "lat": 35.8283,
+    "lon": 10.6447,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "region": "Sousse / Sahel",
+    "tips": "Zona commerciale profonda. Muovendosi lungo i moli interni si insidiano spigole attive all'ombra delle navi."
+  },
+  {
+    "nome": "Porto di Monastir",
+    "lat": 35.7789,
+    "lon": 10.8341,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Occhiate, Saraghi, Spigole",
+    "region": "Sousse / Sahel",
+    "tips": "Moli esterni molto puliti. Sfruttare la pasturazione a bigattino sfuso durante i cambi di luce."
+  },
+  {
+    "nome": "Porto di Mahdia (Zona faro)",
+    "lat": 35.5056,
+    "lon": 11.0764,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Saraghi Pizzuti, Spigole, Cefali",
+    "region": "Mahdia",
+    "tips": "Punta protesa nel mare con fondale roccioso battuto. Richiede canne robuste per gestire i grossi saraghi."
+  },
+  {
+    "nome": "Porto di Sfax (Moli interni)",
+    "lat": 34.7294,
+    "lon": 10.7694,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Cefali, Spigole",
+    "region": "Sfax",
+    "tips": "Acque calme e ricche di nutrienti. Tecnica regina con il pastarello di pane o la sarda macinata."
+  },
+  {
+    "nome": "Diga Foranea di Gabès",
+    "lat": 33.9014,
+    "lon": 10.1114,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Saraghi, Orate",
+    "region": "Gabès",
+    "tips": "Fondale profondo esposto alla marea. Pescare stesi sul fondo con galleggianti scorrevoli da 4-5 grammi."
+  },
+  {
+    "nome": "Porto di Houmt Souk (Isola di Djerba)",
+    "lat": 33.8864,
+    "lon": 10.8583,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Orate, Cefali",
+    "region": "Djerba",
+    "tips": "I moli esterni intercettano i flussi di pesce della laguna. Ottimo al culmine dell'alta marea."
+  },
+  {
+    "nome": "Porto di Tabarka (Port de Pêche)",
+    "lat": 36.9586,
+    "lon": 8.7583,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Saraghi, Pagelli",
+    "region": "Biserta",
+    "tips": "Lanciare all'imboccatura esterna su fondale misto. Ottimo l'innesco del bibi o del verme solitario di notte."
+  },
+  {
+    "nome": "Molo dei pescatori di Melloula (Tabarka)",
+    "lat": 36.9639,
+    "lon": 8.7114,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi Maggiori, Tanute, Corvine",
+    "region": "Biserta",
+    "tips": "Fondale roccioso e frastagliato. Usare piombi a perdere o montature short-arm corte per evitare incagli."
+  },
+  {
+    "nome": "Scogliere di Cap Negro (Sidi Mechreg)",
+    "lat": 37.0319,
+    "lon": 8.9344,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Grosse Orate, Dotti, Saraghi",
+    "region": "Biserta",
+    "tips": "Spot selvaggio con roccia e posidonia. Richiede fili robusti in bobina e piombi pesanti idrodinamici."
+  },
+  {
+    "nome": "Canale di Biserta (Zona imboccatura)",
+    "lat": 37.2714,
+    "lon": 9.8739,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate Reali, Spigole, Gronghi",
+    "region": "Biserta",
+    "tips": "Forte corrente sul fondo causata dallo scambio lagunare. Usare piombi a saponetta e terminali lunghi."
+  },
+  {
+    "nome": "Diga di Menzel Bourguiba (Interno lago di Biserta)",
+    "lat": 37.1539,
+    "lon": 9.7947,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Mormore, Anguille",
+    "region": "Biserta",
+    "tips": "Fondale fangoso e ricco di molluschi. Utilizzare il pasturatore (feeder) caricato a sarda o bigattini."
+  },
+  {
+    "nome": "Scogliera del Faro di Cap Blanc",
+    "lat": 37.3364,
+    "lon": 9.8386,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi Pizzuti, Dotti, Denticiotti",
+    "region": "Biserta",
+    "tips": "Fondale subito profondo e roccioso. Pesca pesante a fondo rasente lo scalino di roccia, esca dura selettiva."
+  },
+  {
+    "nome": "Diga Vecchia di Cap Zebib (Metline)",
+    "lat": 37.2714,
+    "lon": 10.0639,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi, Orate, Triglie di scoglio",
+    "region": "Biserta",
+    "tips": "Presenza di forti correnti laterali. Lanciare nelle radure di sabbia tra le praterie di posidonia."
+  },
+  {
+    "nome": "Molo del Porto di Ghar El Melh",
+    "lat": 37.1686,
+    "lon": 10.1947,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore, Orate, Sformi",
+    "region": "Biserta",
+    "tips": "Fondale sabbioso-misto pulito. Molto redditizio il ledgering leggero all'alba con l'arenicola locale."
+  },
+  {
+    "nome": "Canale di La Goulette",
+    "lat": 36.8114,
+    "lon": 10.3014,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate Giganti, Spigole, Ombrine",
+    "region": "Tunisi",
+    "tips": "Fondale portuale profondo. Sfruttare l'azione notturna innescando il granchio vivo o il bibi sul fondo del canale."
+  },
+  {
+    "nome": "Scogliera di La Marsa (Zona Corniche)",
+    "lat": 36.8839,
+    "lon": 10.3347,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi, Orate, Triglie",
+    "region": "Tunisi",
+    "tips": "Fondale misto roccia e sabbia a corta distanza. Usare piombi scorrevoli leggeri per assecondare la risacca."
+  },
+  {
+    "nome": "Molo di Gammarth Marina",
+    "lat": 36.9364,
+    "lon": 10.2914,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Mormore, Saraghi",
+    "region": "Tunisi",
+    "tips": "Lanciare dal molo foraneo verso il largo sulla sabbia pulita. Consigliato l'uso dell'americano o del bibi."
+  },
+  {
+    "nome": "Pontile di Radès (Foce del canale)",
+    "lat": 36.8042,
+    "lon": 10.2786,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Spigole, Gronghi, Serra",
+    "region": "Tunisi",
+    "tips": "Acque calde industriali. Pescare a fondo di notte con il trancio di sarda o il cefalo vivo sul fondo."
+  },
+  {
+    "nome": "Porto di Kélibia (Lato esterno molo foraneo)",
+    "lat": 36.8364,
+    "lon": 11.1169,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Grosse Orate, Saraghi, Pagelli",
+    "region": "Cap Bon",
+    "tips": "Spot profondo esposto al mare aperto. Terminali lunghi in fluorocarbon e ami d'acciaio per resistere alle orate."
+  },
+  {
+    "nome": "Porto di Hammamet (Vecchio forte)",
+    "lat": 36.3947,
+    "lon": 10.6125,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Mormore, Saraghi",
+    "region": "Cap Bon",
+    "tips": "Fondale sabbioso misto vicino alle mura. Ottima la pesca d'attesa nelle notti di luna piena con l'arenicola."
+  },
+  {
+    "nome": "Molo canale di Hergla",
+    "lat": 36.0314,
+    "lon": 10.5125,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Spigole, Orate, Cefali di fondo",
+    "region": "Sousse / Sahel",
+    "tips": "Uscita della laguna. Usare piombi leggeri a scorrere per far muovere l'esca naturalmente sul fondale."
+  },
+  {
+    "nome": "Diga del Porto di Chott Meriem",
+    "lat": 35.9286,
+    "lon": 10.5639,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore, Orate, Razze",
+    "region": "Sousse / Sahel",
+    "tips": "Fondale sabbioso finissimo. Lanciare a lunga distanza con fili sottili in bobina (beach ledgering)."
+  },
+  {
+    "nome": "Molo del Porto di Sousse",
+    "lat": 35.8283,
+    "lon": 10.6447,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate Reali, Pagelli, Gronghi",
+    "region": "Sousse / Sahel",
+    "tips": "Moli commerciali interni profondi. Sfruttare le ore notturne calando l'esca parallelamente alle banchine."
+  },
+  {
+    "nome": "Scogliera di Monastir (Zona Falaise)",
+    "lat": 35.7769,
+    "lon": 10.8114,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi Maggiori, Orate, Triglie",
+    "region": "Sousse / Sahel",
+    "tips": "Scogliera naturale alta con fondale misto roccia/alga. Richiede l'uso del gambero o del bibi per evitare il disturbo."
+  },
+  {
+    "nome": "Porticciolo di Ksibet El Mediouni",
+    "lat": 35.6847,
+    "lon": 10.8586,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Mormore",
+    "region": "Sousse / Sahel",
+    "tips": "Fondale interno molto basso e calmo. Pesca finissima a ledgering con piombi da 20-30 grammi e fili invisibili."
+  },
+  {
+    "nome": "Porto di Mahdia (Zona faro)",
+    "lat": 35.5056,
+    "lon": 11.0764,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi Pizzuti, Orate, Scorfani",
+    "region": "Mahdia",
+    "tips": "Punta rocciosa battuta dalle correnti del canale. Usare montature corte e robuste rasente la base della barriera."
+  },
+  {
+    "nome": "Scogliera di Salakta",
+    "lat": 35.3944,
+    "lon": 11.0514,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Saraghi, Triglie di fango",
+    "region": "Mahdia",
+    "tips": "Fondale misto a ridosso delle rocce piatte. Innescare il verme solitario o pezzi di seppia fresca."
+  },
+  {
+    "nome": "Molo di Chebba",
+    "lat": 35.2339,
+    "lon": 11.1514,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore Giganti, Orate, Sformi",
+    "region": "Mahdia",
+    "tips": "La costa digrada dolcemente verso la sabbia. Lanciare fuori dal molo cercando la massima distanza con l'arenicola."
+  },
+  {
+    "nome": "Isole Kerkennah (Molo di Sidi Youssef)",
+    "lat": 34.6556,
+    "lon": 10.9814,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Spigole, Saraghi",
+    "region": "Sfax",
+    "tips": "Spot eccellente durante il giro di marea. Lanciare nel taglio di corrente che muove il nutrimento sulle secche."
+  },
+  {
+    "nome": "Molo del Porto di Mahres",
+    "lat": 34.5264,
+    "lon": 10.5056,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Mormore, Razze",
+    "region": "Sfax",
+    "tips": "Fondale fangoso molto ricco di vermi locali. Ottimo l'utilizzo del pasturatore da fondo riempito con pastura al formaggio."
+  },
+  {
+    "nome": "Porto di Sfax (Moli interni)",
+    "lat": 34.7294,
+    "lon": 10.7694,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Spigole di fondo",
+    "region": "Sfax",
+    "tips": "Zona industriale riparata. Pescare a fondo d'attesa rasente le strutture metalliche usando come esca la cozza."
+  },
+  {
+    "nome": "Diga Foranea di Gabès",
+    "lat": 33.9014,
+    "lon": 10.1114,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate Reali, Saraghi, Ombrine",
+    "region": "Gabès",
+    "tips": "Fondale profondo soggetto a forti escursioni di marea. Usare piombi a piramide per mantenere ferma l'esca."
+  },
+  {
+    "nome": "Diga del Porto di Zarat",
+    "lat": 33.6814,
+    "lon": 10.3447,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore, Orate, Triglie",
+    "region": "Gabès",
+    "tips": "Fondale sabbioso misto a alghe basse. Usare terminali lunghi (pop-up) per tenere l'esca sollevata dalla posidonia."
+  },
+  {
+    "nome": "Porto di Houmt Souk (Isola di Djerba)",
+    "lat": 33.8864,
+    "lon": 10.8583,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Saraghi, Spigole",
+    "region": "Djerba",
+    "tips": "Lanciare dal lato esterno verso i canali di marea deep. Massima resa durante il picco di alta marea."
+  },
+  {
+    "nome": "Molo di Aghir (Isola di Djerba)",
+    "lat": 33.7539,
+    "lon": 11.0114,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Mormore, Razze",
+    "region": "Djerba",
+    "tips": "Zona pianeggiante con sabbia e roccia piatta. Sfruttare i calamenti sottili e l'arenicola per i grufolatori diurni."
+  },
+  {
+    "nome": "Pontile di El Kantara (Sotto il ponte romano)",
+    "lat": 33.6794,
+    "lon": 10.9533,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Spigole, Orate Giganti, Saraghi",
+    "region": "Djerba",
+    "tips": "Correnti fortissime sotto il ponte. Obbligatorio usare piombi pesanti a tenuta (spike) e innescare il granchio vivo."
+  },
+  {
+    "nome": "Molo di Beni Khiar",
+    "lat": 36.4614,
+    "lon": 10.7933,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Saraghi, Occhiate",
+    "region": "Cap Bon",
+    "tips": "Molo calmo perfetto per la pesca notturna. Usare galleggianti leggeri da 1.5g e bigattino a passare."
+  },
+  {
+    "nome": "Porto di El Haouaria (Punta del Cap Bon)",
+    "lat": 37.0514,
+    "lon": 11.0189,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Saraghi Pizzuti, Occhiate Giganti",
+    "region": "Cap Bon",
+    "tips": "Fondale roccioso profondo e acque limpidissime. Richiede canne lunghe e terminali invisibili di notte."
+  },
+  {
+    "nome": "Molo del Porto di Mahres",
+    "lat": 34.5264,
+    "lon": 10.5056,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Cefali, Saraghi",
+    "region": "Sfax",
+    "tips": "Fondale fangoso molto calmo. Street fishing notturno rasente i pescherecci ormeggiati con coreano locale."
+  },
+  {
+    "nome": "Isole Kerkennah (Molo di Sidi Youssef)",
+    "lat": 34.6556,
+    "lon": 10.9814,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Saraghi, Occhiate",
+    "region": "Sfax",
+    "tips": "Punto di forte scambio idrico tra le secche lagunari. Pescare sul taglio della corrente durante l'alta marea."
+  },
+  {
+    "nome": "Molo di Aghir (Isola di Djerba)",
+    "lat": 33.7539,
+    "lon": 11.0114,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Orate, Saraghi, Cefali",
+    "region": "Djerba",
+    "tips": "Zona pianeggiante con fondale misto. Pescare corti nelle ore serali trattenendo l'esca vicino alle rocce artificiali."
+  },
+  {
+    "nome": "Pontile di El Kantara (Djerba - Sotto il ponte romano)",
+    "lat": 33.6794,
+    "lon": 10.9533,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Grosse Spigole, Saraghi",
+    "region": "Djerba",
+    "tips": "Correnti fortissime nel canale. Usare galleggianti a uovo pesanti trattenendo la lenza nella scia dei piloni."
+  },
+  {
+    "nome": "Porto di Zarzis",
+    "lat": 33.4914,
+    "lon": 11.1214,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Orate, Saraghi",
+    "region": "Medenine",
+    "tips": "Molo foraneo profondo. Molto redditizio all'alba impostando una spallinata fluida e innescando il coreano."
+  },
+  {
+    "nome": "Molo di Chebba",
+    "lat": 35.2339,
+    "lon": 11.1514,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Spigole, Occhiate, Saraghi Maggiori",
+    "region": "Mahdia",
+    "tips": "Il molo si allunga su un fondale sabbioso digradante. Pescare a mezz'acqua di notte fiondando bigattini."
+  },
+  {
+    "nome": "Scogliera di Salakta",
+    "lat": 35.3944,
+    "lon": 11.0514,
+    "desc": "",
+    "technique": "Bolognese",
+    "target": "Saraghi, Occhiate, Salpe",
+    "region": "Mahdia",
+    "tips": "Rocce piatte naturali affioranti. Pescare nella schiuma sollevata dalla risacca con galleggianti corti e tozzi."
+  },
+  {
+    "nome": "Molo di Korba",
+    "lat": 36.5739,
+    "lon": 11.1614,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore Giganti, Orate",
+    "region": "Cap Bon",
+    "tips": "Il molo taglia le secche sabbiose esterne. Lanciare a fondo a ridosso della spiaggia con piombo scorrevoli e arenicola."
+  },
+  {
+    "nome": "Scogliere di El Haouaria (Punta del Cap Bon)",
+    "lat": 37.0514,
+    "lon": 11.0189,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Saraghi Pizzuti, Denticiotti, Tanute",
+    "region": "Cap Bon",
+    "tips": "Fondale subito profondo e roccioso. Pesca pesante a fondo con piombo a perdere, usare esche dure come la seppia."
+  },
+  {
+    "nome": "Scogliera di Beni Khiar",
+    "lat": 36.4614,
+    "lon": 10.7933,
+    "desc": "",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, Saraghi, Triglie di scoglio",
+    "region": "Cap Bon",
+    "tips": "Fondale misto roccia e sabbia a corta distanza. Usare piombi leggeri per assecondare la risacca serale."
+  },
+  {
+    "nome": "Porto di Kélibia (Molo Est)",
+    "lat": 36.8344,
+    "lon": 11.1122,
+    "desc": "Uno dei porti pescherecci più importanti della regione, dominato dalla fortezza. Il molo foraneo esterno offre ottimi fondali per la bolognese, con correnti costanti.",
+    "technique": "Bolognese",
+    "target": "Cefali, spigole, saraghi e orate",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliere di El Haouaria (Vicino alle Grotte Puniche)",
+    "lat": 37.0583,
+    "lon": 10.9992,
+    "desc": "Punta settentrionale di Cap Bon con scogliere frastagliate e acque cristalline. Richiede canne lunghe (7 metri) per superare i massi sommersi e gestire la trattenuta con mare leggermente mosso.",
+    "technique": "Bolognese",
+    "target": "Saraghi maggiori, occhiate e spigole",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Porticciolo di Sidi Daoud",
+    "lat": 37.0164,
+    "lon": 10.9135,
+    "desc": "Famoso storicamente per la mattanza delle tonnare, offre banchine e scogliere riparate ideali per una pesca a passata tecnica a ridosso delle strutture.",
+    "technique": "Bolognese",
+    "target": "Cefali calamita, spigole e occhiate",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Scogliera di Korbous (Sorgenti Termali)",
+    "lat": 36.8228,
+    "lon": 10.5739,
+    "desc": "Zona costiera con falesie dove l'acqua calda termale si riversa in mare, creando un microclima che attira moltissimo pesce bianco.",
+    "technique": "Bolognese",
+    "target": "Salpe, saraghi, occhiate e cefali",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Molo di Yasmine Hammamet",
+    "lat": 36.3715,
+    "lon": 10.5368,
+    "desc": "Grande porto turistico nella parte meridionale della penisola. Le scogliere esterne offrono un fondale sabbioso/misto profondo, ideale per pescare a mezz'acqua con il bigattino o il pastarello.",
+    "technique": "Bolognese",
+    "target": "Spigole, orate e boga",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Mansoura (Kélibia)",
+    "lat": 36.8521,
+    "lon": 11.1214,
+    "desc": "Spiaggia di sabbia bianca finissima con fondale che degrada dolcemente, intervallato da zone di grotto. Eccezionale per la pesca a fondo a lunga distanza sia diurna che notturna.",
+    "technique": "Pesca a Fondo / Surfcasting",
+    "target": "Orate, mormore e saraghi pizzuti",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di El Haouaria (Plage Ras el Drak)",
+    "lat": 37.0754,
+    "lon": 11.0342,
+    "desc": "Grande spiaggia esposta alle correnti del Canale di Sicilia. Con mare mosso attira grandi predatori accostati nei canaloni di sabbia creati dalle onde.",
+    "technique": "Pesca a Fondo / Surfcasting pesante",
+    "target": "Spigole, ombrine e grosse orate",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Korba (Plage Tazarka)",
+    "lat": 36.5684,
+    "lon": 10.8711,
+    "desc": "Lungo litorale sabbioso della costa orientale, molto lineare e pulito. Perfetto per il beach ledgering leggero alla ricerca di grufolatori sulla corta e media distanza.",
+    "technique": "Pesca a Fondo / Beach Ledgering",
+    "target": "Mormore, triglie di fango e sogliole",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Nabeul (Plage Maamoura)",
+    "lat": 36.4612,
+    "lon": 10.7985,
+    "desc": "Zona sabbiosa situata vicino a una laguna costiera. Il costante ricambio biologico attira pesci da fondo di ottima taglia, soprattutto durante le mareggiate in scaduta.",
+    "technique": "Pesca a Fondo / Surfcasting",
+    "target": "Orate, spigole e leccie stella",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Baia di Hammamet (Spiaggia Nord)",
+    "lat": 36.4125,
+    "lon": 10.6314,
+    "desc": "Spiaggia ampia e riparata dai venti settentrionali. Il fondale è interamente sabbioso e pulito, ideale per pescare con piombi leggeri e terminali lunghi (long arm) senza rischio di incaglio.",
+    "technique": "Pesca a Fondo / Beach Ledgering",
+    "target": "Mormore, orate e ombrine",
+    "region": "Cap Bon"
+  },
+  {
+    "nome": "Spiaggia di Lemaya (Plage Lemaya)",
+    "lat": 33.9842,
+    "lon": 10.0521,
+    "desc": "Grande spiaggia sabbiosa a nord del centro cittadino, caratterizzata da ampie secche interrotte da canaloni naturali creati dalle maree, ottima per il surfcasting a lunga distanza.",
+    "technique": "Surfcasting",
+    "target": "Grosse orate, mormore e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Gannouch (Plage de Ghannouch)",
+    "lat": 33.9314,
+    "lon": 10.0815,
+    "desc": "Situata vicino alla zona industriale e portuale, questa spiaggia risente di forti correnti che muovono il fondale sabbioso, attirando predatori e grufolatori in cerca di cibo.",
+    "technique": "Surfcasting",
+    "target": "Spigole, orate e leccie stella",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Chott El Romman",
+    "lat": 33.8958,
+    "lon": 10.1142,
+    "desc": "Litorale molto ampio e lineare con fondale sabbioso pulito e digradante. Rende al massimo durante le ore notturne o con mareggiata in scaduta.",
+    "technique": "Surfcasting",
+    "target": "Mormore, ombrine e saraghi",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Zarat (Plage de Zarat)",
+    "lat": 33.6825,
+    "lon": 10.3411,
+    "desc": "Situata nella parte meridionale del governatorato, vicino al villaggio di pescatori. È una zona selvaggia con un ecosistema ricchissimo e forte escursione di marea.",
+    "technique": "Surfcasting",
+    "target": "Orate reali, ombrine boccadoro e squali piatti",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Kettana (Plage de Kettana)",
+    "lat": 33.7844,
+    "lon": 10.2235,
+    "desc": "Spiaggia isolata e poco frequentata dai bagnanti, perfetta per impostare battute di pesca diurne a beach ledgering o surfcasting leggero sulla media distanza.",
+    "technique": "Surfcasting",
+    "target": "Mormore, triglie di fango e sogliole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Casino (Plage du Casino)",
+    "lat": 33.8864,
+    "lon": 10.1258,
+    "desc": "La spiaggia cittadina principale di Gabès. Nonostante la vicinanza al centro, le sue secche sabbiose sono eccellenti per il surfcasting notturno quando i bagnanti lasciano il litorale.",
+    "technique": "Surfcasting",
+    "target": "Mormore, leccie stella e orate",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Oudref (Plage d'Oudref / Akarit)",
+    "lat": 34.0722,
+    "lon": 10.0214,
+    "desc": "Situata nella zona nord della regione, vicino alla foce dell'Oued Akarit. La presenza di acqua dolce e fango misto a sabbia crea un'area di pascolo pazzesca per i pesci di fondo.",
+    "technique": "Surfcasting",
+    "target": "Spigole, grosse orate e cefali",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Bouchemma",
+    "lat": 33.9145,
+    "lon": 10.0632,
+    "desc": "Tratto di costa selvaggio e poco antropizzato. Presenta un fondale sabbioso molto basso che richiede lanci lunghi per raggiungere la fascia di passaggio dei grufolatori.",
+    "technique": "Surfcasting",
+    "target": "Mormore e ombrine",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Teboulbou (Plage de Thyna / Teboulbou)",
+    "lat": 33.8511,
+    "lon": 10.1584,
+    "desc": "Zona costiera situata a sud del porto di Gabès. Il fondale è ricco di piccoli canali naturali dove il pesce entra in attività soprattutto durante il picco di alta marea.",
+    "technique": "Surfcasting",
+    "target": "Orate, saraghi e triglie di fango",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Hicha (Plage d'El Hicha)",
+    "lat": 34.1852,
+    "lon": 10.0089,
+    "desc": "Si trova al confine settentrionale del governatorato di Gabès. È una spiaggia completamente incontaminata, battuta da forti venti laterali, ideale per il surfcasting pesante in condizioni di mare mosso.",
+    "technique": "Surfcasting",
+    "target": "Spigole, ombrine boccadoro e pesci serra",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Porto Peschereccio di Gabès (Molo Est)",
+    "lat": 33.8994,
+    "lon": 10.1165,
+    "desc": "La punta esterna del molo foraneo offre acque profonde e forti correnti. Spot ideale per lo spinning con jerkbait e popper a caccia di predatori pelagici.",
+    "technique": "Spinning",
+    "target": "Pesci serra, leccie e barracuda",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Foce dell'Oued Gabès (Oasi Marittima)",
+    "lat": 33.8828,
+    "lon": 10.1294,
+    "desc": "Punto d'incontro tra le acque dell'oasi e il mare. Il costante apporto di nutrimento attira moltissimo pesce foraggio, rendendolo lo spot perfetto per lo spinning leggero con esche siliconiche.",
+    "technique": "Spinning",
+    "target": "Spigole e leccie stella",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Barriera Frangiflutti di Ghannouch",
+    "lat": 33.9392,
+    "lon": 10.0911,
+    "desc": "Scogliera artificiale protettiva vicino alla zona industriale. Le correnti e le strutture sommerse creano l'habitat perfetto per i predatori che cacciano a ridosso dei massi.",
+    "technique": "Spinning",
+    "target": "Spigole, barracuda e pesci serra",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Porticciolo di Zarat (Banchine esterne)",
+    "lat": 33.6745,
+    "lon": 10.3524,
+    "desc": "Piccolo scalo peschereccio a sud di Gabès. L'uscita del canale e le banchine esterne sono ottime durante i cambi di marea per insidiare i predatori in caccia.",
+    "technique": "Spinning",
+    "target": "Spigole e pesci serra",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Foce dell'Oued Akarit",
+    "lat": 34.0681,
+    "lon": 10.0247,
+    "desc": "Foce fluviale nella zona nord della regione. La variazione di salinità e il movimento dell'acqua attirano i branchi di cefali e, di conseguenza, i grandi predatori costieri.",
+    "technique": "Spinning",
+    "target": "Grandi spigole e leccie amia",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Molo Turistico di Casino Plage",
+    "lat": 33.8852,
+    "lon": 10.1271,
+    "desc": "Pontile e scogliera situati sul litorale cittadino. Offre un ottimo raggio di azione per lo spinning notturno o all'alba, specialmente nei periodi di mareggiata in scaduta.",
+    "technique": "Spinning",
+    "target": "Spigole e leccie stella",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Scogliera della Centrale Termica (Gabès Sud)",
+    "lat": 33.8644,
+    "lon": 10.1415,
+    "desc": "Zona costiera caratterizzata dallo scarico di acque calde della centrale. Questo flusso crea un hotspot termico permanente che attira costantemente branchi di predatori anche in pieno inverno.",
+    "technique": "Spinning",
+    "target": "Pesci serra, barracuda e leccie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Canale di Scarico di Teboulbou",
+    "lat": 33.8421,
+    "lon": 10.1632,
+    "desc": "Sbocco d'acqua artificiale che muove costantemente il fondale sabbioso circostante. Ottimo per pescare con piccoli metal jig o wtd nelle ore di sole alto.",
+    "technique": "Spinning",
+    "target": "Leccie stella, aguglie e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Secche di Kettana",
+    "lat": 33.7712,
+    "lon": 10.2418,
+    "desc": "Punta costiera mista a rocce e sabbia dove il fondale crea delle piccole secche naturali raggiungibili con lunghi lanci. Ottima per lo spinning pesante con popper.",
+    "technique": "Spinning",
+    "target": "Leccie amia e grandi pesci serra",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Molo Nord della Zona Industriale",
+    "lat": 33.9218,
+    "lon": 10.0894,
+    "desc": "Struttura artificiale interdetta alle spiagge balneari. La tranquillità del posto e la profondità del fondale attirano predatori di taglia importante durante le ore notturne.",
+    "technique": "Spinning",
+    "target": "Barracuda, pesci serra e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Porto Peschereccio di Gabès (Interno Banchine)",
+    "lat": 33.8981,
+    "lon": 10.1152,
+    "desc": "Le banchine interne del porto, illuminate di notte, attirano minutaglia e di conseguenza grandi branchi di seppie e calamari. Fondale fangoso e profondo.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Molo Foraneo di Ghannouch",
+    "lat": 33.9385,
+    "lon": 10.0924,
+    "desc": "Scogliera artificiale esposta alle correnti esterne. La presenza di massi sommersi crea il nascondiglio ideale per le secche e i calamari in caccia nei cambi di luce.",
+    "technique": "Eging",
+    "target": "Calamari e seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Porticciolo di Zarat (Canale d'Ingresso)",
+    "lat": 33.6738,
+    "lon": 10.3519,
+    "desc": "Il canale d'ingresso del porticciolo risente molto delle maree. Durante l'alta marea, i cefalopodi entrano nel canale per cacciare i piccoli crostacei.",
+    "technique": "Eging",
+    "target": "Seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Pontile di Casino Plage",
+    "lat": 33.8845,
+    "lon": 10.1265,
+    "desc": "Struttura cittadina con pali sommersi che creano ombra e riparo. Molto comodo per l'eging notturno a caccia di seppie sulla corta distanza.",
+    "technique": "Eging",
+    "target": "Seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Scogliera Sud della Centrale Termica",
+    "lat": 33.8631,
+    "lon": 10.1428,
+    "desc": "La zona riscaldata dallo scarico attira costantemente gamberetti e piccoli pesci. Questo microclima rende lo spot attivo per i cefalopodi anche nei mesi più freddi.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Banchina Industriale Nord (Gabès)",
+    "lat": 33.9225,
+    "lon": 10.0902,
+    "desc": "Zona con banchine alte e fondale profondo. Ottimo spot per far lavorare gli egi di taglia 3.0 o 3.5 a stretto contatto con il fondo fangoso.",
+    "technique": "Eging",
+    "target": "Grandi calamari",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Foce dell'Oued Gabès (Lati in muratura)",
+    "lat": 33.8835,
+    "lon": 10.1281,
+    "desc": "Il tratto terminale canalizzato del fiume offre sponde pulite da cui lanciare. Le seppie si concentrano qui per intercettare il passaggio del pesce foraggio.",
+    "technique": "Eging",
+    "target": "Seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Anfratti Rocciosi di Kettana",
+    "lat": 33.7725,
+    "lon": 10.2405,
+    "desc": "Punto costiero dove la sabbia lascia spazio a piccoli banchi di roccia naturale sommersa. Richiede egi a affondamento lento (shallow) per evitare incagli.",
+    "technique": "Eging",
+    "target": "Seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Teboulbou (Vicino alle vecchie strutture)",
+    "lat": 33.8434,
+    "lon": 10.1612,
+    "desc": "Presenza di vecchi pali in legno e detriti sommersi su fondale basso. Spot ideale per l'eging a vista all'alba o al tramonto con mare calmo.",
+    "technique": "Eging",
+    "target": "Seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Scogliera di Chott El Romman",
+    "lat": 33.8942,
+    "lon": 10.1158,
+    "desc": "Tratto di scogliera artificiale lineare che unisce la spiaggia al porto. Offre un corridoio di transito perfetto per i calamari durante le ore notturne.",
+    "technique": "Eging",
+    "target": "Calamari e seppie",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Porto Peschereccio di Gabès (Molo Interno)",
+    "lat": 33.8988,
+    "lon": 10.1159,
+    "desc": "Banchine interne con fondale profondo e correnti calme. Ideale per la pesca al colpo con galleggianti leggeri da 1-2 grammi, pasturando a fionda con bigattino o sarda tritata.",
+    "technique": "Bolognese",
+    "target": "Cefali, spigole e saraghi",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Molo Est di Ghannouch",
+    "lat": 33.9379,
+    "lon": 10.0931,
+    "desc": "Scogliera artificiale esposta a correnti marine costanti. Richiede l'uso di canne lunghe (7 metri) per superare i massi sommersi alla base e trattenere l'esca nella schiuma.",
+    "technique": "Bolognese",
+    "target": "Saraghi maggiori, occhiate e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Foce Canalizzata dell'Oued Gabès",
+    "lat": 33.8831,
+    "lon": 10.1288,
+    "desc": "Il canale terminale del fiume risente molto dell'escursione di marea. Durante l'alta marea si crea una corrente di risalita perfetta per la pesca a passata sfiorando il fondo.",
+    "technique": "Bolognese",
+    "target": "Cefali calamita e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Pontile di Casino Plage (Lati esterni)",
+    "lat": 33.8849,
+    "lon": 10.1268,
+    "desc": "Struttura cittadina con pali che offrono ombra. Ottimo spot per pescare a mezz'acqua con il pastarello (impasto di sarda e pane) o con il verme di sabbia locale.",
+    "technique": "Bolognese",
+    "target": "Salpe, cefali e leccie stella",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Scogliera della Centrale Termica",
+    "lat": 33.8638,
+    "lon": 10.1422,
+    "desc": "Hotspot termico grazie allo scarico di acque calde. La costante presenza di minutaglia attira i pesci bianchi e i predatori; molto tecnico a causa della corrente artificiale.",
+    "technique": "Bolognese",
+    "target": "Spigole, cefali e occhiate",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Banchina Industriale Nord (Gabès)",
+    "lat": 33.9221,
+    "lon": 10.0898,
+    "desc": "Pareti verticali con fondale importante fin sotto la punta della canna. Permette l'utilizzo di galleggianti scorrevoli o piombature raggruppate per calare l'esca rapidamente.",
+    "technique": "Bolognese",
+    "target": "Grandi cefali e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Porticciolo di Zarat (Molo di Sottoflutto)",
+    "lat": 33.6741,
+    "lon": 10.3521,
+    "desc": "Piccola scogliera riparata nella parte sud del governatorato. Acque calme adatte alla pesca di precisione nelle ore dell'alba e del tramonto utilizzando terminali sottili.",
+    "technique": "Bolognese",
+    "target": "Saraghi, orate e salpe",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Canale di Scarico di Teboulbou",
+    "lat": 33.8425,
+    "lon": 10.1628,
+    "desc": "Sbocco d'acqua che crea una scia di schiuma e turbolenza sulla spiaggia sabbiosa. Posizionandosi sui massi laterali si può far compiere al galleggiante una passata naturale.",
+    "technique": "Bolognese",
+    "target": "Spigole e leccie stella",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Molo Nord della Zona Industriale",
+    "lat": 33.9212,
+    "lon": 10.0889,
+    "desc": "Zona artificiale profonda e poco disturbata dal turismo balneare. Ottimo spot per impostare una sessione di pesca notturna alla ricerca dei grandi esemplari di spigola.",
+    "technique": "Bolognese",
+    "target": "Spigole e saraghi",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Scogliera Lineare di Chott El Romman",
+    "lat": 33.8948,
+    "lon": 10.1162,
+    "desc": "Tratto di massi frangiflutti parallelo alla costa. Il fondale digrada lentamente, richiedendo un lancio del galleggiante leggermente più distante rispetto alla banchina portuale.",
+    "technique": "Bolognese",
+    "target": "Cefali, occhiate e saraghi",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Lemaya (Plage Lemaya)",
+    "lat": 33.9842,
+    "lon": 10.0521,
+    "desc": "Grande spiaggia sabbiosa a nord di Gabès. Caratterizzata da ampie secche interrotte da canaloni naturali, è uno spot perfetto per posizionare esche sul fondo alla ricerca dei grufolatori.",
+    "technique": "Pesca a Fondo",
+    "target": "Grosse orate, mormore e spigole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Gannouch (Plage de Ghannouch)",
+    "lat": 33.9314,
+    "lon": 10.0815,
+    "desc": "Litorale sabbioso esposto a forti correnti marine vicino alla zona industriale. Il movimento dell'acqua scalza continuamente il fondale, portando alla luce anellidi e molluschi.",
+    "technique": "Pesca a Fondo",
+    "target": "Spigole, orate e leccie stella",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Chott El Romman",
+    "lat": 33.8958,
+    "lon": 10.1142,
+    "desc": "Litorale molto lineare con fondale sabbioso pulito. Ottimo spot per una pesca a fondo leggera o beach ledgering con lunghi terminali per insidiare il pesce diffidente.",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore, ombrine e saraghi",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Zarat (Plage de Zarat)",
+    "lat": 33.6825,
+    "lon": 10.3411,
+    "desc": "Area selvaggia a sud del governatorato con una fortissima escursione di marea. Il fondale ricco di nutrimento la rende una delle mete migliori per la caccia ai grandi esemplari.",
+    "technique": "Pesca a Fondo",
+    "target": "Orate reali, ombrine boccadoro e squali piatti",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Kettana (Plage de Kettana)",
+    "lat": 33.7844,
+    "lon": 10.2235,
+    "desc": "Spiaggia isolata e molto tranquilla con fondale misto a chiazze di grotto sommerso. Richiede l'uso di piombi a perdere o con alette per evitare l'incaglio durante il recupero.",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore, triglie di fango e sogliole",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Casino (Plage du Casino)",
+    "lat": 33.8864,
+    "lon": 10.1258,
+    "desc": "Arenile cittadino molto ampio. Durante le ore notturne, il pascolo delle mormore si sposta a ridosso del bagnasciuga, permettendo ottime catture anche a corta distanza.",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore, leccie stella e orate",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Oudref (Plage d'Oudref / Akarit)",
+    "lat": 34.0722,
+    "lon": 10.0214,
+    "desc": "Spiaggia situata nei pressi della foce dell'Oued Akarit. Il mix di acqua dolce e fango crea una zona di pascolo fangoso-sabbiosa amatissima da tutte le specie costiere.",
+    "technique": "Pesca a Fondo",
+    "target": "Spigole, grosse orate e cefali",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Bouchemma",
+    "lat": 33.9145,
+    "lon": 10.0632,
+    "desc": "Tratto di costa incontaminato e scarsamente frequentato. Presenta un fondale molto basso che obbliga a lanciare zavorre aerodinamiche per raggiungere i canali di passaggio del pesce.",
+    "technique": "Pesca a Fondo",
+    "target": "Mormore e ombrine",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Teboulbou (Plage de Thyna / Teboulbou)",
+    "lat": 33.8511,
+    "lon": 10.1584,
+    "desc": "Arenile posizionato a sud del porto. Il fondale sabbioso è modellato dalle maree e i pesci entrano in forte attività di alimentazione soprattutto durante il picco di alta marea.",
+    "technique": "Pesca a Fondo",
+    "target": "Orate, saraghi e triglie di fango",
+    "region": "Gabès"
+  },
+  {
+    "nome": "Spiaggia di Hicha (Plage d'El Hicha)",
+    "lat": 34.1852,
+    "lon": 10.0089,
+    "desc": "Situata al confine nord della regione di Gabès. Spiaggia totalmente aperta e battuta dal vento, ideale per tenere tese le lenze sul fondo quando il mare inizia a muoversi.",
+    "technique": "Pesca a Fondo",
+    "target": "Spigole, ombrine boccadoro e pesci serra",
+    "region": "Gabès"
+  }
+]

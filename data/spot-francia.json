@@ -1,0 +1,2104 @@
+[
+  {
+    "nome": "Diga del Porto di Marsiglia (Digue du Large)",
+    "lat": 43.3164,
+    "lon": 5.3486,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di La Ciotat",
+    "lat": 43.1761,
+    "lon": 5.6114,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Tolone (Mourillon)",
+    "lat": 43.1114,
+    "lon": 5.9417,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Porto del Vecchio Bacino di Cannes",
+    "lat": 43.5517,
+    "lon": 7.0139,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo Est del Porto di Nizza",
+    "lat": 43.6939,
+    "lon": 7.2864,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Grande Diga di Sète (Mole St. Louis)",
+    "lat": 43.3956,
+    "lon": 3.7014,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Molo del Porto di Grau-du-Roi",
+    "lat": 43.5339,
+    "lon": 4.1319,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Molo del Porto Foraneo di Brest",
+    "lat": 48.3814,
+    "lon": -4.4783,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Porto di Concarneau (Zona moli interni)",
+    "lat": 47.8725,
+    "lon": -3.9164,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo dei Pescatori di La Rochelle (Les Minimes)",
+    "lat": 46.1417,
+    "lon": -1.1686,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo del Porto di Les Sables-d'Olonne",
+    "lat": 46.4914,
+    "lon": -1.7947,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo d'Eyrac (Bacino di Arcachon)",
+    "lat": 44.6647,
+    "lon": -1.1614,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo Nord del Porto di Saint-Jean-de-Luz",
+    "lat": 43.3914,
+    "lon": -1.6669,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Diga Nord del Porto di Le Havre",
+    "lat": 49.4811,
+    "lon": 0.0917,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Molo del Porto di Cherbourg",
+    "lat": 49.6447,
+    "lon": -1.6194,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Molo del Canale di Ouistreham",
+    "lat": 49.2883,
+    "lon": -0.2486,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Diga Carnot (Boulogne-sur-Mer)",
+    "lat": 50.7322,
+    "lon": 1.5647,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Molo Ovest del Porto di Calais",
+    "lat": 50.9678,
+    "lon": 1.8414,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Diga di Dunkerque (Molo di Est)",
+    "lat": 51.0539,
+    "lon": 2.3619,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Diga Nord di Dieppe",
+    "lat": 49.9347,
+    "lon": 1.0847,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Molo Est del Porto di Fécamp",
+    "lat": 49.7594,
+    "lon": 0.3664,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Diga Sud di Le Havre",
+    "lat": 49.4739,
+    "lon": 0.1014,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Molo di Courseulles-sur-Mer",
+    "lat": 49.3372,
+    "lon": -0.4586,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Diga Est del Porto di Cherbourg",
+    "lat": 49.6514,
+    "lon": -1.6039,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Porto di Granville (Molo Ovest)",
+    "lat": 48.8339,
+    "lon": -1.6083,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Molo Nero di Saint-Malo (Le Môle Noire)",
+    "lat": 48.6447,
+    "lon": -2.0319,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Porto di Erquy (Diga nuova)",
+    "lat": 48.6347,
+    "lon": -2.4739,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo del Porto di Paimpol",
+    "lat": 48.7806,
+    "lon": -3.0414,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Diga di Roscoff (Port de Bloscon)",
+    "lat": 48.7214,
+    "lon": -3.9669,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo del Porto di Camaret-sur-Mer",
+    "lat": 48.2772,
+    "lon": -4.5939,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo di Douarnenez (Port de Rosmeur)",
+    "lat": 48.0947,
+    "lon": -4.3214,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Porto di Audierne (Molo del Goyen)",
+    "lat": 48.0169,
+    "lon": -4.5347,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo del Porto di Lorient (Keroman)",
+    "lat": 47.7286,
+    "lon": -3.3669,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Diga del Porto di Quiberon (Port Maria)",
+    "lat": 47.4794,
+    "lon": -3.1214,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo del Porto di Le Croisic",
+    "lat": 47.2947,
+    "lon": -2.5214,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Diga di Pornichet (La Baule)",
+    "lat": 47.2586,
+    "lon": -2.3417,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Molo di Saint-Gilles-Croix-de-Vie",
+    "lat": 46.6947,
+    "lon": -1.9486,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Diga del Porto di La Cotinière (Isola d'Oleron)",
+    "lat": 45.9139,
+    "lon": -1.3314,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo del Porto di Royan (Foce della Gironda)",
+    "lat": 45.6194,
+    "lon": -1.0319,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo di Cap Ferret (Interno bacino Arcachon)",
+    "lat": 44.6539,
+    "lon": -1.2414,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Diga Nord del Porto di Capbreton",
+    "lat": 43.6556,
+    "lon": -1.4486,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Diga di Socoa (Saint-Jean-de-Luz)",
+    "lat": 43.3969,
+    "lon": -1.6814,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo del Porto di Hendaye (Confine Spagna)",
+    "lat": 43.3756,
+    "lon": -1.7761,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Molo del Porto di Port-Vendres",
+    "lat": 42.5214,
+    "lon": 3.1114,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Diga del Porto di Argeles-sur-Mer",
+    "lat": 42.5556,
+    "lon": 3.0486,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Molo di Gruissan Port",
+    "lat": 43.1042,
+    "lon": 3.1347,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Diga Est di Valras-Plage",
+    "lat": 43.2439,
+    "lon": 3.2986,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Molo del Porto di Frontignan",
+    "lat": 43.4319,
+    "lon": 3.8086,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Diga Ovest di Port-Camargue",
+    "lat": 43.5186,
+    "lon": 4.1264,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Molo del Porto di Carro (Martigues)",
+    "lat": 43.3264,
+    "lon": 5.0414,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Scogliera di Cassis (Vicino alle Calanques)",
+    "lat": 43.2114,
+    "lon": 5.5347,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Sanary-sur-Mer",
+    "lat": 43.1169,
+    "lon": 5.7986,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Diga del Porto di Hyères",
+    "lat": 43.0883,
+    "lon": 6.1586,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Saint-Tropez",
+    "lat": 43.2725,
+    "lon": 6.6364,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Diga del Porto di Antibes (Port Vauban)",
+    "lat": 43.5883,
+    "lon": 7.1294,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Villefranche-sur-Mer",
+    "lat": 43.7003,
+    "lon": 7.3114,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Mentone (Confine Italia)",
+    "lat": 43.7761,
+    "lon": 7.5114,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Bastia (Terminal Traghetti)",
+    "lat": 42.7014,
+    "lon": 9.4539,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Corse"
+  },
+  {
+    "nome": "Porto di Ajaccio (Diga di Tino Rossi)",
+    "lat": 41.9264,
+    "lon": 8.7431,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Corse"
+  },
+  {
+    "nome": "Molo del Porto di Porto Vecchio",
+    "lat": 41.5894,
+    "lon": 9.2883,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Corse"
+  },
+  {
+    "nome": "Diga del Porto di Bonifacio",
+    "lat": 41.3894,
+    "lon": 9.1586,
+    "desc": "Spot da porto, molo o scogliera per eging.",
+    "technique": "Eging",
+    "target": "Seppie e calamari",
+    "region": "Corse"
+  },
+  {
+    "nome": "Spiaggia di Biscarrosse Plage",
+    "lat": 44.4447,
+    "lon": -1.2533,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Mimizan Plage",
+    "lat": 44.2045,
+    "lon": -1.3014,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Lacanau Océan",
+    "lat": 45.0014,
+    "lon": -1.2025,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Hendaye (Grande Plage)",
+    "lat": 43.3739,
+    "lon": -1.7739,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Cap Ferret (Lato Oceano)",
+    "lat": 44.6239,
+    "lon": -1.2586,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di La Faute-sur-Mer",
+    "lat": 46.3114,
+    "lon": -1.3194,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Saint-Gilles-Croix-de-Vie (Grande Plage)",
+    "lat": 46.6886,
+    "lon": -1.9364,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Vert-Bois (Isola d'Oléron)",
+    "lat": 45.8447,
+    "lon": -1.2464,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Keremma (Tréflez)",
+    "lat": 48.6539,
+    "lon": -4.2414,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Spiaggia di Baie d'Audierne (La Torche)",
+    "lat": 47.8386,
+    "lon": -4.3314,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Spiaggia di Pentrez (Saint-Nic)",
+    "lat": 48.1983,
+    "lon": -4.2864,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Spiaggia di Omaha Beach (Colleville-sur-Mer)",
+    "lat": 49.3694,
+    "lon": -0.8447,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Spiaggia di Wissant (Tra Cap Blanc-Nez e Cap Gris-Nez)",
+    "lat": 50.8894,
+    "lon": 1.6586,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Spiaggia di Berck-sur-Mer",
+    "lat": 50.4083,
+    "lon": 1.5539,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Spiaggia di Deauville",
+    "lat": 49.3639,
+    "lon": 0.0686,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Spiaggia di Leucate Plage",
+    "lat": 42.9056,
+    "lon": 3.0417,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Spiaggia di Serignan Plage",
+    "lat": 43.2139,
+    "lon": 3.3347,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Spiaggia di Aresquiers (Frontignan)",
+    "lat": 43.4547,
+    "lon": 3.8214,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Spiaggia di Torreilles Plage",
+    "lat": 42.7614,
+    "lon": 3.0319,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Spiaggia di Piémanson (Salin-de-Giraud)",
+    "lat": 43.3444,
+    "lon": 4.7814,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Spiaggia di Beauduc (Saintes-Maries-de-la-Mer)",
+    "lat": 43.4117,
+    "lon": 4.5883,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Spiaggia di Les Salins (Hyères)",
+    "lat": 43.1114,
+    "lon": 6.2042,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Spiaggia di Pampelonne (Ramatuelle)",
+    "lat": 43.2286,
+    "lon": 6.6639,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Spiaggia della Marana (Corsica - Bastia)",
+    "lat": 42.6364,
+    "lon": 9.4539,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Corse"
+  },
+  {
+    "nome": "Spiaggia di Ricanto (Corsica - Ajaccio)",
+    "lat": 41.9214,
+    "lon": 8.7847,
+    "desc": "Spot di pesca dalla spiaggia adatto al surfcasting.",
+    "technique": "Surfcasting",
+    "target": "Spigole, Orate, Mormore e Saraghi",
+    "region": "Corse"
+  },
+  {
+    "nome": "Punta di Cap Gris-Nez (Scogliere naturali)",
+    "lat": 50.8712,
+    "lon": 1.5834,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Foce del Fiume Somme (Saint-Valery-sur-Somme)",
+    "lat": 50.1883,
+    "lon": 1.6319,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Scogliere di Étretat (Sotto le falesie)",
+    "lat": 49.7086,
+    "lon": 0.2014,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Foce del Fiume Vire (Grandcamp-Maisy)",
+    "lat": 49.3947,
+    "lon": -1.0447,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Punta di Barfleur (Scogliere profonde)",
+    "lat": 49.6869,
+    "lon": -1.2614,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Normandie"
+  },
+  {
+    "nome": "Punta del Raz (Pointe du Raz)",
+    "lat": 48.0386,
+    "lon": -4.7369,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Punta di Penmarch (Vicino al Faro d'Eckmühl)",
+    "lat": 47.7978,
+    "lon": -4.3739,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Foce del Fiume Odet (Bénodet)",
+    "lat": 47.8686,
+    "lon": -4.1114,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Costa di Granito Rosa (Ploumanac'h)",
+    "lat": 48.8319,
+    "lon": -3.4814,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Punta di Conguel (Quiberon)",
+    "lat": 47.4669,
+    "lon": -3.1014,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Foce del Fiume Vilaine (Arzal)",
+    "lat": 47.5056,
+    "lon": -2.4814,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Bretagne"
+  },
+  {
+    "nome": "Punta di Chassiron (Isola d'Oléron)",
+    "lat": 46.0472,
+    "lon": -1.4114,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Foce della Gironda (Royan)",
+    "lat": 45.6139,
+    "lon": -1.0447,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Passaggio del Bacino di Arcachon (Cap Ferret)",
+    "lat": 44.6214,
+    "lon": -1.2486,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Punta di Sainte-Barbe (Saint-Jean-de-Luz)",
+    "lat": 43.3986,
+    "lon": -1.6614,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Foce del Fiume Adour (Anglet/Bayonne)",
+    "lat": 43.5286,
+    "lon": -1.5214,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Scogliere di Cap Leucate",
+    "lat": 42.9114,
+    "lon": 3.0539,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Foce del Fiume Hérault (Grau d'Agde)",
+    "lat": 43.2786,
+    "lon": 3.4417,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Foce del Fiume Orb (Valras-Plage)",
+    "lat": 43.2444,
+    "lon": 3.3014,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Occitanie"
+  },
+  {
+    "nome": "Foce del Grande Rodano (Grand Rhône - Port-Saint-Louis)",
+    "lat": 43.3283,
+    "lon": 4.8364,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Foce del Piccolo Rodano (Petit Rhône - Saintes-Maries)",
+    "lat": 43.4517,
+    "lon": 4.3986,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo della diga di Carro (Martigues)",
+    "lat": 43.3264,
+    "lon": 5.0414,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Punta di Cap Lardier (Ramatuelle)",
+    "lat": 43.1669,
+    "lon": 6.6264,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo esterno del Porto di Fréjus",
+    "lat": 43.4186,
+    "lon": 6.7586,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Punta di Cap d'Antibes (Scogliere profonde)",
+    "lat": 43.5417,
+    "lon": 7.1214,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Molo del Porto di Nizza (Diga esterna)",
+    "lat": 43.6886,
+    "lon": 7.2883,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "PACA / Côte d'Azur"
+  },
+  {
+    "nome": "Foce del Fiume Golo (Bastia)",
+    "lat": 42.5286,
+    "lon": 9.5319,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Corse"
+  },
+  {
+    "nome": "Scogliere di Capo Corso (Pointe de la Parata)",
+    "lat": 41.9364,
+    "lon": 8.6083,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Corse"
+  },
+  {
+    "nome": "Molo foraneo del Porto di Propriano",
+    "lat": 41.6786,
+    "lon": 8.8947,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Corse"
+  },
+  {
+    "nome": "Scogliere della falesia di Bonifacio",
+    "lat": 41.3839,
+    "lon": 9.1514,
+    "desc": "Spot da scogliera, foce o struttura portuale per spinning.",
+    "technique": "Spinning",
+    "target": "Spigole, Serra, Barracuda, Leccie e Ricciole",
+    "region": "Corse"
+  },
+  {
+    "name": "Vieux-Port de Marseille (Molo Saint-Jean)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.2947,
+      5.3614
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Cefali",
+    "tips": "Spot cittadino storico. Pescare di notte sotto i lampioni rasente le banchine dei pescherecci con il bigattino."
+  },
+  {
+    "name": "Digue du Large - Porto di Marsiglia",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.3114,
+      5.3447
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi Maggiori, Occhiate, Spigole",
+    "tips": "Grande barriera frangiflutti esterna. Fondale profondo, usare canne da 7-8 metri e pasture pesanti a base di formaggio."
+  },
+  {
+    "name": "Porto di Tolone (Quai Cronstadt)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.1214,
+      5.9339
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Boghe",
+    "tips": "Zona riparata all'interno della grande rada. Ottimo l'innesco del pane francese o del coreano."
+  },
+  {
+    "name": "Porto di Cannes (Molo Albert-Edouard)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.5514,
+      7.0169
+    ],
+    "type": "Bolognese",
+    "target": "Occhiate Giganti, Spigole, Saraghi",
+    "tips": "Acque molto limpide e barche di lusso. Pesca di precisione notturna con terminali invisibili in fluorocarbon dello 0.10."
+  },
+  {
+    "name": "Porto di Nizza (Quai Commerce)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.6947,
+      7.2864
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Salpe",
+    "tips": "Fondale subito molto profondo oltre i 6 metri. Richiede galleggianti scorrevoli leggeri o spallinate molto raggruppate."
+  },
+  {
+    "name": "Porto di Antibes (Molo Foraneo Quai Nord)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.5883,
+      7.1294
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Occhiate",
+    "tips": "Molo esterno molto lungo con fondale roccioso artificiale. Sfruttare la scaduta di scirocco pescando nella schiuma."
+  },
+  {
+    "name": "Porto di Mentone (Vieux Port molo est)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.7783,
+      7.5086
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Occhiate, Saraghi",
+    "tips": "A ridosso del confine italiano. Acque trasparenti, consigliata l'azione all'alba con lenze molto sottili e spallinate fluide."
+  },
+  {
+    "name": "Porto di La Ciotat (Banchina pescherecci)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.1764,
+      5.6083
+    ],
+    "type": "Bolognese",
+    "target": "Cefali, Spigole, Saraghi",
+    "tips": "Zona riparata ideale per le giornate di forte maestrale. Pasturare con sarda macinata e formaggio radente le cime degli ormeggi."
+  },
+  {
+    "name": "Porto di Cassis (Molo esterno)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.2114,
+      5.5369
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi Maggiori, Occhiate, Salpe",
+    "tips": "Fondale caratterizzato da falesie bianche calcaree esterne. Usare pasture chiare e innescare il fiocco di pane o il bigattino."
+  },
+  {
+    "name": "Porto di Sète (Molo Saint-Louis)",
+    "reg": "Occitania",
+    "coords": [
+      43.3986,
+      3.6986
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Cefali",
+    "tips": "Punto di unione tra il canale e il mare. Forti correnti di marea, trattenere il galleggiante nella scia della pastura."
+  },
+  {
+    "name": "Port-Vendres (Molo esterno)",
+    "reg": "Occitania",
+    "coords": [
+      42.5214,
+      3.1114
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi Pizzuti, Spigole, Occhiate",
+    "tips": "Fondale roccioso profondo vicino ai Pirenei. Ottimo con mareggiata da Est in scaduta pescando nella schiuma."
+  },
+  {
+    "name": "Grau-du-Roi (Canale marittimo)",
+    "reg": "Occitania",
+    "coords": [
+      43.5364,
+      4.1347
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali",
+    "tips": "Canale artificiale molto pescoso. Pescare corti a centro canale all'alba utilizzando come esca il gamberetto vivo."
+  },
+  {
+    "name": "Porto di Agde (Banchina dell'Hérault)",
+    "reg": "Occitania",
+    "coords": [
+      43.2864,
+      3.4725
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Tratto fluviale-salmastro soggetto a forti escursioni termiche. Ottimo dopo le piene quando l'acqua schiarisce usando il coreano."
+  },
+  {
+    "name": "Port Camargue (Canale d'ingresso principale)",
+    "reg": "Occitania",
+    "coords": [
+      43.5169,
+      4.1294
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Orate, Saraghi",
+    "tips": "Grande area marina protetta artificiale. Pescare lungo i muraglioni di notte innescando il gamberetto vivo a ridosso delle boe."
+  },
+  {
+    "name": "Port-la-Nouvelle (Canale delle lagune)",
+    "reg": "Occitania",
+    "coords": [
+      43.0214,
+      3.0514
+    ],
+    "type": "Bolognese",
+    "target": "Spigole giganti, Cefali, Orate",
+    "tips": "Canale di collegamento con l'Étang de Bages. Corrente molto violenta, richiede galleggianti piombati a uovo da 5-8 grammi."
+  },
+  {
+    "name": "Porto di Gruissan (Moli esterni)",
+    "reg": "Occitania",
+    "coords": [
+      43.1039,
+      3.1114
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Occhiate",
+    "tips": "Fondale misto a sabbia all'imboccatura del bacino artificiale. Pasturare a bigattini incollati per contrastare il vento di tramontana."
+  },
+  {
+    "name": "Porto di Ajaccio (Molo jetée de la Citadelle)",
+    "reg": "Corsica",
+    "coords": [
+      41.9264,
+      8.7447
+    ],
+    "type": "Bolognese",
+    "target": "Grosse Spigole, Saraghi, Occhiate",
+    "tips": "Acque incontaminate e profonde. Pasturare costantemente a piccoli tocchi con bigattini sfusi durante i cambi di luce."
+  },
+  {
+    "name": "Porto di Bastia (Vieux-Port)",
+    "reg": "Corsica",
+    "coords": [
+      42.6964,
+      9.4514
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Spigole, Cefali",
+    "tips": "Ingresso del porto vecchio riparato dai venti occidentali. Pescare radenti il fondo vicino ai blocchi di cemento artificiali."
+  },
+  {
+    "name": "Porto di Bonifacio (Fondo del fiordo)",
+    "reg": "Corsica",
+    "coords": [
+      41.3883,
+      9.1614
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Occhiate Giganti",
+    "tips": "Ambiente unico riparato all'interno delle scogliere bianche. Pesca fine notturna rasente le banchine dei mega yacht."
+  },
+  {
+    "name": "Porto di Calvi (Molo turistico sotto la cittadella)",
+    "reg": "Corsica",
+    "coords": [
+      42.5694,
+      8.7583
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi Maggiori, Occhiate, Spigole",
+    "tips": "Acqua limpidissima con fondale misto a grandi massi. Obbligatorio pescare di notte con terminali lunghi in fluorocarbon."
+  },
+  {
+    "name": "Porto di Propriano (Diga foranea principale)",
+    "reg": "Corsica",
+    "coords": [
+      41.6786,
+      8.9014
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi, Tanute, Spigole",
+    "tips": "Esposto al mare aperto del golfo di Valinco. Molto redditizio durante le mareggiate da ovest pescando all'interno del molo."
+  },
+  {
+    "name": "Porto di Porto-Vecchio (Banchine commerciali)",
+    "reg": "Corsica",
+    "coords": [
+      41.5914,
+      9.2883
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Situato in fondo a una baia molto profonda e calma. Ottimo per sessioni invernali diurne con pasture al formaggio."
+  },
+  {
+    "name": "Vieux-Port de Marseille (Molo Saint-Jean)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.2947,
+      5.3614
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Gronghi",
+    "tips": "Fondale fangoso molto ricco. Innescare il granchio vivo o il bibi di notte tra gli ormeggi dei pescherecci."
+  },
+  {
+    "name": "Digue du Large - Porto di Marsiglia",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.3114,
+      5.3447
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Maggiori, Orate Reali, Pagelli",
+    "tips": "Fondale esterno profondo e roccioso. Usare piombi pesanti e montature short-arm resistenti per evitare incagli."
+  },
+  {
+    "name": "Porto di Tolone (Grande Rada / Quai Cronstadt)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.1214,
+      5.9339
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Mormore, Spigole di fondo",
+    "tips": "Fondale misto a sabbia fine all'interno del bacino. Ottima la pesca d'attesa a ledgering con l'arenicola."
+  },
+  {
+    "name": "Porto di Cannes (Molo Albert-Edouard)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.5514,
+      7.0169
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Triglie di scoglio",
+    "tips": "Lanciare fuori dal molo sulla sabbia pulita. Usare terminali lunghi in fluorocarbon per vincere la diffidenza dei pesci."
+  },
+  {
+    "name": "Porto di Nizza (Imboccatura Quai Commerce)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.6947,
+      7.2864
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Pagelli, Scorfani",
+    "tips": "Il fondale scende rapidamente oltre gli 8 metri. Usare piombi aerodinamici e calamenti a due ami sul fondo."
+  },
+  {
+    "name": "Porto di Antibes (Molo Foraneo Quai Nord)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.5883,
+      7.1294
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Saraghi Maggiori",
+    "tips": "Scogliera artificiale protesa nel largo. Innescare esche dure e selettive come la cozza con guscio o il bibi."
+  },
+  {
+    "name": "Porto di Mentone (Diga foranea est)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.7783,
+      7.5086
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Mormore",
+    "tips": "Fondale sabbioso-misto molto chiaro. Ideale l'azione notturna a grande distanza usando fili sottili in bobina."
+  },
+  {
+    "name": "Porto di La Ciotat (Banchine esterne)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.1764,
+      5.6083
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi Pizzuti, Gronghi",
+    "tips": "Riparato dal vento di maestrale. Calare l'esca sul gradino di fondo a ridosso delle massicciate artificiali."
+  },
+  {
+    "name": "Porto di Cassis (Molo esterno falesie)",
+    "reg": "Provenza-Alpi-Costa Azzurra",
+    "coords": [
+      43.2114,
+      5.5369
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Orate, Triglie",
+    "tips": "Fondale roccioso calcareo. Usare un montaggio con piombo scorrevole leggero per assecondare la risacca marina."
+  },
+  {
+    "name": "Porto di Sète (Molo Saint-Louis)",
+    "reg": "Occitania",
+    "coords": [
+      43.3986,
+      3.6986
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Giganti, Spigole, Ombrine",
+    "tips": "Punto strategico di scambio marea. Usare piombi piatti a saponetta per contrastare la corrente del canale."
+  },
+  {
+    "name": "Port-Vendres (Molo esterno profondo)",
+    "reg": "Occitania",
+    "coords": [
+      42.5214,
+      3.1114
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Pizzuti, Mostelle, Corvine",
+    "tips": "Zona rocciosa e profonda ai piedi dei Pirenei. Innescare il verme solitario o strisce di seppia fresca."
+  },
+  {
+    "name": "Grau-du-Roi (Imboccatura Canale marittimo)",
+    "reg": "Occitania",
+    "coords": [
+      43.5364,
+      4.1347
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Orate, Anguille",
+    "tips": "Fondale fangoso ricco di nutrimento. Ottimi risultati pescando a fondo di notte con il verme americano."
+  },
+  {
+    "name": "Porto di Agde (Tratto terminale Hérault)",
+    "reg": "Occitania",
+    "coords": [
+      33.2864,
+      3.4725
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Spigole, Passere di mare",
+    "tips": "Fondale salmastro. Molto efficace la pesca a feeder (pasturatore) caricato con sarda trita e bigattini."
+  },
+  {
+    "name": "Port Camargue (Muraglioni canale d'ingresso)",
+    "reg": "Occitania",
+    "coords": [
+      43.5169,
+      4.1294
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Mormore, Saraghi",
+    "tips": "Fondale sabbioso pulito. Lanciare a centro canale bloccando la lenza sul fondo, ottima l'arenicola."
+  },
+  {
+    "name": "Port-la-Nouvelle (Canale delle lagune esterno)",
+    "reg": "Occitania",
+    "coords": [
+      43.0214,
+      3.0514
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Giganti, Spigole, Ombrine",
+    "tips": "Forte corrente di marea sul fondo. Utilizzare piombi a piramide pesanti per mantenere ferma l'esca."
+  },
+  {
+    "name": "Porto di Gruissan (Moli d'ingresso esterni)",
+    "reg": "Occitania",
+    "coords": [
+      43.1039,
+      3.1114
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Mormore, Razze",
+    "tips": "Sabbia e fango profondo. Consigliato l'uso di terminali lunghi muniti di un piccolo pop-up per sollevare l'esca."
+  },
+  {
+    "name": "Porto di Ajaccio (Molo jetée de la Citadelle)",
+    "reg": "Corsica",
+    "coords": [
+      41.9264,
+      8.7447
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Maggiori, Orate Reali",
+    "tips": "Acque limpidissime e profonde. Obbligatorio l'uso di calamenti lunghi in puro fluorocarbon di notte."
+  },
+  {
+    "name": "Porto di Bastia (Diga esterna Vieux-Port)",
+    "reg": "Corsica",
+    "coords": [
+      42.6964,
+      9.4514
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Orate, Gronghi",
+    "tips": "Lanciare a ridosso delle grandi scogliere artificiali esterne. Ottimo l'innesco del bibi o del gambero intero."
+  },
+  {
+    "name": "Porto di Bonifacio (Banchine interne del fiordo)",
+    "reg": "Corsica",
+    "coords": [
+      41.3883,
+      9.1614
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Spigole, Scorfani",
+    "tips": "Zona totalmente protetta e profonda. Pescare corti sul fondale fangoso all'ombra delle grandi imbarcazioni."
+  },
+  {
+    "name": "Porto di Calvi (Molo esterno sotto la fortezza)",
+    "reg": "Corsica",
+    "coords": [
+      42.5694,
+      8.7583
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi Maggiori, Tanute, Corvine",
+    "tips": "Fondale roccioso frastagliato molto profondo. Usare montature short-arm sollevate dal fondo per limitare gli incagli."
+  },
+  {
+    "name": "Porto di Propriano (Diga foranea principale)",
+    "reg": "Corsica",
+    "coords": [
+      41.6786,
+      8.9014
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Orate, Pagelli",
+    "tips": "Fondale aperto nel golfo. Sganciare la montatura sul fondo sabbioso antistante i blocchi di cemento esterni."
+  },
+  {
+    "name": "Porto di Porto-Vecchio (Moli commerciali)",
+    "reg": "Corsica",
+    "coords": [
+      41.5914,
+      9.2883
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Giganti, Mormore, Spigole",
+    "tips": "Fondale riparato molto calmo. Sfruttare l'azione d'attesa notturna innescando il cannolicchio o il granchio vivo."
+  },
+   {
+    "name": "Porto di Mentone (Vieux Port molo est)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.7783,
+      7.5086
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Occhiate, Saraghi",
+    "tips": "Acque limpidissime al confine italiano. Pesca notturna fine con fili dello 0.10 e spallinate molto fluide."
+  },
+  {
+    "name": "Porto di Monaco (Molo Rainier III)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.7339,
+      7.4294
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi Maggiori, Occhiate Giganti, Spigole",
+    "tips": "Fondale artificiale profondo oltre gli 8 metri. Richiede canne da 7 o 8 metri e bigattini incollati con ghiaia."
+  },
+  {
+    "name": "Porto di Villefranche-sur-Mer (Banchina interna)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.7042,
+      7.3114
+    ],
+    "type": "Bolognese",
+    "target": "Occhiate, Spigole, Salpe",
+    "tips": "Baia profonda e riparata dai venti. Ottimo lo street fishing notturno rasente le cime delle boe e delle barche."
+  },
+  {
+    "name": "Porto di Nizza (Quai Commerce)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.6947,
+      7.2864
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Salpe",
+    "tips": "Fondale subito profondo. Usare galleggianti scorrevoli leggeri o lenze ben raggruppate per calare rapidi l'esca."
+  },
+  {
+    "name": "Porto di Antibes (Molo Foraneo Quai Nord)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.5883,
+      7.1294
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Occhiate",
+    "tips": "Molo esterno lungo con massicciata rocciosa artificiale. Sfruttare la scaduta di scirocco pescando nella schiuma."
+  },
+  {
+    "name": "Porto di Cannes (Molo Albert-Edouard)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.5514,
+      7.0169
+    ],
+    "type": "Bolognese",
+    "target": "Occhiate Giganti, Spigole, Saraghi",
+    "tips": "Acqua molto limpida. Pescare rigorosamente di notte con fiondate continue di pochissimi bigattini alla volta."
+  },
+  {
+    "name": "Porto di Saint-Tropez (Molo Jean-Réveille)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.2739,
+      6.6386
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi, Occhiate",
+    "tips": "Ingresso del porto turistico. Ottima l'azione all'alba trattenendo il galleggiante sul taglio della corrente esterna."
+  },
+  {
+    "name": "Porto di Saint-Malo (Moli interni del bacino)",
+    "reg": "Bretagna",
+    "coords": [
+      48.6447,
+      -2.0169
+    ],
+    "type": "Bolognese",
+    "target": "Spigole (Bars), Cefali, Vecchie",
+    "tips": "Fortissima escursione di marea. Pescare nelle due ore centrali dell'alta marea trattenendo la lenza vicino alle paratie."
+  },
+  {
+    "name": "Porto di Brest (Molo de la Praye)",
+    "reg": "Bretagna",
+    "coords": [
+      48.3814,
+      -4.4839
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Merluzzetti",
+    "tips": "Zona portuale profonda e battuta da forti correnti atlantiche. Usare galleggianti da 4-6 grammi e pasture al formaggio."
+  },
+  {
+    "name": "Porto di Concarneau (Banchine del centro storico)",
+    "reg": "Bretagna",
+    "coords": [
+      47.8714,
+      -3.9164
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali",
+    "tips": "Acque salmastre riparate dalle mura. Ottimo lo street fishing notturno sotto i lampioni usando il gamberetto vivo locale."
+  },
+  {
+    "name": "Porto di Lorient (Bacino di Keroman)",
+    "reg": "Bretagna",
+    "coords": [
+      47.7339,
+      -3.3669
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Sgombri",
+    "tips": "Zona portuale commerciale ricca di scarti di pesce. Sfruttare la pasturazione con sarda macinata stesi sul fondo."
+  },
+  {
+    "name": "Porto di Quiberon (Port Maria)",
+    "reg": "Bretagna",
+    "coords": [
+      47.4794,
+      -3.1214
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Saraghi oceanici, Vecchie",
+    "tips": "Molo esposto alle correnti della penisola. Pescare all'esterno del braccio artificiale durante la marea montante."
+  },
+  {
+    "name": "Porto di La Rochelle (Bassin des Chalutiers)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      46.1514,
+      -1.1514
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Orate",
+    "tips": "Bacino portuale riparato dalle mareggiate esterne. Pescare rasente i piloni di legno e le banchine galleggianti di notte."
+  },
+  {
+    "name": "Porto di Bayonne (Foce dell'Adour)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      43.5194,
+      -1.4694
+    ],
+    "type": "Bolognese",
+    "target": "Spigole giganti, Cefali",
+    "tips": "Forte corrente fluviale e salmastra. Richiede galleggianti a uovo pesanti (5-8g) e passate trattenute vicino alla sponda."
+  },
+  {
+    "name": "Porto di Saint-Jean-de-Luz (Molo esterno)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      43.3914,
+      -1.6669
+    ],
+    "type": "Bolognese",
+    "target": "Saraghi oceanici, Spigole, Orate",
+    "tips": "Baia protetta dalle dighe nel Golfo di Guascogna. Ottimo con mareggiata esterna in scaduta pescando all'interno."
+  },
+  {
+    "name": "Porto di Arcachon (Banchine del porto turistico)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      44.6614,
+      -1.1539
+    ],
+    "type": "Bolognese",
+    "target": "Orate, Spigole, Cefali",
+    "tips": "Forti correnti dovute allo svuotamento della laguna (bacino). Pescare rigorosamente nei momenti di stasi della marea."
+  },
+  {
+    "name": "Porto di Royan (Imboccatura dell'estuario della Gironda)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      45.6194,
+      -1.0314
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Ombrine bocca d'oro",
+    "tips": "Acque fangose e ricche di nutrimento. Utilizzare esche visibili o pasture molto cariche all'inizio della marea calante."
+  },
+  {
+    "name": "Porto di Cherbourg (Diga di Querqueville)",
+    "reg": "Normandia",
+    "coords": [
+      49.6639,
+      -1.6947
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Merluzzetti (Tacauds)",
+    "tips": "Una delle dighe artificiali più grandi del canale della Manica. Richiede bolognesi da 7-8 metri e lenze pesanti appoggiate sul fondo."
+  },
+  {
+    "name": "Porto di Le Havre (Molo Nord)",
+    "reg": "Normandia",
+    "coords": [
+      49.4839,
+      0.0986
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Sgombri",
+    "tips": "Fondale profondo commerciale. Sfruttare i flussi di marea montante pescando all'ombra delle grandi strutture di cemento."
+  },
+  {
+    "name": "Porto di Dieppe (Canale d'ingresso delle navi)",
+    "reg": "Normandia",
+    "coords": [
+      49.9294,
+      1.0864
+    ],
+    "type": "Bolognese",
+    "target": "Spigole giganti, Cefali, Sogliole di fondo",
+    "tips": "Canale stretto battuto dalle maree. Pescare vicinissimo alla massicciata di pietra fermando il galleggiante nei giri di corrente."
+  },
+  {
+    "name": "Porto di Ouistreham (Porto canale delle chiuse)",
+    "reg": "Normandia",
+    "coords": [
+      49.2864,
+      -0.2539
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali",
+    "tips": "Sbocco del canale di Caen a mare. Le banchine vicino alle chiuse sono ottime dopo l'apertura delle paratie per il pesce in cerca di cibo."
+  },
+  {
+    "name": "Porto di Fécamp (Molo Sud)",
+    "reg": "Normandia",
+    "coords": [
+      49.7614,
+      0.3669
+    ],
+    "type": "Bolognese",
+    "target": "Spigole, Cefali, Merluzzi",
+    "tips": "Fonfale caratterizzato da falesie di gesso. Pescare all'interno del canale d'ingresso riparati dai venti settentrionali di notte."
+  },
+  {
+    "name": "Porto di Mentone (Diga foranea est)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.7783,
+      7.5086
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Mormore",
+    "tips": "Fondale sabbioso-misto molto chiaro. Ideale l'azione notturna a grande distanza usando fili sottili in bobina."
+  },
+  {
+    "name": "Porto di Monaco (Molo Rainier III)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.7339,
+      7.4294
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Saraghi Maggiori, Gronghi",
+    "tips": "Fondale artificiale molto profondo. Usare piombi pesanti scorrevoli e innescare il granchio vivo o il bibi."
+  },
+  {
+    "name": "Porto di Villefranche-sur-Mer (Fondale della baia)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.7042,
+      7.3114
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Pagelli, Triglie di scoglio",
+    "tips": "Rada profonda e fangosa con zone di detriti. Ottimo il ledgering leggero notturno con l'arenicola."
+  },
+  {
+    "name": "Porto di Nizza (Imboccatura Quai Commerce)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.6947,
+      7.2864
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi, Pagelli, Scorfani",
+    "tips": "Il fondale scende rapidamente oltre gli 8 metri. Usare piombi aerodinamici e calamenti a due ami sul fondo."
+  },
+  {
+    "name": "Porto di Antibes (Molo Foraneo Quai Nord)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.5883,
+      7.1294
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Saraghi Maggiori",
+    "tips": "Scogliera artificiale protesa nel largo. Innescare esche dure e selettive come la cozza con guscio o il bibi."
+  },
+  {
+    "name": "Porto di Cannes (Molo Albert-Edouard)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.5514,
+      7.0169
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Triglie di scoglio",
+    "tips": "Lanciare fuori dal molo sulla sabbia pulita. Usare terminali lunghi in fluorocarbon per vincere la diffidenza dei pesci."
+  },
+  {
+    "name": "Porto di Saint-Tropez (Esterno diga Jean-Réveille)",
+    "reg": "Costa Azzurra",
+    "coords": [
+      43.2739,
+      6.6386
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Saraghi, Mormore",
+    "tips": "Lanciare sulle radure sabbiose tra le praterie di posidonia. Ottimo l'innesco del verme americano di notte."
+  },
+  {
+    "name": "Porto di Saint-Malo (Moli esterni del bacino)",
+    "reg": "Bretagna",
+    "coords": [
+      48.6447,
+      -2.0169
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Razze, Rombi",
+    "tips": "Forte escursione di marea. Lanciare sul canale sabbioso profondo usando piombi a tenuta (spike) e trancio di sarda."
+  },
+  {
+    "name": "Porto di Brest (Banchine esterne de la Praye)",
+    "reg": "Bretagna",
+    "coords": [
+      48.3814,
+      -4.4839
+    ],
+    "type": "Pesca a fondo",
+    "target": "Grosse Spigole, Rombi, Gronghi",
+    "tips": "Fondale profondo con correnti costanti atlantiche. Utilizzare calamenti robusti a fondo con il bibi o il muriddu."
+  },
+  {
+    "name": "Porto di Concarneau (Imboccatura del canale)",
+    "reg": "Bretagna",
+    "coords": [
+      47.8714,
+      -3.9164
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Orate, Sogliole",
+    "tips": "Fondale sabbioso-fangoso ricco di crostacei. Molto redditizio l'innesco del granchio o del verme solitario."
+  },
+  {
+    "name": "Porto di Lorient (Moli industriali di Keroman)",
+    "reg": "Bretagna",
+    "coords": [
+      47.7339,
+      -3.3669
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Gronghi, Razze",
+    "tips": "Fondale fangoso portuale ricco di scarti di pesce. Sfruttare la pesca d'attesa notturna con la sarda intera sul fondo."
+  },
+  {
+    "name": "Porto di Quiberon (Diga esterna Port Maria)",
+    "reg": "Bretagna",
+    "coords": [
+      47.4794,
+      -3.1214
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi oceanici, Spigole, Vecchie",
+    "tips": "Massicciata artificiale rocciosa profonda. Calare l'esca stesa sul fondo rasente la base degli scogli esterni."
+  },
+  {
+    "name": "Porto di La Rochelle (Moli del Bassin des Chalutiers)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      46.1514,
+      -1.1514
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate, Spigole, Ombrine",
+    "tips": "Bacino riparato dal moto ondoso. Ottimo il ledgering con pasturatore (feeder) caricato a pasture chiare e bigattini."
+  },
+  {
+    "name": "Porto di Bayonne (Argine della foce dell'Adour)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      43.5194,
+      -1.4694
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole giganti, Ombrine bocca d'oro",
+    "tips": "Corrente fluviale violenta sul fondo. Usare piombi a piramide pesanti e inneschi vistosi come il verme americano."
+  },
+  {
+    "name": "Porto di Saint-Jean-de-Luz (Diga interna)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      43.3914,
+      -1.6669
+    ],
+    "type": "Pesca a fondo",
+    "target": "Saraghi oceanici, Orate, Spigole",
+    "tips": "Fondale misto protetto dalle forti mareggiate. Ottimo durante i picchi di alta marea con il granchio o il bibi."
+  },
+  {
+    "name": "Porto di Arcachon (Canali esterni del bacino)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      44.6614,
+      -1.1539
+    ],
+    "type": "Pesca a fondo",
+    "target": "Orate Reali, Mormore Giganti",
+    "tips": "Forti correnti dovute allo svuotamento lagunare. Lanciare nei canaloni di sabbia pulita usando l'arenicola."
+  },
+  {
+    "name": "Porto di Royan (Moli dell'estuario della Gironda)",
+    "reg": "Nuova Aquitania",
+    "coords": [
+      45.6194,
+      -1.0314
+    ],
+    "type": "Pesca a fondo",
+    "target": "Ombrine bocca d'oro, Spigole, Cefali",
+    "tips": "Acque fangose ricche di oligoelementi. Usare esche dal forte potere olfattivo come il verme di Rimini o la sarda."
+  },
+  {
+    "name": "Porto di Cherbourg (Diga esterna di Querqueville)",
+    "reg": "Normandia",
+    "coords": [
+      49.6639,
+      -1.6947
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Razze, Merluzzetti",
+    "tips": "Una delle dighe più grandi della Manica. Richiede attrezzatura pesante da fondo e terminali corti per evitare grovigli."
+  },
+  {
+    "name": "Porto di Le Havre (Molo Nord esterno)",
+    "reg": "Normandia",
+    "coords": [
+      49.4839,
+      0.0986
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Sogliole, Sgombri di fondo",
+    "tips": "Fondale sabbioso-fangoso molto profondo. Sfruttare la marea montante pescando a fondo stesi sul fango con l'arenicola."
+  },
+  {
+    "name": "Porto di Dieppe (Canale d'ingresso massicciata)",
+    "reg": "Normandia",
+    "coords": [
+      49.9294,
+      1.0864
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole giganti, Sogliole, Passere",
+    "tips": "Canale stretto esposto a forti maree. Lanciare radenti alla barriera di pietra usando piombi a tenuta e coreano."
+  },
+  {
+    "name": "Porto di Ouistreham (Sbocco canale delle chiuse)",
+    "reg": "Normandia",
+    "coords": [
+      49.2864,
+      -0.2539
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Anguille, Sogliole",
+    "tips": "Fondale fangoso di foce salmastra. Sfruttare l'apertura delle paratie delle chiuse pescando a fondo con il bibi."
+  },
+  {
+    "name": "Porto di Fécamp (Molo Sud esterno)",
+    "reg": "Normandia",
+    "coords": [
+      49.7614,
+      0.3669
+    ],
+    "type": "Pesca a fondo",
+    "target": "Spigole, Merluzzi, Passere",
+    "tips": "Fondale misto a ciottoli e roccia calcarea. Ottima la pesca notturna d'attesa innescando il cannolicchio o il muriddu."
+  },
+  {
+    "nome": "Fiume Adour a Dax",
+    "lat": 43.7125,
+    "lon": -1.0534,
+    "desc": "Spot fluviale con corrente sostenuta e buona profondità, perfetto per passate lunghe controllando la linea.",
+    "technique": "Bolognese",
+    "target": "Cavedani, barbi e gardon",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Diga di Sainte-Barbe (Saint-Jean-de-Luz)",
+    "lat": 43.3958,
+    "lon": -1.6631,
+    "desc": "Struttura portuale e scogliera artificiale protetta dal moto ondoso, ottima per pescare a fondo e a mezz'acqua con il galleggiante.",
+    "technique": "Bolognese",
+    "target": "Spigole, saraghi e cefali",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Porto di Capbreton",
+    "lat": 43.6542,
+    "lon": -1.4428,
+    "desc": "Molo e banchine interne riparate dove la corrente di marea permette di effettuare passate precise con esche naturali.",
+    "technique": "Bolognese",
+    "target": "Spigole, orate e cefali",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Fiume Lot a Villeneuve-sur-Lot",
+    "lat": 44.4072,
+    "lon": 0.7042,
+    "desc": "Fiume ampio e profondo con correnti regolari, ideale per l'uso di canne lunghe (6-7 metri) e pasture pesanti.",
+    "technique": "Bolognese",
+    "target": "Breme, carpe e gardon",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Fiume Charente a Jarnac",
+    "lat": 45.6811,
+    "lon": -0.1772,
+    "desc": "Tratto di fiume lento e profondo, perfetto per la pesca al colpo a lunga distanza gestendo la trattenuta del galleggiante.",
+    "technique": "Bolognese",
+    "target": "Gardon, breme e scardove",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Biscarrosse Plage",
+    "lat": 44.4442,
+    "lon": -1.2514,
+    "desc": "Tipica spiaggia oceanica esposta, eccellente per la pesca a fondo pesante (surfcasting) tra i canaloni di marea.",
+    "technique": "Pesca a fondo / Surfcasting",
+    "target": "Spigole, ombrine e saraghi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Banchine di Royan (Estuario della Gironda)",
+    "lat": 45.6214,
+    "lon": -1.0289,
+    "desc": "Zona di estuario con forte corrente e fondale misto, ideale per piombi pesanti a tenuta sulla scogliera o dal molo.",
+    "technique": "Pesca a fondo",
+    "target": "Orate, spigole e ombrine boccadoro",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Lago di Biscarrosse e Parentis",
+    "lat": 44.3411,
+    "lon": -1.1442,
+    "desc": "Grande lago interno con praterie acquatiche e fondali sabbioso-fangosi, perfetto per il carpfishing e il feeder pesante.",
+    "technique": "Pesca a fondo / Feeder / Carpfishing",
+    "target": "Carpe, tinche e grandi abramidi",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Fiume Dordogna a Bergerac",
+    "lat": 44.8512,
+    "lon": 0.4825,
+    "desc": "Tratto fluviale ampio con fondale ciottoloso e prismate artificiali, ideale per bloccare il pasturatore (feeder) nella corrente.",
+    "technique": "Pesca a fondo / Feeder",
+    "target": "Barbi, cavedani e carpe",
+    "region": "Nouvelle-Aquitaine"
+  },
+  {
+    "nome": "Spiaggia di Hendaye (Plage d'Hendaye)",
+    "lat": 43.3725,
+    "lon": -1.7753,
+    "desc": "Spiaggia sabbiosa riparata vicino al confine spagnolo, ottima per una pesca a fondo più leggera e con mare calmo.",
+    "technique": "Pesca a fondo / Beach Ledgering",
+    "target": "Mormore, sogliole e orate",
+    "region": "Nouvelle-Aquitaine"
+  }
+]

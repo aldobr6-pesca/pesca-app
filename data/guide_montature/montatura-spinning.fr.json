@@ -1,0 +1,48 @@
+{
+ "id": "montatura-spinning",
+ "titolo": "Montage Classique de Spinning (Configuration Tresse-Leader)",
+ "capitoli": [
+  {
+   "id": "specie_contesto",
+   "titolo": "🎯 ESPÈCES CIBLES, CONTEXTE ET CIRCONSTANCES",
+   "sottotitolo": "Espèces, Milieu et Circonstances",
+   "contenuto": "Le montage classique de spinning (également connu sous le nom de configuration Tresse-Leader) est l'installation universelle pour la pêche aux leurres. Contrairement aux techniques statiques de fond, il n'utilise ni plombs ni empiles complexes : la ligne se développe de manière linéaire afin de transmettre en temps réel les animations imprimées par le pêcheur et les vibrations du leurre. Il exploite la non-élasticité de la tresse en bobine pour garantir des lancers à très longue distance et des ferrages instantanés, en l'associant à un bas de ligne invisible et résistant à l'abrasion qui ne se fait pas repérer par le prédateur.\n\n**Espèces Cibles :** 🎯\n* **Bars (loups), tassergals, barracudas, black-bass, brochets, truites, chevesnes et petits thonidés ou liches amies (selon la puissance du matériel).**\n\n**Contexte Idéal :**\n* Partout où il y a de l'eau : côtes rocheuses naturelles, plages, jetées portuaires, embouchures de rivières, torrents de montagne, grands lacs et canaux de plaine.\n\n**Circonstances d'Utilisation :**\n* Pêche itinérante et active de prospection lorsque les prédateurs sont en activité de chasse (changements de lumière comme l'aube et le crépuscule, moments de pleine mer, ou eaux agitées et écumeuses).\n* Il est indispensable lorsqu'un contrôle total et instantané du leurre (hardbait, softbait ou leurre métallique) est requis, et lorsqu'il est nécessaire de lancer à grande distance avec des lignes très fines."
+  },
+  {
+   "id": "schema_strutturale",
+   "titolo": "📐 SCHÉMA STRUCTURAL DU MONTAGE",
+   "sottotitolo": "Configuration linéaire tresse-leader",
+   "contenuto": "L'ensemble du montage se développe en ligne droite sans raccords latéraux ni dérivations. La tresse sort du moulinet, se connecte directement au bas de ligne via un nœud hydrodynamique et se termine par une agrafe rapide pour l'accrochage du leurre.\n\n**Schéma Visuel :**\n[Moulinet]\n      │\n(Corps de Ligne : Tresse en bobine)\n      │\n[Nœud de Raccord : Albright ou Nœud FG]\n      │\n(Bas de ligne : Segment de Fluorocarbone - Longueur : 70 - 100 cm)\n      │\n[Nœud Palomar ou Clinch]\n      │\n[Agrafe Rapide (Snap)]\n      │\n[Leurre Artificiel : Poisson-nageur / Leurre souple / Jig Métallique]"
+  },
+  {
+   "id": "componenti_diametri",
+   "titolo": "🛠️ COMPOSANTS ET DIAMÈTRES : CONFIGURATION UNIQUE",
+   "sottotitolo": "Spinning Léger/Medium X vs Spinning Lourd/Mer Y",
+   "contenuto": "1. **Le Corps de Ligne** (Le fil en bobine)\n* Caractéristiques : Tresse (Braided Line) en 4 ou 8 brins. Sans élasticité, elle garantit une sensibilité maximale lors des touches et permet des lancers à très longue distance grâce à son diamètre réduit par rapport au nylon.\n* **Spinning Léger/Medium (X) :** Tresse de 0,10 mm - 0,14 mm (PE 0.6 - 1.0 / environ 10-15 livres). Idéale pour le bar, la truite et le black-bass avec des leurres légers.\n* **Spinning Lourd/Mer (Y) :** Tresse de 0,18 mm - 0,23 mm (PE 1.5 - 2.5 / environ 25-40 livres). Nécessaire pour propulser de gros leurres, résister aux rushs de poissons puissants (tassergals, barracudas, brochets) et brider les poissons dans les roches.\n\n2. **Le Nœud de Raccord** (La jonction tresse-leader)\n* Caractéristiques : Il doit être extrêmement compact et lisse pour glisser parfaitement dans les anneaux de la canne lors du lancer, sans générer de friction ni de perruques.\n* **Spinning Léger/Medium (X) :** Nœud Albright ou Double Nœud Uni. Rapides à réaliser sur le terrain, parfaits pour les fils très fins.\n* **Spinning Lourd/Mer (Y) :** Nœud FG. C'est le nœud le plus fin et le plus résistant au monde, idéal lors de l'utilisation de tresses et de fluorocarbones de gros diamètres pour ne pas heurter les anneaux de la canne.\n\n3. **Le Bas de Ligne / Leader** (Le fil invisible)\n* Caractéristiques : Segment d'environ 70 - 100 cm en Fluorocarbone. Ce matériau possède le même indice de réfraction que l'eau (le rendant presque invisible) et s'avère hautement résistant aux frottements contre les roches, les obstacles ou la denture abrasive des poissons.\n* **Spinning Léger/Medium (X) :** Diamètre 0,22 mm - 0,28 mm. Offre un maximum de naturel dans la nage des petits poissons-nageurs (minnows) ou des leurres souples.\n* **Spinning Lourd/Mer (Y) :** Diamètre 0,40 mm - 0,50 mm. Indispensable pour protéger la ligne des dents des tassergals ou des barracudas, ainsi que des frottements sur les roches volcaniques ou les quais. (Note : pour le brochet en eau douce, on monte jusqu'à 0,80 mm ou on utilise un bas de ligne en acier).\n\n4. **L'Agrafe** (Snap)\n* Caractéristiques : Agrafe rapide en acier de haute résistance sans émerillon. Elle permet de changer de leurre en quelques secondes sans avoir à couper et refaire le nœud à chaque fois. Sa forme doit être à profil rond (Wide Snap) pour laisser une liberté de mouvement totale au leurre.\n* **Spinning Léger/Medium (X) :** Taille micro ou petite (10 - 20 livres). N'alourdit pas la tête des petits leurres, préservant ainsi leur nage.\n* **Spinning Lourd/Mer (Y) :** Taille moyenne et renforcée (35 - 50 livres). Structure solide qui ne s'ouvre pas sous la tension de morsures violentes ou de forts courants."
+  },
+  {
+   "id": "innesco_idrodinamico",
+   "titolo": "🪱 COMMENT MONTER LE LEURRE DE MANIÈRE HYDRODYNAMIQUE",
+   "sottotitolo": "Alignement et équilibrage des leurres artificiels",
+   "contenuto": "* **Pour le Spinning Léger/Medium :** Connectez l'agrafe directement à l'œillet situé sur le nez du minnow ou du jerkbait. Assurez-vous que l'anneau brisé du leurre (split ring) soit présent si le leurre l'exige, ou fixez le snap directement sur le corps métallique du leurre. L'alignement doit être parfait : si l'agrafe est de travers ou trop lourde, le leurre aura tendance à décrocher sur le côté ou à perdre son action de nage d'origine (wobbling/rolling).\n* **Pour le Spinning Lourd :** Si vous utilisez des leurres souples sur tête plombée (Jig Head), enfoncez l'hameçon bien droit dans le corps en plastique de manière à le faire ressortir parfaitement au milieu du dos. Un montage courbé fera vriller le leurre sur lui-même comme une hélice, tordant ainsi la ligne. Si vous utilisez des leurres de surface (Walking the Dog), l'agrafe doit être fixée bien à plat pour permettre au leurre d'effectuer ses embardées caractéristiques en 'Z' sur la pellicule de l'eau."
+  },
+  {
+   "id": "scelta_spinning",
+   "titolo": "⚓ LE CHOIX DU SPINNING (LE POIDS DES LEURRES)",
+   "sottotitolo": "Poids de lancer (Casting Weight) et approche de l'eau",
+   "contenuto": "Au spinning, c'est le leurre lui-même qui fait office de lest pour le lancer. Le poids est choisi en fonction de la puissance de la canne (Casting Weight).\n\n* **Spinning Léger/Medium (X) :** Leurres d'un poids compris entre 5g et 21g (petits jerks, leurres souples de prospection, cuillères tournantes). Ils permettent une approche silencieuse et des présentations naturelles dans les eaux claires.\n* **Spinning Lourd/Mer (Y) :** Leurres d'un poids compris entre 25g et 50g (grands jerkbaits de mer, poppers bruyants, jigs métalliques pour la distance). Ce sont des leurres conçus pour faire beaucoup de bruit, déplacer un grand volume d'eau et se faire repérer de très loin ou au milieu de l'écume des vagues."
+  },
+  {
+   "id": "distanza_tecnica",
+   "titolo": "🏹 DISTANCE DE LANCER ET TECHNIQUE",
+   "sottotitolo": "Gestion du lancer et animation du leurre",
+   "contenuto": "* **Spinning Léger/Medium (X) :** Lancer à distance moyenne (30 - 50 mètres). Nécessite des mouvements fluides. On utilise principalement le lancer latéral (Side Cast) ou sous la main (Underhand) dans les rivières encombrées pour positionner le leurre avec une précision millimétrique sous les branches ou près des roseaux sans faire de bruit.\n* **Spinning Lourd/Mer (Y) :** Lancer à longue/très longue distance (60 - 80+ mètres). On utilise un lancer par-dessus la tête (Above Cast) en exploitant la compression maximale du blank de la canne. C'est essentiel pour franchir la ligne des vagues qui déferlent depuis la plage ou pour atteindre les chasses visibles au loin depuis un bateau ou des enrochements.\n* **Technique d'animation :** Il ne s'agit pas d'un simple lancer-ramener linéaire. Il faut alterner des récupérations régulières avec des coups secs donnés avec le scion de la canne (Jerks) pour faire désaxer le leurre, simulant ainsi un poisson blessé en fuite, tout en coupant l'action par de brèves pauses (stop-and-go) qui déclenchent très souvent l'attaque du prédatore."
+  },
+  {
+   "id": "attrezzatura_ideale",
+   "titolo": "🎣 MATÉRIEL IDÉAL",
+   "sottotitolo": "Cannes et moulinets recommandés pour les deux configurations",
+   "contenuto": "* **Spinning Léger/Medium (X) :** Canne en carbone d'une longueur comprise entre 2,10 m et 2,40 m, avec une action Fast ou Moderate-Fast et une puissance de lancer de 7-21g ou 10-30g. Moulinet robuste mais léger de taille 2500 - 3000 doté d'un frein micrométrique très progressif.\n* **Spinning Lourd/Mer (Y) :** Canne en carbone haut module de 2,40 m à 2,70 m, avec un blank puissant, une action Fast et une puissance de lancer de 15-50g ou 20-60g. Moulinet puissant et marin (traité contre la corrosion) de taille 4000 - 5000, équipé d'un ratio d'enroulement rapide (supérieur à 5.8:1) pour animer efficacement les leurres de surface de type topwater."
+  }
+ ]
+}

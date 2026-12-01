@@ -1,0 +1,48 @@
+{
+ "id": "long-arm",
+ "titolo": "Long Arm (Empile Longue)",
+ "capitoli": [
+  {
+   "id": "specie_contesto",
+   "titolo": "🎯 Espèces Cibles, Contexte et Circonstances",
+   "sottotitolo": "Espèces, Milieu et Circonstances",
+   "contenuto": "Le Long Arm est le montage de recherche et d'attente par excellence. Il utilise une unique empile très longue, positionnée généralement bas (près du plomb), conçue pour offrir à l'appât une liberté de mouvement totale et un naturel inégalé sur le fond, ce qui est idéal pour déjouer la méfiance des poissons les plus pointilleux.\n\n**Espèces Cibles :** 🎯\n* **La daurade royale (la cible Reine du Long Arm), le loup (bar), le gros sar, l'ombrine commune et les grands marbrés.**\n\n**Contexte Idéal :**\n* Plages de sable ou mixtes, mais aussi estuaires et zones portuaires. Il travaille divinement bien aussi bien en Beach Ledgering estival/automnal qu'en Surfcasting par mer formée ou en fin de tempête.\n\n**Circonstances d'Utilisation :**\n* Poissons extrêmement méfiants qui refusent l'appât s'ils ressentent la moindre traction causée par le plomb.\n* Eaux cristallines avec peu de courant où une mobilité maximale de l'appât est requise.\n* Mer agitée avec un fort courant de retour (baïnes / canalons) où l'appât doit dériver librement dans l'écume."
+  },
+  {
+   "id": "schema_strutturale",
+   "titolo": "📐 Schéma Structural du Montage",
+   "sottotitolo": "Configuration à empile basse unique",
+   "contenuto": "Le raccord est positionné sur la partie inférieure du corps de ligne (près du plomb). Cela permet à cette très longue empile de se poser complètement sur le fond et de bouger naturellement au gré du courant.\n\n**Schéma Visuel :**\n[Arraché / Shock Leader] \n      │\n[Boucle / Émerillon supérieur du Corps de Ligne]\n      │\n      │  (Longueur du Corps de Ligne : 150 - 200 cm)\n      │\n      │  (environ 10-20 cm au-dessus du plomb)\n[Raccord Bas : Perle - Émerillon/Micro-snap - Perle] ───> [EMPILE TRÈS LONGUE] ───> [HAMEÇON]\n      │\n[Émerillon avec Agrafe Rapide + Plomb]"
+  },
+  {
+   "id": "componenti_diametri",
+   "titolo": "🛠️ Composants et Diamètres : Configuration Unique",
+   "sottotitolo": "Mer Calme X vs Mer Agitée Y",
+   "contenuto": "1. **Le Corps de Ligne (Trave)** (Longueur totale : 150 - 200 cm en Nylon transparent)\n* **Mer Calme (X) :** 0.40 mm. Offre la discrétion et la légèreté structurelle nécessaires pour les eaux claires.\n* **Mer Agitée (Y) :** 0.50 mm - 0.60 mm. Indispensable pour absorber la force des lancers puissants et supporter le frottement sur le fond sablonneux remué.\n\n2. **Le Raccord Bas** (Positionné à 10-20 cm du plomb)\n* **Mer Calme (X) :** Micro-émerillon (taille 22-24) bloqué par des micro-perles et des nœuds d'arrêt (ou de la colle). Réduit au minimum l'impact visuel.\n* **Mer Agitée (Y) :** Émerillon solide (taille 16-18) ou raccord avec techno-perle à 4 trous. Il doit garantir une rotation parfaite pour contrer les turbulences et les vortex de fond.\n\n3. **L'Empile (Bas de ligne)** (La véritable arme de ce montage : longueur de 150 cm jusqu'à 250 cm)\n* **Mer Calme (X) :** 0.14 mm - 0.18 mm en Fluorocarbone. Très longue (200-250 cm) pour une invisibilité et une liberté de flottaison totales.\n* **Mer Agitée (Y) :** 0.25 mm - 0.35 mm en Nylon Extra Rigide (type Amnesia) ou Fluorocarbone 100% haute densité. Longueur réduite à 150 cm pour limiter les emmêlements causés par la turbulence.\n\n4. **L'Hameçon**\n* **Mer Calme (X) :** Taille 6 - 10 à tige longue ou courte (type Beak léger), spécifique pour le ver de sable (arénicole), le ver de Rimini en morceaux ou de petites lanières de seiche blanche.\n* **Mer Agitée (Y) :** Taille 1 - 4 de type Beak ou Chinu de fer épais et robuste, parfait pour escher des appâts consistants (Bibi, couteau frais entier, lanières de seiche ou filet de sardine retourné)."
+  },
+  {
+   "id": "inneschi_idrodinamici",
+   "titolo": "🛠️ Comment Escher de Façon Hydrodynamique",
+   "sottotitolo": "Présentation naturelle ou tenue dans le ressac",
+   "contenuto": "* **Pour la Daurade Royale (Mer Calme) :** Eschez un Bibi entier ou une crevette vivante. Utilisez une aiguille à escher adaptée pour ne pas vider le bibi et positionnez l'hameçon de manière à ce que la pointe reste parfaitement dégagée.\n* **Pour le Loup/Sar (Mer Agitée) :** Créez un 'cigare' de filet de sardine ou de couteau frais en ligaturant l'appât avec une quantité généreuse de fil élastique. L'appât doit être compact pour résister à l'impact avec l'eau et ne pas se désagréger dans les vagues."
+  },
+  {
+   "id": "scelta_piombo",
+   "titolo": "⚓ Le Choix du Plomb",
+   "sottotitolo": "Plombs plats glissants vs ancrage total",
+   "contenuto": "* **Mer Calme (X) :** Plombs qui accompagnent le mouvement comme le plomb Saponetta (savonnette) ou le Roccotop (70g - 100g). En se déplaçant légèrement sul fond, ils amplifient le rayon d'action de la longue empile.\n* **Mer Agitée (Y) :** Plomb à tenue absolue comme la Pyramide ou le Plomb à grappins / Spike (150g - 175g). Le plomb doit rester ancré au même endroit pour permettre à l'empile de se déployer dans le courant sans faire de perruques."
+  },
+  {
+   "id": "distanza_tecnica",
+   "titolo": "🏹 Distance de Lancer et Technique",
+   "sottotitolo": "Surmonter l'effet parachute",
+   "contenuto": "* **Mer Calme (X) :** Lancer à moyenne/longue distance (70 - 100 mètres). L'empile n'étant pas clippée, l'appât crée une forte résistance dans l'air (effet parachute). Un lancer de tipo Side Cast, très fluide et progressif, est conseillé.\n* **Mer Agitée (Y) :** Lancer court (20 - 50 mètres). L'objectif est de positionner le lest exactement à l'intérieur de la veine d'eau du ressac ou juste derrière le rouleau, là où les prédateurs attendent la nourriture charriée par le courant.\n* **Technique de lancer :** Les lancers violents o trop secs sont à proscrire. Choisissez toujours un Above Cast (lancer par-dessus la tête) ou un Side Cast accompagné pour éviter que l'empile ne s'enroule autour del corps de ligne avant même de toucher l'eau."
+  },
+  {
+   "id": "attrezzatura_ideale",
+   "titolo": "🎣 Équipement Idéal",
+   "sottotitolo": "Sensibilité et puissance d'échouage",
+   "contenuto": "* **Mer Calme (X) :** Canne de Beach Ledgering ou de Surfcasting léger (puissance 40-120g), très sensible et réactive. Moulinet de taille 4000 - 5000 avec tresse fine ou Nylon 0.20 mm + un arraché (Shock leader).\n* **Mer Agitée (Y) :** Canne de Surfcasting en 3 brins ou canne Répartie puissante (puissance 150-200g), capable de brider de gros poissons dans l'écume. Moulinet solide de taille 10000 garni de Nylon 0.30 mm en direct ou avec un arraché conique."
+  }
+ ]
+}

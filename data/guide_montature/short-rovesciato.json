@@ -1,0 +1,42 @@
+{
+  "id": "short-rovesciato",
+  "titolo": "Short Rovesciato",
+  "capitoli": [
+    {
+      "id": "specie_contesto",
+      "titolo": "🎯 Specie Target e Contesto",
+      "sottotitolo": "Specie, Ambiente e Circostanze",
+      "contenuto": "Il Short Rovesciato è una delle montature più tecniche, storiche e catturanti del Surfcasting e del Beach Ledgering.\n\n🎯 **Specie Target:**\n* **Mormore:** Il bersaglio principale in assoluto. L'esca si muove dolcemente sul fondo sollevando piccoli nembi di sabbia.\n* **Orate:** Ottima variante su fondali sabbiosi e puliti.\n* **Spigole:** Efficace in mare scaduto o con corrente laterale.\n* **Saraghi e Pagelli:** Catture frequenti vicino a zone miste.\n\n🌊 **Contesto Ideale:** Spiagge sabbiose a declivio dolce o medio, mare calmo o poco mosso, e scaduta di mare."
+    },
+    {
+      "id": "schema_componenti",
+      "titolo": "📐 Schema e Componenti",
+      "sottotitolo": "Trave, Snodo, Bracciolo, Amo (Mare Calmo X vs Mare Mosso Y)",
+      "contenuto": "📐 **Schema Strutturale:**\nLo snodo è posizionato in alto, vicino alla canna, con un unico bracciolo molto lungo che scende oltre il piombo.\n\n🛠️ **Componenti e Diametri:**\n1. **Il Trave:** Lunghezza 130-150 cm (Calmo: 0.40 mm | Mosso: 0.50-0.60 mm)\n2. **Lo Snodo Alto:** Fissato a 10-15 cm dall'asola superiore.\n3. **Il Bracciolo:** Lunghezza 100-150 cm (Calmo: 0.16-0.20 mm Fluorocarbon | Mosso: 0.25-0.30 mm Nylon Rigido/Amnesia)\n4. **L'Amo:** Calmo: Misura 6-10 | Mosso: Misura 2-5."
+    },
+    {
+      "id": "segreti_esperto",
+      "titolo": "💡 I Segreti dell'Esperto",
+      "sottotitolo": "Regola fuori piombo, lanci e prevenzione grovigli",
+      "contenuto": "* **La regola del Fuori Piombo:** Il bracciolo disteso deve superare il piombo di almeno 15 cm per evitare impigliamenti in volo.\n* **Innesco idrodinamico:** Con mare mosso fissa la testa del verme sopra il nodo dell'amo per evitare l'effetto elica.\n* **Lancio fluido:** Usa un lancio Above o Side Cast senza strappi violenti."
+    },
+    {
+      "id": "inneschi",
+      "titolo": "🐛 Inneschi Consigliati",
+      "sottotitolo": "Vermi, Bibi, Cannolicchio e trucco Pop-Up",
+      "contenuto": "🐛 **Vermi (Arenicola, Coreano, Muriddu):** Usa l'ago da innesco e blocca la testa del verme oltre l'occhiello dell'amo.\n\n🍬 **Bibi o Cannolicchio:** Innesco compatto con filo elastico.\n\n💡 **Trucco Mare Mosso:** Aggiungi una micro pop-up a 5-10 cm dall'amo per sollevare l'esca dalla sabbia e dai granchi."
+    },
+    {
+      "id": "scelta_piombo",
+      "titolo": "⚖️ Scelta del Piombo",
+      "sottotitolo": "Mare Calmo X vs Mare Mosso Y",
+      "contenuto": "☀️ **Mare Calmo (Configurazione X):** Roccotop o Saponetta (50g - 120g). Rotolano dolcemente creando scia di sabbia.\n\n🌊 **Mare Mosso (Configurazione Y):** Piramidale o Cono (125g - 175g). Si ancorano al fondo mantenendo il trave fermo.\n\n💡 **Consiglio:** Usa sempre un attacco rapido con tubicino in silicone sopra il piombo."
+    },
+    {
+      "id": "distanze_attrezzatura",
+      "titolo": "🎣 Distanze e Attrezzatura",
+      "sottotitolo": "Canne, Mulinelli e Strategia di lancio",
+      "contenuto": "☀️ **Mare Calmo:** Lancio lungo (80-120+ m). Canna telescopica/3 sezioni leggera (30-120g), mulinello 4000-5000.\n\n🌊 **Mare Mosso:** Lancio corto/medio (30-60 m) nei canaloni di risacca. Canna 3 sezioni/ripartita (150-200g), mulinello 8000-10000."
+    }
+  ]
+}

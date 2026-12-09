@@ -1,10 +1,14 @@
-const CACHE_NAME = "pesca-app-cache-v2";
+﻿const CACHE_NAME = "pesca-app-cache-v202612071518";
 const urlsToCache = [
   "./",
   "./index.html",
   "./manifest.json",
   "./icon-192-192.png",
-  "./icon-512-512.png"
+  "./icon-512-512.png",
+  "./js/diario.js",
+  "./js/solunare.js",
+  "./js/spot-selector.js",
+  "./css/pro-theme.css"
 ];
 
 self.addEventListener("install", event => {
@@ -26,6 +30,15 @@ self.addEventListener("activate", event => {
 self.addEventListener("fetch", event => {
   const url = event.request.url;
   if (url.includes("api.open-meteo.com") || url.includes("marine-api.open-meteo.com")) {
+    event.respondWith(
+      fetch(event.request)
+        .then(response => {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+          return response;
+        })
+        .catch(() => caches.match(event.request))
+    );
     return;
   }
   // Network-first per pagina/codice: prova sempre internet, cache solo come riserva offline

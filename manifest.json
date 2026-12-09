@@ -1,9 +1,9 @@
 {
   "name": "AdelTechnic-FISH",
   "short_name": "AdelTechnic-FISH",
-  "id": "/pesca-app/",
-  "start_url": "/pesca-app/",
-  "scope": "/pesca-app/",
+  "id": "com.aldobr6.pescaapp",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0a2a43",
   "theme_color": "#0a2a43",

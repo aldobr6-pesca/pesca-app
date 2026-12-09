@@ -1,4 +1,4 @@
-<<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="it">
 <head>
   <meta charset="UTF-8">
@@ -8,6 +8,7 @@
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0a2a43">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="./css/pro-theme.css"/>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
 * { box-sizing: border-box; }
@@ -56,7 +57,6 @@ body.dark .img-box-bg { background:#334155; }
 }
   .fullscreen-spinner {
   position: absolute; font-size: 40px; color: white;
-  animation: floatLogo 1.2s ease-in-out infinite;
 }
 .fullscreen-img { opacity: 0; transition: opacity 0.3s ease; }
 .fullscreen-img.loaded { opacity: 1;
@@ -73,14 +73,14 @@ body.dark .img-box-bg { background:#334155; }
 .card p { font-size: 13px; opacity: 0.72; margin: 0; }
 .home-icon { font-size: 40px; display: block; margin-bottom: 8px; }
 .home-card-img {
-  .home-card-img-trasparente {
-  mix-blend-mode: multiply;
-}
   width: 100%;
   height: 150px;
   object-fit: contain;
   display: block;
   margin: 0 auto 8px;
+}
+.home-card-img-trasparente {
+  mix-blend-mode: multiply;
 }
 @media (max-width: 768px) {
   .home-active #content {
@@ -214,9 +214,9 @@ body.dark .montatura-card:hover { border-left: 4px solid #2563eb; }
 }
 body.dark .img-placeholder { background:#334155; color:#e2e8f0; }
 .img-placeholder .ph-ico { font-size:28px; }
-.logo-anim { font-size: 64px; animation: floatLogo 2s ease-in-out infinite; }
-@keyframes floatLogo { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-14px);} }
+.logo-anim { font-size: 64px; }
 @keyframes fadeOutSplash { to{opacity:0;visibility:hidden;} }
+.prev-loader .spinner, .qp-loader .spinner { animation: none !important; transform: none !important; }
 </style>
 <style>
 /* === PREVISIONI === */
@@ -320,7 +320,7 @@ body.dark .modal-input { background:#334155; border-color:#4b5563; color:#e2e8f0
 .btn-chiudi-modal { background:#f0f0f0; color:#333; border:none; padding:12px; border-radius:14px; font-size:14px; width:100%; cursor:pointer; margin-top:8px; }
 body.dark .btn-chiudi-modal { background:#334155; color:#e2e8f0; }
 .prev-loader { text-align:center; padding:60px 20px; }
-.prev-loader .spinner { font-size:48px; animation:floatLogo 1.5s ease-in-out infinite; display:block; margin-bottom:16px; }
+.prev-loader .spinner { font-size:48px; animation: none; display:block; margin-bottom:16px; }
 .prev-loader p { opacity:0.6; font-size:14px; }
 .prev-errore { background:#fff3cd; border-radius:16px; padding:20px; text-align:center; margin-bottom:14px; }
 .prev-errore .ico { font-size:40px; display:block; margin-bottom:10px; }
@@ -337,6 +337,7 @@ body.dark .btn-chiudi-modal { background:#334155; color:#e2e8f0; }
   color:white; border:none; padding:11px; border-radius:14px;
   font-size:13px; font-weight:700; cursor:pointer; margin-top:0;
 }
+.prev-loader .spinner, .qp-loader .spinner { animation: none !important; transform: none !important; }
 </style>
 <style>
 /* === SPOT ITALIA === */
@@ -846,6 +847,7 @@ body.dark .modal-spot-tips p { color:#93c5fd; }
   border-radius:14px; font-size:14px; width:100%; cursor:pointer; margin-top:8px;
 }
 body.dark .btn-chiudi-spot { background:#334155; color:#e2e8f0; }
+.prev-loader .spinner, .qp-loader .spinner { animation: none !important; transform: none !important; }
 </style>
 </head>
 <body>
@@ -1035,6 +1037,7 @@ const traduzioni = {
     selezionaNazione: "Scegli la nazione di pesca:",
     italia: "🇮🇹 Italia",
     tunisia: "🇹🇳 Tunisia",
+    diario: "Diario Catture", diarioDesc: "Pesca e registra le catture",
   /* === NUOVE CHIAVI IT === */
     metaPesca: "La tua guida alla pesca in mare",
     temaChiaro: "Tema Chiaro",
@@ -1202,6 +1205,7 @@ const traduzioni = {
    selezionaNazione: "Choisir le pays de pêche :",
    italia: "🇮🇹 Italie",
    tunisia: "🇹🇳 Tunisie",
+   diario: "Journal de Prises", diarioDesc: "Pêche et enregistre les captures",
 /* === NOUVELLES CLÉS FR === */
     metaPesca: "Votre guide de la pêche en mer",
     temaChiaro: "Thème Clair",
@@ -1366,6 +1370,11 @@ function showHome() {
     <h3>${t('quandoPescare')}</h3>
     <p>${t('quandoPescareDesc')}</p>
     </div>
+    <div class="card" onclick="goTo(showDiario)">
+    <img src="./img/io_e_il_pesce.png" alt="${t('diario')}" class="home-card-img">
+    <h3>${t('diario')}</h3>
+    <p>${t('diarioDesc')}</p>
+    </div>
     </div>`;
 }
 </script>
@@ -1511,7 +1520,7 @@ function showGalleggiante() {
     <div class="card"><b>${t('controLabel')}</b><br>${txt.contro}</div>
     <div class="card"><h3>${t('specieConsigliate')}</h3>${generaListaCliccabile(specieList)}</div>
     <div class="card"><h3>${t('escheConsigliateLabel')}</h3>${generaListaCliccabile(escheList)}</div>
-    <div class="card"><b>${t('videoTutorial')}</b><br><a href=" === 'fr' ? videoTecniche.galleggiante.fr : videoTecniche.galleggiante.it}" target="_blank" rel="noopener">${t('guardaSuYoutube')}</a></div>
+    <div class="card"><b>${t('videoTutorial')}</b><br><a href="${linguaAttuale === 'fr' ? videoTecniche.galleggiante.fr : videoTecniche.galleggiante.it}" target="_blank" rel="noopener">${t('guardaSuYoutube')}</a></div>
     <button onclick="goTo(showTecniche)">${t('tornaTecniche')}</button>`;
 }
 function showSpinning() {
@@ -1711,10 +1720,7 @@ function showFondo() {
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
         ${montature.map((m,i)=>`
           <div>
-            <button
-              <button onclick="toggleImageBox('beachBox${i}', './img/montature/' + (linguaAttuale === 'fr' ? 'fr/' : '') + '${m.img}'.replace('./img/montature/', '').replace('img/montature/', ''), this)" class="toggle-btn" style="max-width:none;width:100%;font-size:12px;">📷 ${m.nome} <span class="arrow">▼</span></button>
-
-            </button>
+            <button onclick="toggleImageBox('beachBox${i}', './img/montature/' + (linguaAttuale === 'fr' ? 'fr/' : '') + '${m.img}'.replace('./img/montature/', '').replace('img/montature/', ''), this)" class="toggle-btn" style="max-width:none;width:100%;font-size:12px;">📷 ${m.nome} <span class="arrow">▼</span></button>
             <div id="beachBox${i}" class="image-box"></div>
           </div>
         `).join("")}
@@ -1902,30 +1908,6 @@ function slugEsca(nome) {
   if (el.style.margin) div.style.margin = el.style.margin;
   div.innerHTML = `<span class="ph-ico">📷</span><span>${testo || "Immagine non disponibile"}</span>`;
   el.replaceWith(div);
-}
-function mostraEscaPopup(nomeEsca) {
-  // Usa la tabella IT/FR già presente nel sistema per trovare il nome reale del file immagine
-  const fileNome = slugEsca(nomeEsca);
-  // Generazione del percorso standard dell'immagine
-  const urlImmagine = `img/${fileNome}.jpg`;
-  // Gestione e pulizia del DOM per evitare duplicazioni di popup
-  const vecchioPopup = document.getElementById("escaPopup");
-  if (vecchioPopup) vecchioPopup.remove();
-  const popup = document.createElement("div");
-  popup.id = "escaPopup";
-  popup.style = "position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); display:flex; justify-content:center; align-items:center; z-index:99999; animation:fadeIn 0.2s ease;";
-  popup.onclick = function(e) { 
-    if (e.target === popup) popup.remove(); 
-  };
-  popup.innerHTML = `
-    <div class="card" style="width:85%; max-width:320px; background:#fff; padding:20px; border-radius:16px; text-align:center; position:relative; box-shadow:0 10px 25px rgba(0,0,0,0.3); animation:scaleUp 0.2s ease; cursor:default;">
-      <button onclick="document.getElementById('escaPopup').remove()" style="position:absolute; top:10px; right:12px; background:none; border:none; font-size:18px; cursor:pointer; color:#888;">✕</button>
-      <h3 style="margin:0 0 14px 0; font-size:18px; color:#0a2a43;">${nomeEsca}</h3>
-      <img src="${urlImmagine}" alt="${nomeEsca}" style="width:100%; max-height:220px; object-fit:contain; border-radius:10px; margin-bottom:10px;"
-        onerror="if(typeof imgFallback === 'function'){imgFallback(this,'Immagine non disponibile')}else{this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://w3.org width=%22100%22 height=%22100%22><text y=%2250%%22 x=%2250%%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22%23888%22>Foto non disponibile</text></svg>';}">
-    </div>
-  `;
-  document.body.appendChild(popup);
 }
 function chiudiEscaPopup(event) {
   const overlay = event.target.closest(".modal-overlay") || document.querySelector(".modal-overlay");
@@ -2697,7 +2679,7 @@ function showPrevisioni() {
 async function caricaPrevisioni(lat, lon, usaFallback = false) {
   try {
     var urlMarine = `https://marine-api.open-meteo.com/v1/marine?latitude=${lat}&longitude=${lon}&hourly=wave_height,wave_direction,wave_period,wind_wave_height&daily=wave_height_max,wind_wave_height_max&timezone=Europe%2FRome&forecast_days=4`;
-    var urlMeteo = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&hourly=wind_speed_10m,wind_direction_10m&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_sum,wind_speed_10m_max,weather_code&current=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m&timezone=Europe%2FRome&forecast_days=4`;
+    var urlMeteo = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&hourly=wind_speed_10m,wind_direction_10m,pressure_msl&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_sum,wind_speed_10m_max,weather_code&current=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m,pressure_msl&timezone=Europe%2FRome&forecast_days=4`;
 
     var risposteServer = await Promise.all([
       fetch(urlMarine),
@@ -2794,6 +2776,7 @@ function renderPrevisioni(lat, lon, marine, meteo, usaFallback) {
       <div class="consiglio-row"><span class="ico-big">🐛</span><div class="testo"><div class="titolo">${t('escheConsLabel')}</div><div class="valore">${analisi.esche}</div></div></div>
       ${analisi.avviso ? `<div class="consiglio-row"><span class="ico-big">⚠️</span><div class="testo"><div class="titolo">${t('attenzioneLabel')}</div><div class="valore">${analisi.avviso}</div></div></div>` : ""}
     </div>
+    <div id="solunareBox"></div>
     <div class="mappa-card">
       <div class="mappa-header"><span>${t('posizioneSpot')}</span><button onclick="aggiungiSpot()">${t('salvaSpotBtn')}</button></div>
       <div id="prevMap"></div>
@@ -2818,6 +2801,9 @@ function renderPrevisioni(lat, lon, marine, meteo, usaFallback) {
   ${t('tornaHome')}
 </button>
   `;
+  if (typeof Solunare !== "undefined" && typeof Solunare.render === "function") {
+    Solunare.render({ lat: lat, lon: lon, ora: ora, meteo: meteo });
+  }
   setTimeout(() => initMappaPrevisioni(lat, lon, miei_spots), 100);
 }
 function cambiaNazioneHome(nazione) {
@@ -3814,8 +3800,9 @@ body.dark .qp-giorno-card { background:#1e293b; color:#e2e8f0; }
 .qp-giorno-card .qgc-major { font-size:12px; opacity:0.85; margin-top:3px; }
 /* Loader */
 .qp-loader { text-align:center; padding:60px 20px; }
-.qp-loader .spinner { font-size:48px; animation:floatLogo 1.5s ease-in-out infinite; display:block; margin-bottom:16px; }
+.qp-loader .spinner { font-size:48px; display:block; margin-bottom:16px; }
 .qp-loader p { opacity:0.8; font-size:15px; }
+.prev-loader .spinner, .qp-loader .spinner { animation: none !important; transform: none !important; }
 </style>
 <!-- ============================================================
      BLOCCO JS — QUANDO PESCARE (Solunar + Maree + Luna)
@@ -3828,7 +3815,7 @@ function showQuandoPescare() {
   // 1. Schermata iniziale di caricamento standard
   document.getElementById("content").innerHTML = `
     <div class="qp-loader" style="text-align:center; padding:40px 20px;">
-      <span class="spinner" style="font-size:48px; display:block; margin-bottom:16px; animation: floatLogo 1.5s ease-in-out infinite;">🌙</span>
+      <span class="spinner" style="font-size:48px; display:block; margin-bottom:16px; animation: none;">🌙</span>
       <h3>${isFR ? "Calcul Solunaire" : "Calcolo Condizioni"}</h3>
       <p style="opacity:0.6; font-size:14px; margin:0;">${isFR ? "Tentative de connexion au GPS..." : "Rilevamento della posizione GPS in corso..."}</p>
     </div>`;
@@ -3936,6 +3923,9 @@ async function renderQuandoPescare(lat, lon) {
      </div>
     <div class="qp-card">
       <h3>${t('mareeOggi')}</h3>
+      <div style="margin:10px 0 12px;">
+        <div id="spotSelectorPanel"></div>
+      </div>
       ${mareeOggi.length > 0 ? mareeOggi.map(m=>`
         <div class="marea-row">
           <span class="marea-ico">${m.tipo === "alta" ? "⬆️" : "⬇️"}</span>
@@ -3962,6 +3952,7 @@ async function renderQuandoPescare(lat, lon) {
          ${t('tornaHome')}
        </button>
   `;
+  if (window.SpotSelector && typeof SpotSelector.init === 'function') { SpotSelector.init(); }
 }
 /* ── CALCOLO FASE LUNA ── */
 function calcolaFaseLuna(data) {
@@ -4315,5 +4306,8 @@ async function apriCapitolo(idMontatura, indiceCapitolo) {
 }
 
 </script>
+<script src="./js/diario.js"></script>
+<script src="./js/solunare.js"></script>
+<script src="./js/spot-selector.js"></script>
 </body>
 </html>

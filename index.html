@@ -217,6 +217,46 @@ body.dark .img-placeholder { background:#334155; color:#e2e8f0; }
 .logo-anim { font-size: 64px; }
 @keyframes fadeOutSplash { to{opacity:0;visibility:hidden;} }
 .prev-loader .spinner, .qp-loader .spinner { animation: none !important; transform: none !important; }
+/* === FIX MOBILE MIRATO (HEADER + MONTATURE SURFCASTING + NODI) === */
+@media (max-width: 768px) {
+  html, body { max-width: 100%; overflow-x: hidden; }
+  header { padding: 10px 72px !important; }
+  .spot-main-title {
+    flex-direction: column !important;
+    gap: 4px !important;
+    padding-top: 0 !important;
+    text-align: center !important;
+  }
+  .spot-main-avatar {
+    position: static !important;
+    left: auto !important;
+    margin: 0 auto !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+  /* Trasforma le griglie a 3 colonne (Surfcasting e Nodi) in 2 colonne anti-sbordo */
+  div[style*="repeat(3, 1fr)"],
+  div[style*="repeat(3,1fr)"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  div[style*="repeat(3, 1fr)"] > div,
+  div[style*="repeat(3,1fr)"] > div {
+    min-width: 0 !important;
+  }
+  .toggle-btn {
+    min-width: 0 !important;
+    white-space: normal !important;
+    height: auto !important;
+    min-height: 38px !important;
+    padding: 6px 10px !important;
+  }
+  .toggle-btn span:first-child {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    line-height: 1.2 !important;
+  }
+}
 </style>
 <style>
 /* === PREVISIONI === */
@@ -4311,3 +4351,4 @@ async function apriCapitolo(idMontatura, indiceCapitolo) {
 <script src="./js/spot-selector.js"></script>
 </body>
 </html>
+

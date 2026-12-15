@@ -897,7 +897,7 @@ body.dark .btn-chiudi-spot { background:#334155; color:#e2e8f0; }
 </head>
 <body>
 <div id="splash">
-  <video autoplay muted loop playsinline preload="auto" class="splash-video-full">
+  <video id="splashVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="./img/io_e_il_pesce.png" class="splash-video-full">
     <source src="./img/splash-anim.mp4" type="video/mp4">
   </video>
   <div style="position:absolute; bottom:80px; left:0; width:100%; text-align:center;">
@@ -4354,7 +4354,18 @@ async function apriCapitolo(idMontatura, indiceCapitolo) {
 <script src="./js/diario.js"></script>
 <script src="./js/solunare.js"></script>
 <script src="./js/spot-selector.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var v = document.getElementById("splashVideo");
+  if (v) {
+    v.muted = true;
+    var p = v.play();
+    if (p !== undefined) { p.catch(function(){}); }
+  }
+});
+</script>
 </body>
 </html>
+
 
 

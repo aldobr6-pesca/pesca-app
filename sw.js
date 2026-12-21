@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "pesca-app-cache-v202612071518";
+﻿const CACHE_NAME = "pesca-app-cache-v20261221";
 const urlsToCache = [
   "./",
   "./index.html",
@@ -42,7 +42,7 @@ self.addEventListener("fetch", event => {
     return;
   }
   // Network-first per pagina/codice: prova sempre internet, cache solo come riserva offline
-  if (event.request.mode === "navigate" || url.endsWith(".html") || url.endsWith(".js")) {
+  if (event.request.mode === "navigate" || url.endsWith(".html") || url.endsWith(".js") || url.endsWith(".css")) {
     event.respondWith(
       fetch(event.request)
         .then(response => {

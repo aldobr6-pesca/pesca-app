@@ -1554,8 +1554,8 @@ document.getElementById("content").innerHTML = `
 <div class="card"><b>${t('proLabel')}</b><br>${txt.pro}</div>
     <div class="card"><b>${t('controLabel')}</b><br>${txt.contro}</div>
     <div class="card"><b>${t('videoTutorial')}</b><br><a href="${typeof videoTecniche !== 'undefined' && videoTecniche.surfcasting ? (linguaAttuale === 'fr' ? videoTecniche.surfcasting.fr : videoTecniche.surfcasting.it) : '#'}" target="_blank" rel="noopener">${t('guardaSuYoutube')}</a></div>
-    <div class="card"><h3>${t('specieConsigliate')}</h3>${typeof generaListaCliccabile === 'function' ? generaListaCliccabile(dati.specie) : ''}</div>
-    <div class="card"><h3>${t('escheConsigliateLabel')}</h3>${typeof generaListaCliccabile === 'function' ? generaListaCliccabile(dati.esche) : ''}</div>
+    <div class="card"><h3>${t('specieConsigliate')}</h3>${typeof generaListaCliccabile === 'function' ? generaListaCliccabile(dati.specie || []) : ''}</div>
+    <div class="card"><h3>${t('escheConsigliateLabel')}</h3>${typeof generaListaCliccabile === 'function' ? generaListaCliccabile(dati.esche || []) : ''}</div>
     <button onclick="goTo(showTecniche)">${t('tornaTecniche')}</button>`;
 }
 // 5. Rende la funzione disponibile globalmente in minuscolo per evitare l'errore "fn is not a function"
@@ -1640,7 +1640,7 @@ function showSpinning() {
   `;
 }
 function showEging() {
-  const dati = tecnicheData.eging;
+  const dati = (typeof tecnicheData !== "undefined" && tecnicheData.eging) ? tecnicheData.eging : { specie: [], esche: [] };
   const txt = linguaAttuale === "fr" ? egingText.fr : egingText.it;
   const specieList = linguaAttuale === "fr"
   ? [
@@ -1665,7 +1665,7 @@ function showEging() {
   ${generaListaCliccabile(specieList)}
 </div>
     <div class="card"><h3>${t('escheConsigliateLabel')}</h3>${generaListaCliccabile(dati.esche)}</div>
-    <div class="card"><b>${t('videoTutorial')}</b><br><a href="${linguaAttuale === 'fr' ? videoTecniche.eging.fr : videoTecniche.eging.it}" target="_blank" rel="noopener">${t('guardaSuYoutube')}</a></div>
+    <div class="card"><b>${t('videoTutorial')}</b><br><a href="${typeof videoTecniche !== 'undefined' && videoTecniche.eging ? (linguaAttuale === 'fr' ? videoTecniche.eging.fr : videoTecniche.eging.it) : '#'}" target="_blank" rel="noopener">${t('guardaSuYoutube')}</a></div>
     <button onclick="goTo(showTecniche)">${t('tornaTecniche')}</button>`;
 }
 function showFondo() {
@@ -1741,7 +1741,7 @@ function showFondo() {
     <button onclick="goTo(showTecniche)">${t('tornaTecniche')}</button>`;
 }
   function showBeachLedgering() {
-  const dati = tecnicheData.beachledgering;
+  const dati = (typeof tecnicheData !== "undefined" && tecnicheData.beachledgering) ? tecnicheData.beachledgering : { specie: [], esche: [], quando: "", attrezzatura: "", pro: "", contro: "" };
   const quando = linguaAttuale === "fr"
     ? "Mer calme, presque calme ou en fin de houle."
     : dati.quando;
@@ -1761,10 +1761,10 @@ function showFondo() {
   const montature = linguaAttuale === "fr" ? montatureFr : montatureIt;
   const specieList = linguaAttuale === "fr"
     ? beachLedgeringDataFr.specie
-    : dati.specie;
+    : (dati.specie || []);
   const escheList = linguaAttuale === "fr"
     ? beachLedgeringDataFr.esche
-    : dati.esche;
+    : (dati.esche || []);
   const pro = linguaAttuale === "fr"
     ? beachLedgeringTextFr.pro
     : dati.pro;

@@ -936,7 +936,7 @@ body.dark .btn-chiudi-spot { background:#334155; color:#e2e8f0; }
  <!-- TITOLO PRINCIPALE RESPONSIVE -->
 <div class="spot-main-title">
   <img src="./img/io_e_il_pesce.png" alt="Avatar" class="spot-main-avatar">
-  <span>🎣 ${t('headerTitle')}</span>
+  <span id="headerTitle">🎣</span>
 </div>
   <div style="position:absolute; left:14px; top:50%; transform:translateY(-50%); display:flex; gap:4px;">  
 <!-- Pulsante Italiano -->
@@ -1011,6 +1011,7 @@ let linguaAttuale = "it";
 const traduzioni = {
   it: {
     benvenuto: "Benvenuto 🎣",
+    headerTitle: "Pesca Pro",
     seleziona: "Seleziona una sezione per iniziare",
     tecniche: "Tecniche", tecnicheDesc: "Surfcasting, spinning, eging",
     specie: "Specie", specieDesc: "I pesci più pescati",
@@ -1179,6 +1180,7 @@ const traduzioni = {
     },
   fr: {
     benvenuto: "Bienvenue 🎣",
+    headerTitle: "Pêche Pro",
     seleziona: "Sélectionnez une section pour commencer",
     tecniche: "Techniques", tecnicheDesc: "Surfcasting, spinning, eging",
     specie: "Espèces", specieDesc: "Les poissons les plus pêchés",
@@ -1354,6 +1356,8 @@ async function cambiaLingua(lingua) {
   localStorage.setItem("lingua", lingua);
   document.getElementById("btnLangIt").style.opacity = lingua === "it" ? "1" : "0.4";
   document.getElementById("btnLangFr").style.opacity = lingua === "fr" ? "1" : "0.4";
+  const headerTitle = document.getElementById("headerTitle");
+  if (headerTitle) headerTitle.textContent = t('headerTitle');
   aggiornaFooter();
   aggiornaLabelTema();
   try {
@@ -1368,10 +1372,12 @@ async function cambiaLingua(lingua) {
   showHome();
 }
 function caricaLingua() {
-  const splashSub = document.getElementById("splashSubtitle");
-  if (splashSub) splashSub.textContent = t('metaPesca');
   const salvata = localStorage.getItem("lingua");
   if (salvata) linguaAttuale = salvata;
+  const splashSub = document.getElementById("splashSubtitle");
+  if (splashSub) splashSub.textContent = t('metaPesca');
+  const headerTitle = document.getElementById("headerTitle");
+  if (headerTitle) headerTitle.textContent = t('headerTitle');
   document.getElementById("btnLangIt").style.opacity = linguaAttuale === "it" ? "1" : "0.4";
   document.getElementById("btnLangFr").style.opacity = linguaAttuale === "fr" ? "1" : "0.4";
   aggiornaFooter();

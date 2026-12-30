@@ -140,6 +140,20 @@ function diarioMostraFoto(src) {
   overlay.innerHTML = `<img src="${src}" class="fullscreen-img loaded" style="cursor:zoom-out;">`;
   document.body.appendChild(overlay);
 }
+function diarioAggiornaFotoBtn() {
+  const input = document.getElementById("cattFoto");
+  const nameEl = document.getElementById("cattFotoName");
+  if (!input || !nameEl) return;
+  if (input.files && input.files.length > 0) {
+    nameEl.textContent = "✅ " + input.files[0].name;
+    nameEl.style.color = "#059669";
+    nameEl.style.fontWeight = "700";
+  } else {
+    nameEl.textContent = linguaAttuale === "fr" ? "Aucune photo sélectionnée" : "Nessuna foto selezionata";
+    nameEl.style.color = "#555";
+    nameEl.style.fontWeight = "";
+  }
+}
 
 /* ---------- rendering ---------- */
 function renderDiario() {
@@ -183,7 +197,12 @@ function renderDiario() {
         <textarea class="modal-input" id="cattNote" placeholder="${t("Note (profondità, condizioni...)","Notes (profondeur, conditions...)")}" rows="2"
           style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #d0d7de;font-size:13px;margin-bottom:10px;resize:vertical;background:white;color:#0a2a43;"></textarea>
         <label style="display:block;font-size:12px;font-weight:600;margin-bottom:4px;color:#555;">📷 ${t("Foto (max 600px)","Photo (max 600px)")}</label>
-        <input type="file" id="cattFoto" accept="image/*" style="font-size:12px;margin-bottom:10px;width:100%;">
+        <input type="file" id="cattFoto" accept="image/*" style="display:none;" onchange="diarioAggiornaFotoBtn()">
+        <div onclick="document.getElementById('cattFoto').click()" style="display:flex;align-items:center;gap:8px;width:100%;padding:10px 12px;border-radius:10px;border:1px dashed #0077b6;font-size:13px;margin-bottom:4px;background:#f1f6fa;color:#0a2a43;cursor:pointer;box-sizing:border-box;">
+          <span style="font-size:16px;">📷</span>
+          <span style="font-weight:700;color:#0077b6;">${t("Scegli foto","Choisir une photo")}</span>
+        </div>
+        <div id="cattFotoName" style="font-size:11px;color:#555;margin-bottom:10px;padding-left:4px;">${t("Nessuna foto selezionata","Aucune photo sélectionnée")}</div>
         <button type="submit" class="btn-salva-spot"
           style="width:100%;background:linear-gradient(90deg,#059669,#10b981);color:white;border:none;padding:12px;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;">
           💾 ${t("Salva cattura","Enregistrer la capture")}
@@ -247,3 +266,4 @@ window.diarioExportJSON = diarioExportJSON;
 window.diarioImportJSON = diarioImportJSON;
 window.diarioEliminaCattura = diarioEliminaCattura;
 window.diarioMostraFoto = diarioMostraFoto;
+window.diarioAggiornaFotoBtn = diarioAggiornaFotoBtn;

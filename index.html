@@ -924,14 +924,19 @@ body.dark .btn-chiudi-spot { background:#334155; color:#e2e8f0; }
   </video>
   <div style="position:absolute; bottom:80px; left:0; width:100%; text-align:center;">
     <h2 style="margin:0 0 4px;font-size:22px;">AdelTechnic-FISH</h2>
-    <p id="splashSubtitle" style="opacity:0.6;font-size:14px;margin:0;">La tua guida alla pesca in mare</p>
+    <p id="splashSubtitle" style="opacity:0.6;font-size:14px;margin:0;">
+  const lang = localStorage.getItem('lingua_scelta') || (navigator.language || '').startsWith('fr') ? 'fr' : 'it';
+  document.getElementById('splashSubtitle').textContent = lang === 'fr'
+    ? 'Votre guide de la pêche en mer'
+    : 'Benvenuto 🎣';
+</p>
   </div>
 </div>
 <header>
  <!-- TITOLO PRINCIPALE RESPONSIVE -->
 <div class="spot-main-title">
   <img src="./img/io_e_il_pesce.png" alt="Avatar" class="spot-main-avatar">
-  <span>🎣 AdelTechnic-FISH</span>
+  <span>🎣 ${t('headerTitle')}</span>
 </div>
   <div style="position:absolute; left:14px; top:50%; transform:translateY(-50%); display:flex; gap:4px;">  
 <!-- Pulsante Italiano -->

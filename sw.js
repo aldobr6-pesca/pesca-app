@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "pesca-app-cache-v20261221";
+﻿const CACHE_NAME = "pesca-app-cache-v20261230";
 const urlsToCache = [
   "./",
   "./index.html",
